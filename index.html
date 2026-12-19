@@ -4,13 +4,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jacob’s Bible Study Guide – Main Menu</title>
+    <meta name="theme-color" content="#0F2A4A">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <header class="header">
-            <h1>Jacob’s Bible Study Guide</h1>
-            
+    <header class="hero">
+        <div class="hero-top">
+            <div class="brand"><span class="brand-mark" aria-hidden="true">&#10022;</span> Jacob Seeks Truth <span class="dot">&middot;</span> Bible Study Guide</div>
+            <div class="header-buttons">
+                <button id="learnMoreBtn" class="theme-btn">Learn More</button>
+                <button id="themeToggleBtn" class="theme-btn">Night Mode</button>
+            </div>
+        </div>
+        <div class="header hero-main">
+            <p class="eyebrow">Main Menu</p>
+            <h1>Jacob’s Bible<br>Study Guide</h1>
+            <div class="rule" aria-hidden="true"><i></i></div>
+
             <!-- App Switcher Dropdown -->
             <details class="app-switcher">
                 <summary class="dropdown-trigger">
@@ -21,31 +34,23 @@
                     <a href="https://jacobseekstruth.github.io/jacobs-bsg-app/lost-books/" class="dropdown-item">
                         The Lost Books of Scripture
                     </a>
-                    <!-- You can add more apps later like this:
-                    <a href="..." class="dropdown-item">Another App</a>
-                    -->
                 </div>
             </details>
+        </div>
+    </header>
 
-            <!-- Header Buttons 'Learn More' & 'Night Mode' -->
-            <div class="header-buttons">
-                <button id="learnMoreBtn" class="theme-btn">Learn More</button>
-                <button id="themeToggleBtn" class="theme-btn">Night Mode</button>
-            </div>
-        </header>
-
+    <div class="container">
         <section class="volume-section">
-            <div class="section-title">📖 SELECT A VOLUME:</div>
-            
+            <div class="section-title">Select a Volume</div>
+
             <a href="https://jacobseekstruth.github.io/jacobs-bsg-app/ms-vol1/" class="volume-btn">
                 1. Walking in God’s Love
             </a>
-            
+
             <!-- Future volumes will go here -->
         </section>
 
         <footer class="footer">
-            <!-- Theme button moved to header -->
             <a href="https://jacobseekstruth.com/" class="main-menu-btn">JACOB SEEKS TRUTH</a>
         </footer>
     </div>
@@ -54,25 +59,25 @@
     <div id="learnMoreModal" class="modal">
         <div class="modal-content">
             <h3>About This App</h3>
-            
+
             <div class="learn-more-text">
                 <p>Hi, I'm Jacob. I created this App to help me study and learn God’s Word, and now I want to share it with you for free.</p>
-                
+
                 <p>Join me on this journey as we explore these Bible study guides together and grow closer to God through Scripture.</p>
-                
+
                 <p><strong>Volume Selection:</strong><br>
                 Each volume is a dedicated study guide featuring verses to study and memorize, along with a devotional to read once you complete the curriculum.</p>
-                
+
                 <p><strong>Free Download:</strong><br>
                 Every study guide volume includes a free, downloadable PDF, accessible by clicking the <strong>“Download Full Study Guide”</strong> button.</p>
-                
+
                 <p>These PDFs not only contain the scripture verses featured in the app, but also include extra information, exclusive study content, and a special message from me that isn't available anywhere else.</p>
-                
+
                 <p>Happy studying, and may God bless your journey!</p>
-                
+
                 <p class="signature">Blessings,<br><strong>Jacob Seeks Truth</strong></p>
             </div>
-            
+
             <button id="closeLearnMoreBtn" class="btn-back">Back</button>
         </div>
     </div>

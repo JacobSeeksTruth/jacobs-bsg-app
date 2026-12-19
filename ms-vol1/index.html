@@ -4,15 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jacob’s Bible Study Guide – Memorize Scripture Vol. 1</title>
+    <meta name="theme-color" content="#0F2A4A">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <header class="hero">
+        <div class="hero-top">
+            <div class="brand"><span class="brand-mark" aria-hidden="true">&#10022;</span> Jacob Seeks Truth <span class="dot">&middot;</span> Bible Study Guide</div>
+            <div class="header-buttons">
+                <button id="themeToggleBtn" class="theme-btn">Night Mode</button>
+            </div>
+        </div>
+        <div class="header hero-main">
+            <p class="eyebrow">Memorize Scripture &middot; Volume 1</p>
+            <h1>Walking in<br>God’s Love</h1>
+            <div class="rule" aria-hidden="true"><i></i></div>
+            <p class="subtitle">Study and memorize ten foundational verses from Scripture.</p>
+        </div>
+    </header>
+
     <div class="container">
-        <h1>Jacob’s Bible Study Guide</h1>
-        <h2 class="subtitle">
-            <span class="sub-line1">Memorize Scripture Volume 1</span>
-            <span class="sub-line2">Walking in God’s Love</span>
-        </h2>
         
         <!-- SETUP VIEW -->
         <div id="setupView" class="setup-zone">
@@ -28,7 +42,7 @@
             </div>
             
             <div class="volume-container">
-                <div class="volume-title">📖 Select a Curriculum Verse:</div>
+                <div class="volume-title">Select a Curriculum Verse</div>
                 <div class="verse-grid" id="curriculumGrid"></div>
                 <div id="rewardContainer"></div>
             </div>
@@ -39,7 +53,7 @@
                 Download Full Study Guide
             </a>
 
-            <a href="https://jacobseekstruth.github.io/jacobs-bsg-app/" class="text-link-btn main-menu-link">Main Menu</a>
+            <footer class="footer"><a href="https://jacobseekstruth.github.io/jacobs-bsg-app/" class="main-menu-btn main-menu-link">Main Menu</a></footer>
         </div>
 
         <!-- GAME VIEW -->

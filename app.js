@@ -3,7 +3,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const learnMoreModal = document.getElementById('learnMoreModal');
     const closeLearnMoreBtn = document.getElementById('closeLearnMoreBtn');
     const themeToggleBtn = document.getElementById('themeToggleBtn');
-    const appSelect = document.getElementById('appSelect');
+    const appSwitcher = document.querySelector('.app-switcher');
 
     // ===== Learn More Modal =====
     learnMoreBtn?.addEventListener('click', () => {
@@ -23,11 +23,10 @@ document.addEventListener('DOMContentLoaded', () => {
     // ===== Night / Light Mode =====
     function applyTheme(isDark) {
         document.body.classList.toggle('dark-mode', isDark);
-        themeToggleBtn.textContent = isDark ? 'Light Mode' : 'Night Mode';
+        if (themeToggleBtn) themeToggleBtn.textContent = isDark ? 'Light Mode' : 'Night Mode';
         localStorage.setItem('mainMenuDarkMode', isDark ? 'true' : 'false');
     }
 
-    // Restore saved preference
     const savedDark = localStorage.getItem('mainMenuDarkMode') === 'true';
     applyTheme(savedDark);
 
@@ -36,18 +35,10 @@ document.addEventListener('DOMContentLoaded', () => {
         applyTheme(!isCurrentlyDark);
     });
 
-    // ===== App Switcher Dropdown =====
-    appSelect?.addEventListener('change', () => {
-        const value = appSelect.value;
-
-        if (value === 'memorize') {
-            // Already on the Memorize Scripture App main menu – do nothing
-        } else if (value === 'lost') {
-            // Placeholder until you provide the real link
-            appSelect.value = 'memorize';
-
-            // Optional: uncomment the line below if you want a temporary alert
-            // alert('Lost Books of Scripture – Coming soon!');
+    // Close app switcher when clicking outside
+    document.addEventListener('click', (e) => {
+        if (appSwitcher?.open && !appSwitcher.contains(e.target)) {
+            appSwitcher.open = false;
         }
     });
 });

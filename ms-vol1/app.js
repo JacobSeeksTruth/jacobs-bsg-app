@@ -442,12 +442,20 @@ function toggleOptions(show) {
 
 function applyDarkMode(enabled) {
     document.body.classList.toggle('dark-mode', enabled);
+    localStorage.setItem('mainMenuDarkMode', enabled ? 'true' : 'false');
     localStorage.setItem('darkMode', enabled ? 'true' : 'false');
 
-    // Update the label text
     const label = document.getElementById('modeLabel');
     if (label) {
         label.textContent = enabled ? 'Light Mode' : 'Night Mode';
+    }
+    const toggle = document.getElementById('darkModeToggle');
+    if (toggle) {
+        toggle.checked = enabled;
+    }
+    const heroBtn = document.getElementById('themeToggleBtn');
+    if (heroBtn) {
+        heroBtn.textContent = enabled ? 'Light Mode' : 'Night Mode';
     }
 }
 
@@ -540,9 +548,13 @@ function setupMusic() {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-    const savedDark = localStorage.getItem('darkMode') === 'true';
-    document.getElementById('darkModeToggle').checked = savedDark;
+    const sharedPref = localStorage.getItem('mainMenuDarkMode');
+    const savedDark = (sharedPref !== null ? sharedPref : localStorage.getItem('darkMode')) === 'true';
     applyDarkMode(savedDark);
+
+    document.getElementById('themeToggleBtn')?.addEventListener('click', () => {
+        applyDarkMode(!document.body.classList.contains('dark-mode'));
+    });
 
     renderCurriculum();
     setupMusic();
