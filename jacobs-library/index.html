@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jacob’s Bible Study Guide – Jacob’s Library</title>
+    <meta name="theme-color" content="#0F2A4A">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-top">
+            <div class="brand"><span class="brand-mark" aria-hidden="true">&#10022;</span> Jacob Seeks Truth <span class="dot">&middot;</span> Bible Study Guide</div>
+            <div class="menu-wrap">
+                <button id="menuBtn" class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menuPanel"><span></span><span></span><span></span></button>
+                <nav id="menuPanel" class="menu-panel" aria-label="Site menu" hidden>
+                    <div class="menu-head">
+                        <span class="menu-title">Menu</span>
+                        <button id="menuCloseBtn" class="menu-close" type="button" aria-label="Close menu">&times;</button>
+                    </div>
+                    <button id="learnMoreBtn" class="menu-item" type="button"><span class="mi-icon" aria-hidden="true">&#9432;</span> Learn More</button>
+                    <div class="menu-theme-row">
+                        <span class="menu-theme-label">Light / Night Mode</span>
+                        <button id="themeToggleBtn" class="theme-toggle" type="button" aria-label="Switch between light and night mode"><span class="tt-icon" aria-hidden="true">&#9790;</span><span class="tt-label">Night</span></button>
+                    </div>
+                    <div class="menu-sep"></div>
+                    <div class="menu-label">App Selection</div>
+                    <a href="../" class="menu-item"><span class="mi-icon" aria-hidden="true">&#128214;</span> Memorize Scripture</a>
+                    <a href="../lost-books/" class="menu-item"><span class="mi-icon" aria-hidden="true">&#128220;</span> Lost Books of Scripture</a>
+                    <a href="../jacobs-library/" class="menu-item current" aria-current="page"><span class="mi-icon" aria-hidden="true">&#128218;</span> Jacob&rsquo;s Library</a>
+                    <div class="menu-sep"></div>
+                    <a href="https://jacobseekstruth.com/" class="menu-item" target="_blank" rel="noopener noreferrer"><span class="mi-icon" aria-hidden="true">&#127760;</span> Jacob Seeks Truth Website <span class="mi-ext" aria-hidden="true">&#8599;</span></a>
+                </nav>
+            </div>
+        </div>
+        <div class="header hero-main">
+            <p class="eyebrow">Jacob’s Bible Study Guide</p>
+            <h1>Jacob’s<br><span class="tone">Library</span></h1>
+            <div class="rule" aria-hidden="true"><i></i></div>
+            <p class="subtitle">A growing collection of classic books, study notes, and companion guides.</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="volume-section">
+            <div class="construction-card">
+                <div class="construction-icon" aria-hidden="true">&#128679;</div>
+                <h2 class="construction-title">Under Construction &mdash; Coming Soon</h2>
+                <p>Jacob&rsquo;s Library is currently being built and will soon feature curated classic works, study notes, and companion guides.</p>
+                <p class="construction-thanks">Thank you for your patience, and may God bless your journey!</p>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <a href="https://jacobseekstruth.github.io/jacobs-bsg-app/" class="main-menu-btn">Main Menu</a>
+        </footer>
+    </div>
+
+    <!-- ABOUT THIS APP MODAL -->
+    <div id="learnMoreModal" class="modal">
+        <div class="modal-content">
+            <h3>About This App</h3>
+            <div class="learn-more-text">
+                <p>Hi, I&rsquo;m Jacob. Jacob&rsquo;s Library is my personal collection of classic books and writings that I study alongside Scripture.</p>
+
+                <p>This section is under construction. Soon it will gather these works in one place, with study notes and companion guides to help you read and learn along with me.</p>
+
+                <p class="signature">Blessings,<br><strong>Jacob Seeks Truth</strong></p>
+            </div>
+
+            <button id="closeLearnMoreBtn" class="btn-back">Back</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

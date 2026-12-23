@@ -14,8 +14,16 @@
     <header class="hero">
         <div class="hero-top">
             <div class="brand"><span class="brand-mark" aria-hidden="true">&#10022;</span> Jacob Seeks Truth <span class="dot">&middot;</span> Bible Study Guide</div>
-            <div class="header-buttons">
-                <button id="themeToggleBtn" class="theme-toggle" type="button" aria-label="Switch between light and night mode"><span class="tt-icon" aria-hidden="true">&#9790;</span><span class="tt-label">Night</span></button>
+            <div class="menu-wrap">
+                <button id="menuBtn" class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menuPanel"><span></span><span></span><span></span></button>
+                <nav id="menuPanel" class="menu-panel" aria-label="Volume menu" hidden>
+                    <div class="menu-head">
+                        <span class="menu-title">Menu</span>
+                        <button id="menuCloseBtn" class="menu-close" type="button" aria-label="Close menu">&times;</button>
+                    </div>
+                    <a href="../" class="menu-item"><span class="mi-icon" aria-hidden="true">&#8592;</span> Back to Main Menu</a>
+                    <button id="optionsBtn" class="menu-item" type="button" aria-haspopup="dialog"><span class="mi-icon" aria-hidden="true">&#9881;</span> Options</button>
+                </nav>
             </div>
         </div>
         <div class="header hero-main">
@@ -50,11 +58,6 @@
             <a id="downloadGuideBtn" class="btn-download" href="https://shop.beacons.ai/jacobseekstruth/e6d8bf01-234a-4347-a2ef-042fa18c832b" target="_blank" rel="noopener">
                 Download Full Study Guide
             </a>
-
-            <footer class="footer">
-                <a href="https://jacobseekstruth.github.io/jacobs-bsg-app/" class="main-menu-btn main-menu-link">Main Menu</a>
-                <button id="optionsBtn" class="options-subtle" type="button" aria-haspopup="dialog"><span aria-hidden="true">&#9881;</span> Options</button>
-            </footer>
         </div>
 
         <!-- GAME VIEW -->

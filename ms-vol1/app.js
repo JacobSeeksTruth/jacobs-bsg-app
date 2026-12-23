@@ -1,3 +1,32 @@
+
+/* ===== Hamburger menu ===== */
+function setupHamburgerMenu() {
+    const btn = document.getElementById('menuBtn');
+    const panel = document.getElementById('menuPanel');
+    if (!btn || !panel) return;
+    const closeBtn = document.getElementById('menuCloseBtn');
+    function setOpen(open) {
+        panel.hidden = !open;
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        setOpen(panel.hidden);
+    });
+    closeBtn?.addEventListener('click', () => { setOpen(false); btn.focus(); });
+    document.addEventListener('click', (e) => {
+        if (!panel.hidden && !panel.contains(e.target) && e.target !== btn) setOpen(false);
+    });
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !panel.hidden) { setOpen(false); btn.focus(); }
+    });
+    // Close the menu after choosing an item (links still navigate normally)
+    panel.querySelectorAll('.menu-item').forEach(item => {
+        item.addEventListener('click', () => setOpen(false));
+    });
+    window.__closeMenu = () => setOpen(false);
+}
+
 const curriculumVerses = [
     { id: 1, ref: "Genesis 1:1", translations: {
         ESV: "In the beginning, God created the heavens and the earth.",
@@ -590,6 +619,8 @@ document.addEventListener('DOMContentLoaded', () => {
     document.getElementById('themeToggleBtn')?.addEventListener('click', () => {
         applyDarkMode(!document.body.classList.contains('dark-mode'));
     });
+
+    setupHamburgerMenu();
 
     renderCurriculum();
     setupMusic();

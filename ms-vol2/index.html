@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jacob’s Bible Study Guide – Memorize Scripture Vol. 2: The Lord’s Prayer</title>
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#0F2A4A">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-top">
+            <div class="brand"><span class="brand-mark" aria-hidden="true">&#10022;</span> Jacob Seeks Truth <span class="dot">&middot;</span> Bible Study Guide</div>
+            <div class="menu-wrap">
+                <button id="menuBtn" class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menuPanel"><span></span><span></span><span></span></button>
+                <nav id="menuPanel" class="menu-panel" aria-label="Volume menu" hidden>
+                    <div class="menu-head">
+                        <span class="menu-title">Menu</span>
+                        <button id="menuCloseBtn" class="menu-close" type="button" aria-label="Close menu">&times;</button>
+                    </div>
+                    <a href="../" class="menu-item"><span class="mi-icon" aria-hidden="true">&#8592;</span> Back to Main Menu</a>
+                    <button id="optionsBtn" class="menu-item" type="button" aria-haspopup="dialog"><span class="mi-icon" aria-hidden="true">&#9881;</span> Options</button>
+                    <button id="prayerNotesBtn" class="menu-item" type="button" aria-haspopup="dialog"><span class="mi-icon" aria-hidden="true">&#128221;</span> The Lord’s Prayer Notes</button>
+                </nav>
+            </div>
+        </div>
+        <div class="header hero-main">
+            <p class="eyebrow">Memorize Scripture &middot; Volume 2</p>
+            <h1>The Lord’s<br><span class="tone">Prayer</span></h1>
+            <div class="rule" aria-hidden="true"><i></i></div>
+            <p class="subtitle">Study and memorize the prayer Jesus taught His disciples (Matthew 6:9&ndash;13), including the Missing Ending / Doxology Variation.</p>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <!-- SETUP VIEW -->
+        <div id="setupView" class="setup-zone">
+            <div class="version-select-container">
+                <label for="versionSelect"><strong>Bible Translation:</strong></label>
+                <select id="versionSelect">
+                    <option value="KJV" selected>KJV (King James Version)</option>
+                    <option value="BSB">BSB (Berean Standard Bible)</option>
+                    <option value="WEB">WEB (World English Bible)</option>
+                    <option value="JSTR">JSTR (Jacob Seeks Truth)</option>
+                </select>
+            </div>
+            
+            <div class="volume-container">
+                <div class="volume-title">Select a Curriculum Section</div>
+                <div class="verse-grid" id="curriculumGrid"></div>
+                <div id="rewardContainer"></div>
+            </div>
+
+        </div>
+
+        <!-- GAME VIEW -->
+        <div id="gameView" class="game-zone hidden">
+            <div id="verseDisplayHeader" class="verse-header"></div>
+            
+            <!-- Curriculum controls -->
+            <div class="control-buttons" id="gameControls">
+                <button class="btn-hint" id="showHintBtn">💡 Look at Hint</button>
+                <button class="btn-back-main" id="newVerseBtn">Back to Main</button>
+            </div>
+            
+            <div class="drop-title">Your Verse <span class="hint-text">(Tap to remove • Hold a word to insert/move • Cancel to close)</span></div>
+            
+            <div id="insertControls" class="insert-controls hidden">
+                <span class="insert-label">Insert relative to highlighted word:</span>
+                <div class="insert-buttons">
+                    <button id="insertBeforeBtn" class="btn-insert">Insert Before</button>
+                    <button id="insertAfterBtn" class="btn-insert">Insert After</button>
+                </div>
+                <div class="move-row">
+                    <button id="moveLeftBtn" class="btn-move">←</button>
+                    <button id="cancelInsertBtn" class="btn-cancel-insert">Cancel</button>
+                    <button id="moveRightBtn" class="btn-move">→</button>
+                </div>
+            </div>
+            
+            <div id="dropZone" class="drop-zone"></div>
+
+            <div class="pool-title">Scrambled Word Pieces <span class="hint-text">(Tap cards to pick)</span></div>
+            <div id="wordPool" class="word-pool"></div>
+            
+            <!-- Success block -->
+            <div id="successBlock" class="success-message hidden">
+                <span>🎉 Well done! You've perfectly completed the verse from memory!</span>
+                
+                <!-- Curriculum success buttons -->
+                <div class="success-nav" id="curriculumSuccessNav">
+                    <button class="btn-next" id="nextTrackBtn">Next Verse ➔</button>
+                    <div class="success-second-row">
+                        <button class="btn-retry" id="retryBtn">Retry</button>
+                        <button class="btn-back-menu" id="backToDirBtn">Back to Menu</button>
+                    </div>
+                </div>
+
+                <!-- Custom success – only Retry -->
+                <div class="success-nav hidden" id="customSuccessNav">
+                    <button class="btn-next" id="customRetryBtn">Retry</button>
+                </div>
+            </div>
+
+            <!-- Status (curriculum only) -->
+            <div id="puzzleStatus" class="puzzle-status">Status: Not Done</div>
+
+            <!-- Custom verse – Back to Options always at the very bottom -->
+            <div id="customBottomBack" class="custom-bottom-back hidden">
+                <button class="btn-custom-back" id="customBackBtn">Back to Options</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- OPTIONS MODAL -->
+    <div id="optionsModal" class="modal">
+        <div class="modal-content options-content">
+            <h3>Options</h3>
+            
+            <div class="option-row">
+                <label for="darkModeToggle"><strong id="modeLabel">Night Mode</strong></label>
+                <label class="switch">
+                    <input type="checkbox" id="darkModeToggle">
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <!-- 1. Memorize a Custom Verse -->
+            <div class="options-section">
+                <div class="section-header left-align" id="customVerseToggleBtn">Memorize a Custom Verse ▾</div>
+                <div id="customVerseContent" class="section-content hidden">
+                    <label class="field-label">Add Custom Verse Text:</label>
+                    <textarea id="verseInput" placeholder="Type or paste any target verse here..."></textarea>
+                    
+                    <label class="field-label">Verse Reference:</label>
+                    <input type="text" id="referenceInput" placeholder="e.g., John 3:16">
+                    
+                    <button id="generateBtn">Start Custom Verse</button>
+                </div>
+            </div>
+
+            <!-- 2. Alternative Translations -->
+            <div class="options-section">
+                <div class="section-header" id="langToggleBtn">Alternative Translations ▾</div>
+                <div id="langContent" class="section-content hidden">
+                    <p class="lang-desc">Different Bible translations add crucial context missed in English. Wherever available, I’ve included original Hebrew or Greek insights to capture these deeper meanings.</p>
+                    
+                    <div class="divider"></div>
+                    <p class="instruction-text">Select drop-down to see verse translation.</p>
+                    <button class="btn-expand-all" id="expandAllTop">Expand ▾</button>
+
+                    <!-- Hebrew -->
+                    <div class="lang-subsection">
+                        <div class="lang-header hebrew-header" id="hebrewToggleBtn">Hebrew ▾</div>
+                        <div id="hebrewContent" class="lang-subcontent hidden">
+                            <p class="instruction-text" style="text-align:left;">King David’s prayer of praise, echoed by the doxology ending of the Lord’s Prayer.</p>
+                            <div class="verse-dropdown" data-ref="1 Chronicles 29:11">
+                                <div class="verse-title" data-verse-toggle>1 Chronicles 29:11 ▾</div>
+                                <div class="verse-body hidden">
+                                    <span class="orig" dir="rtl">לְךָ יְהוָה הַגְּדֻלָּה וְהַגְּבוּרָה וְהַתִּפְאֶרֶת וְהַנֵּצַח וְהַהוֹד כִּי־כֹל בַּשָּׁמַיִם וּבָאָרֶץ לְךָ יְהוָה הַמַּמְלָכָה וְהַמִּתְנַשֵּׂא לְכֹל לְרֹאשׁ</span><br>
+                                    <em>Lekha YHWH hagedullah vehagevurah vehatif’eret vehanetsach vehahod ki-khol bashamayim uva’arets lekha YHWH hamamlakhah vehamitnasse lekhol lerosh</em><br><br>
+                                    <strong>Literal:</strong> “To you, Yahweh, is the greatness and the power and the glory and the victory and the majesty, for all in the heavens and in the earth; to you, Yahweh, is the kingdom, and the one exalting himself as head over all.”
+                                    <div class="english-line"></div>
+                                </div>
+                            </div>
+                            <div class="divider"></div>
+                        </div>
+                    </div>
+
+                    <!-- Greek -->
+                    <div class="lang-subsection">
+                        <div class="lang-header greek-header" id="greekToggleBtn">Greek ▾</div>
+                        <div id="greekContent" class="lang-subcontent hidden">
+                            <div class="verse-dropdown" data-ref="Matthew 6:9">
+                                <div class="verse-title" data-verse-toggle>Matthew 6:9 ▾</div>
+                                <div class="verse-body hidden">
+                                    <span class="orig">Πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς· ἁγιασθήτω τὸ ὄνομά σου·</span><br>
+                                    <em>Pater hēmōn ho en tois ouranois; hagiasthētō to onoma sou;</em><br><br>
+                                    <strong>Literal:</strong> “Father of us, the [one] in the heavens, let it be hallowed, the name of you.”
+                                    <div class="english-line"></div>
+                                </div>
+                            </div>
+                            <div class="divider"></div>
+                            <div class="verse-dropdown" data-ref="Matthew 6:10">
+                                <div class="verse-title" data-verse-toggle>Matthew 6:10 ▾</div>
+                                <div class="verse-body hidden">
+                                    <span class="orig">ἐλθέτω ἡ βασιλεία σου· γενηθήτω τὸ θέλημά σου, ὡς ἐν οὐρανῷ καὶ ἐπὶ γῆς·</span><br>
+                                    <em>Elthetō hē basileia sou; genēthētō to thelēma sou, hōs en ouranō kai epi gēs;</em><br><br>
+                                    <strong>Literal:</strong> “Let it come, the kingdom of you; let it come to be, the will of you, as in heaven, also upon earth.”
+                                    <div class="english-line"></div>
+                                </div>
+                            </div>
+                            <div class="divider"></div>
+                            <div class="verse-dropdown" data-ref="Matthew 6:11">
+                                <div class="verse-title" data-verse-toggle>Matthew 6:11 ▾</div>
+                                <div class="verse-body hidden">
+                                    <span class="orig">τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ἡμῖν σήμερον·</span><br>
+                                    <em>Ton arton hēmōn ton epiousion dos hēmin sēmeron;</em><br><br>
+                                    <strong>Literal:</strong> “The bread of us, the daily [bread], give to us today.”
+                                    <div class="english-line"></div>
+                                </div>
+                            </div>
+                            <div class="divider"></div>
+                            <div class="verse-dropdown" data-ref="Matthew 6:12">
+                                <div class="verse-title" data-verse-toggle>Matthew 6:12 ▾</div>
+                                <div class="verse-body hidden">
+                                    <span class="orig">καὶ ἄφες ἡμῖν τὰ ὀφειλήματα ἡμῶν, ὡς καὶ ἡμεῖς ἀφήκαμεν τοῖς ὀφειλέταις ἡμῶν·</span><br>
+                                    <em>Kai aphes hēmin ta opheilēmata hēmōn, hōs kai hēmeis aphēkamen tois opheiletais hēmōn;</em><br><br>
+                                    <strong>Literal:</strong> “And forgive us the debts of us, as also we have forgiven the debtors of us.”
+                                    <div class="english-line"></div>
+                                </div>
+                            </div>
+                            <div class="divider"></div>
+                            <div class="verse-dropdown" data-ref="Matthew 6:13a">
+                                <div class="verse-title" data-verse-toggle>Matthew 6:13a ▾</div>
+                                <div class="verse-body hidden">
+                                    <span class="orig">καὶ μὴ εἰσενέγκῃς ἡμᾶς εἰς πειρασμόν, ἀλλὰ ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ.</span><br>
+                                    <em>Kai mē eisenenkēs hēmas eis peirasmon, alla rhysai hēmas apo tou ponērou.</em><br><br>
+                                    <strong>Literal:</strong> “And do not bring us into temptation, but deliver us from the evil [one].”
+                                    <div class="english-line"></div>
+                                </div>
+                            </div>
+                            <div class="divider"></div>
+                            <div class="verse-dropdown" data-ref="Matthew 6:13b">
+                                <div class="verse-title" data-verse-toggle>Matthew 6:13b · Doxology (later manuscripts) ▾</div>
+                                <div class="verse-body hidden">
+                                    <span class="orig">ὅτι σοῦ ἐστιν ἡ βασιλεία καὶ ἡ δύναμις καὶ ἡ δόξα εἰς τοὺς αἰῶνας. ἀμήν.</span><br>
+                                    <em>Hoti sou estin hē basileia kai hē dynamis kai hē doxa eis tous aiōnas. amēn.</em><br><br>
+                                    <strong>Literal:</strong> “For of you is the kingdom and the power and the glory unto the ages. Amen.”
+                                    <div class="english-line"></div>
+                                </div>
+                            </div>
+                            <div class="divider"></div>
+                        </div>
+                    </div>
+
+                    <button class="btn-expand-all" id="expandAllBottom">Expand ▾</button>
+                </div>
+            </div>
+
+            <!-- 3. Background Music -->
+            <div class="options-section">
+                <div class="section-header" id="musicSectionToggleBtn">Background Music ▾</div>
+                <div id="musicSectionContent" class="section-content hidden">
+                    <div id="musicControls" class="music-controls">
+                        <p class="music-title" id="currentSongTitle">Apricot Tree</p>
+                        
+                        <div class="music-buttons">
+                            <button id="playPauseBtn" class="btn-music btn-play">Play</button>
+                            <div class="music-second-row">
+                                <button id="muteMusicBtn" class="btn-music">Mute</button>
+                                <button id="restartMusicBtn" class="btn-music">Restart</button>
+                            </div>
+                        </div>
+                        
+                        <button id="selectSongBtn" class="text-btn select-song-btn">Select Song</button>
+                        
+                        <audio id="bgMusic" loop preload="none">
+                            <source id="audioSource" src="https://archive.org/download/09-apricot-tree/59.%20Djivan%20Gasparyan%20-%20Moon%20Shines%20At%20Night%20%28CD%20RIP%29/09%20Apricot%20Tree.FLAC" type="audio/flac">
+                        </audio>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Reset -->
+            <div class="options-section">
+                <div class="section-header" id="resetToggleBtn">Reset ▾</div>
+                <div id="resetContent" class="section-content hidden">
+                    <p class="reset-desc">
+                        This will reset all verses that are currently marked as “Mastered” back to “Not Done”. 
+                        It will also clear the unlocked Devotional so it becomes locked again until you complete every verse (or use the secret unlock).
+                    </p>
+                    <button id="resetProgressBtn" class="btn-reset">Reset All Progress</button>
+
+                    <div class="divider"></div>
+
+                    <div class="hint-toggle" id="devotionalHintToggle">Devotional Hint ▾</div>
+                    <div id="devotionalHintContent" class="hint-content hidden">
+                        <p>
+                            <strong>Secret unlock:</strong> On the main screen, press and hold the locked Devotional button for about 3 seconds. 
+                            It will unlock even if you have not finished every verse.
+                        </p>
+                        <p>
+                            If you are having trouble completing the full curriculum, you can use this hint (or “cheat”) to unlock the Devotional message at any time.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <button id="closeOptionsBtn" class="btn-close-modal" style="margin-top: 16px;">Close Options</button>
+
+            <!-- Updates (volume update date) -->
+            <p class="updates-date options-updates" id="updatesLine"><strong>Updates:</strong> 12/22/2026</p>
+        </div>
+    </div>
+
+    <!-- SELECT SONG MODAL -->
+    <div id="songSelectModal" class="modal">
+        <div class="modal-content">
+            <h3>Select a Song</h3>
+            <p class="song-subtitle">Songs by Djivan Gasparyan</p>
+            <div class="song-list">
+                <button class="song-option" data-src="https://archive.org/download/09-apricot-tree/59.%20Djivan%20Gasparyan%20-%20Moon%20Shines%20At%20Night%20%28CD%20RIP%29/09%20Apricot%20Tree.FLAC" data-title="Apricot Tree">Apricot Tree</button>
+                <button class="song-option" data-src="https://archive.org/download/06-your-strong-mind/46.%20I%20Will%20Not%20Be%20Sad%20In%20This%20World%20-%20Djivan%20Gasparyan%20%28CD%20RIP%29/06%20Your%20Strong%20Mind.FLAC" data-title="Your Strong Mind">Your Strong Mind</button>
+                <button class="song-option" data-src="https://archive.org/download/02-erzerum-dance-tunes/61.%20Djivan%20Gasparyan%20-%20Apricots%20From%20Eden%20%28CD%20RIP%29/02%20Erzerum%20Dance%20Tunes.FLAC" data-title="Erzerum Dance Tunes">Erzerum Dance Tunes</button>
+            </div>
+            <button id="closeSongSelectBtn" class="btn-close-modal">Back</button>
+        </div>
+    </div>
+
+    <!-- HINT MODAL -->
+    <div id="hintModal" class="modal">
+        <div class="modal-content">
+            <h3 id="hintRef"></h3>
+            <p id="hintPhrase" class="hint-phrase"></p>
+            <button id="seeFullVerseBtn" class="btn-see-full">See Full Verse</button>
+            <p id="hintText" class="full-verse hidden"></p>
+            <button id="closeHintBtn" class="btn-close-modal">Close</button>
+        </div>
+    </div>
+
+    <!-- REWARD / DEVOTIONAL MODAL (placeholder) -->
+    <div id="rewardModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="devoPlaceholderTitle">
+        <div class="modal-content reward-content blurb-content">
+            <div class="blurb-icon" aria-hidden="true">&#128591;</div>
+            <h2 class="devotional-title" id="devoPlaceholderTitle">Devotional Coming Soon</h2>
+            <div class="divider"></div>
+            <p>Congratulations on completing the Lord’s Prayer curriculum!</p>
+            <p class="blurb-sub">The Volume 2 devotional is a placeholder for now and is still being written. Check back soon.</p>
+            <button id="closeRewardBtn">Close</button>
+        </div>
+    </div>
+
+    <!-- LOCKED DEVOTIONAL POPUP -->
+    <div id="lockedModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="lockedModalText">
+        <div class="modal-content locked-content">
+            <div class="locked-icon" aria-hidden="true">&#128274;</div>
+            <p id="lockedModalText" class="locked-text">Complete all curriculum to unlock.</p>
+            <button id="closeLockedBtn" class="btn-close-modal" type="button">OK</button>
+        </div>
+    </div>
+
+
+    <!-- THE LORD'S PRAYER NOTES MODAL -->
+    <div id="prayerNotesModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="prayerNotesTitle">
+        <div class="modal-content notes-content">
+            <h3 id="prayerNotesTitle" class="notes-title">The Lord’s Prayer Notes</h3>
+            <p class="notes-subtitle">The Missing Ending / Doxology Variation</p>
+            <div class="study-note" id="studyNote">
+                                <p>The Lord’s Prayer ends in two ways in our Bibles. Some Bibles close the prayer at <strong>Matthew 6:13a</strong>, <em>“And lead us not into temptation, but deliver us from evil.”</em> Others continue with the traditional doxology, <strong>Matthew 6:13b</strong>: <em>“For thine is the kingdom, and the power, and the glory, for ever. Amen.”</em> This volume lets you memorize both.</p>
+                <p>Three Bibles from Dr. Lewis’s own collection appear throughout:</p>
+                <ul class="study-note-list">
+                    <li><strong>A 1582 Douay-Rheims New Testament</strong> &mdash; translated from the Latin Vulgate and <strong>missing the doxology entirely</strong>, reflecting the earliest Greek manuscripts (such as Codex Sinaiticus and Codex Vaticanus) and the Latin Vulgate.</li>
+                    <li><strong>A 1685 King James Bible</strong> &mdash; <strong>carrying the full ending</strong>, reflecting the later Greek manuscripts of the Byzantine tradition (the Textus Receptus) and centuries of church liturgy.</li>
+                    <li><strong>A Hebrew Tanakh</strong> &mdash; opened to its traditional final book, <strong>Chronicles</strong>, the same book Jesus references when he speaks of the righteous blood <em>“from the blood of righteous Abel to the blood of Zechariah”</em> (Matthew 23:35).</li>
+                </ul>
+                <p>The doxology echoes King David’s prayer of praise in <strong>1 Chronicles 29:11</strong>: <em>“Yours, O LORD, is the greatness and the power and the glory and the victory and the majesty, for all that is in the heavens and in the earth is yours. Yours is the kingdom, O LORD, and you are exalted as head above all.”</em> In this way, the ending of Jesus’ prayer reaches back to the closing book of the Hebrew Scriptures.</p>
+            </div>
+            <button id="closePrayerNotesBtn" class="btn-close-modal" type="button">Close</button>
+        </div>
+    </div>
+
+
+    <!-- JSTR TRANSLATION POPUP -->
+    <div id="jstrModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="jstrModalText">
+        <div class="modal-content blurb-content">
+            <div class="blurb-icon" aria-hidden="true">&#9997;&#65039;</div>
+            <h3>JSTR</h3>
+            <p id="jstrModalText" class="blurb-text">In the process of creating my own.</p>
+            <button id="closeJstrBtn" class="btn-close-modal" type="button">OK</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
