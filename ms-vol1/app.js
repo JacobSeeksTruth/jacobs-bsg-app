@@ -94,6 +94,7 @@ let insertTarget = null;
 let insertPosition = null;
 let longPressTimer = null;
 let rewardLongPressTimer = null;
+let rewardHoldTriggered = false;
 let isMusicMuted = false;
 let allExpanded = false;
 
@@ -163,6 +164,23 @@ function renderCurriculum() {
     } else {
         rewardBtn.className = "reward-item locked";
         rewardBtn.innerText = "Devotional: Walking in the Love of God Through Faithful Obedience (Locked)";
+        rewardBtn.setAttribute('role', 'button');
+        rewardBtn.setAttribute('tabindex', '0');
+        rewardBtn.setAttribute('aria-disabled', 'true');
+        // Tap / click while locked: show the unlock popup (the 3-second secret hold still works)
+        rewardBtn.addEventListener('click', () => {
+            if (rewardHoldTriggered) {
+                rewardHoldTriggered = false;
+                return;
+            }
+            toggleLockedModal(true);
+        });
+        rewardBtn.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                toggleLockedModal(true);
+            }
+        });
         rewardBtn.addEventListener('touchstart', startRewardLongPress, {passive: true});
         rewardBtn.addEventListener('mousedown', startRewardLongPress);
         rewardBtn.addEventListener('touchend', cancelRewardLongPress);
@@ -176,7 +194,9 @@ function renderCurriculum() {
 
 function startRewardLongPress() {
     cancelRewardLongPress();
+    rewardHoldTriggered = false;
     rewardLongPressTimer = setTimeout(() => {
+        rewardHoldTriggered = true;
         forceUnlocked = true;
         localStorage.setItem('forceUnlockedDevotional', 'true');
         renderCurriculum();
@@ -436,6 +456,13 @@ function toggleRewardModal(show) {
     }
 }
 
+function toggleLockedModal(show) {
+    const m = document.getElementById('lockedModal');
+    if (!m) return;
+    m.classList.toggle('open', show);
+    if (show) document.getElementById('closeLockedBtn')?.focus();
+}
+
 function toggleOptions(show) {
     document.getElementById('optionsModal').classList.toggle('open', show);
 }
@@ -455,7 +482,15 @@ function applyDarkMode(enabled) {
     }
     const heroBtn = document.getElementById('themeToggleBtn');
     if (heroBtn) {
-        heroBtn.textContent = enabled ? 'Light Mode' : 'Night Mode';
+        const icon = heroBtn.querySelector('.tt-icon');
+        const lbl = heroBtn.querySelector('.tt-label');
+        if (icon && lbl) {
+            icon.innerHTML = enabled ? '&#9728;' : '&#9790;';
+            lbl.textContent = enabled ? 'Light' : 'Night';
+            heroBtn.setAttribute('aria-pressed', enabled ? 'true' : 'false');
+        } else {
+            heroBtn.textContent = enabled ? 'Light Mode' : 'Night Mode';
+        }
     }
 }
 
@@ -581,9 +616,6 @@ document.addEventListener('DOMContentLoaded', () => {
     document.getElementById('musicSectionToggleBtn')?.addEventListener('click', () => {
         document.getElementById('musicSectionContent').classList.toggle('hidden');
     });
-    document.getElementById('updatesToggleBtn')?.addEventListener('click', () => {
-        document.getElementById('updatesContent').classList.toggle('hidden');
-    });
     document.getElementById('resetToggleBtn')?.addEventListener('click', () => {
         document.getElementById('resetContent').classList.toggle('hidden');
     });
@@ -673,6 +705,11 @@ document.addEventListener('DOMContentLoaded', () => {
     document.getElementById('backToDirBtn')?.addEventListener('click', goToMainMenu);
 
     document.getElementById('closeRewardBtn')?.addEventListener('click', () => toggleRewardModal(false));
+
+    document.getElementById('closeLockedBtn')?.addEventListener('click', () => toggleLockedModal(false));
+    document.getElementById('lockedModal')?.addEventListener('click', (e) => {
+        if (e.target.id === 'lockedModal') toggleLockedModal(false);
+    });
 
     document.getElementById('devotionalVerseSelect')?.addEventListener('change', (e) => {
         const ref = e.target.value;

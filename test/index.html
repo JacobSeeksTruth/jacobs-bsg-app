@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jacob’s Bible Study Guide – The First Book of Adam &amp; Eve (Test)</title>
+    <title>Jacob’s Bible Study Guide – Memorize Scripture Vol. 2: The Lord’s Prayer (Test)</title>
     <meta name="robots" content="noindex, nofollow">
     <meta name="theme-color" content="#0F2A4A">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,393 +16,388 @@
         <div class="hero-top">
             <div class="brand"><span class="brand-mark" aria-hidden="true">&#10022;</span> Jacob Seeks Truth <span class="dot">&middot;</span> Bible Study Guide</div>
             <div class="header-buttons">
-                <button id="learnMoreBtn" class="theme-btn">Learn More</button>
-                <button id="themeToggleBtn" class="theme-btn">Night Mode</button>
+                <button id="themeToggleBtn" class="theme-toggle" type="button" aria-label="Switch between light and night mode"><span class="tt-icon" aria-hidden="true">&#9790;</span><span class="tt-label">Night</span></button>
             </div>
         </div>
         <div class="header hero-main">
-            <p class="eyebrow">Lost Books of Scripture</p>
-            <h1>The First Book of<br>Adam &amp; Eve</h1>
+            <p class="eyebrow">Memorize Scripture &middot; Volume 2 <span class="uat-badge">Test Page</span></p>
+            <h1>The Lord’s<br><span class="tone">Prayer</span></h1>
             <div class="rule" aria-hidden="true"><i></i></div>
-            <p class="subtitle">Also known as <em>The Conflict of Adam and Eve with Satan</em> &mdash; the story of Adam and Eve&rsquo;s life after Eden.</p>
+            <p class="subtitle">Study and memorize the prayer Jesus taught His disciples (Matthew 6:9&ndash;13), including the Missing Ending / Doxology Variation.</p>
         </div>
     </header>
 
     <div class="container">
-<section class="volume-section">
-    <div class="main-book-image-wrapper">
-        <img src="https://jacobseekstruth.github.io/jacobs-bsg-app/assets/images/adam-and-eve-cover.jpg" 
-             alt="The First Book of Adam and Eve book cover"
-             style="width: 100%; max-width: 250px; height: auto; display: block; margin: 0 auto; border-radius: 12px; box-shadow: 0 6px 18px rgba(0,0,0,0.12);">
-    </div>
-    
-    <div class="section-title">Select a Book</div>
-    
-    <button class="book-btn" id="enochBtn">The First Book of Adam &amp; Eve</button>
-</section>
+        
+        <!-- SETUP VIEW -->
+        <div id="setupView" class="setup-zone">
+            <div class="version-select-container">
+                <label for="versionSelect"><strong>Bible Translation:</strong></label>
+                <select id="versionSelect">
+                    <option value="ESV" selected>ESV (English Standard Version)</option>
+                    <option value="KJV">KJV (King James Version)</option>
+                    <option value="NIV">NIV (New International Version)</option>
+                    <option value="NKJV">NKJV (New King James Version)</option>
+                    <option value="NLT">NLT (New Living Translation)</option>
+                </select>
+            </div>
+            
+            <div class="volume-container">
+                <div class="volume-title">Select a Curriculum Section</div>
+                <div class="verse-grid" id="curriculumGrid"></div>
+                <div id="rewardContainer"></div>
+            </div>
 
-        <footer class="footer">
-            <a href="https://jacobseekstruth.github.io/jacobs-bsg-app/lost-books/" class="main-menu-btn">Back to Lost Books</a>
-        </footer>
-    </div>
 
-    <!-- LEARN MORE MODAL -->
-<div id="learnMoreModal" class="modal">
-    <div class="modal-content">
-        <h3>About</h3>
-        <div class="learn-more-text">
-            <img src="https://jacobseekstruth.github.io/jacobs-bsg-app/assets/images/adam-and-eve-learn-more.jpg" 
-                 alt="Adam and Eve praying in the Cave of Treasures looking toward the gates of Eden" 
-                 class="learn-more-image">
+            <section class="study-note" id="studyNote">
+                <h2 class="study-note-title">Study Note: The Missing Ending / Doxology Variation</h2>
+                <p>The Lord’s Prayer ends in two ways in our Bibles. Some Bibles close the prayer at <strong>Matthew 6:13a</strong>, <em>“And lead us not into temptation, but deliver us from evil.”</em> Others continue with the traditional doxology, <strong>Matthew 6:13b</strong>: <em>“For thine is the kingdom, and the power, and the glory, for ever. Amen.”</em> This volume lets you memorize both.</p>
+                <p>Three Bibles from Dr. Lewis’s own collection appear throughout:</p>
+                <ul class="study-note-list">
+                    <li><strong>A 1582 Douay-Rheims New Testament</strong> &mdash; translated from the Latin Vulgate and <strong>missing the doxology entirely</strong>, reflecting the earliest Greek manuscripts (such as Codex Sinaiticus and Codex Vaticanus) and the Latin Vulgate.</li>
+                    <li><strong>A 1685 King James Bible</strong> &mdash; <strong>carrying the full ending</strong>, reflecting the later Greek manuscripts of the Byzantine tradition (the Textus Receptus) and centuries of church liturgy.</li>
+                    <li><strong>A Hebrew Tanakh</strong> &mdash; opened to its traditional final book, <strong>Chronicles</strong>, the same book Jesus references when he speaks of the righteous blood <em>“from the blood of righteous Abel to the blood of Zechariah”</em> (Matthew 23:35).</li>
+                </ul>
+                <p>The doxology echoes King David’s prayer of praise in <strong>1 Chronicles 29:11</strong>: <em>“Yours, O LORD, is the greatness and the power and the glory and the victory and the majesty, for all that is in the heavens and in the earth is yours. Yours is the kingdom, O LORD, and you are exalted as head above all.”</em> In this way, the ending of Jesus’ prayer reaches back to the closing book of the Hebrew Scriptures.</p>
+            </section>
 
-            <p>Genesis tells us that Adam and Eve were sent out of the Garden of Eden, but it says very little about what happened next. <strong>The First Book of Adam and Eve</strong>, also known as part of <em>The Conflict of Adam and Eve with Satan</em>, picks up the story at that moment and follows the first family into the hard, unfamiliar world outside the garden.</p>
-
-            <p>Grieving and afraid, Adam and Eve take shelter in the <strong>Cave of Treasures</strong>, where they weep, fast, and pray for God&rsquo;s mercy. Again and again, Satan comes to deceive them&mdash;appearing as an angel of light, stirring up despair, and trying to drive them away from God. Through every trial, God comforts them, provides for them, and reminds them that He has not abandoned them.</p>
-
-            <h4>A Promise of Redemption</h4>
-
-            <p>At the heart of the book is a promise: God tells Adam that He will save him and his descendants after &ldquo;five and a half days&rdquo;&mdash;understood as 5,500 years&mdash;and that His Word will come into the world. In this way, the story looks forward from the fall in Eden to the hope of redemption.</p>
-
-            <h4>Where to Read It Alongside Scripture</h4>
-
-            <ul>
-                <li><strong>Start after Genesis 3:24:</strong> The book begins right after Adam and Eve are driven out of the garden and the way to the tree of life is guarded.</li>
-                <li><strong>Continue into Genesis 4:</strong> Its later chapters tell of the birth of Cain and Abel, Cain&rsquo;s jealousy, and the death of Abel, expanding on the brief account in Genesis.</li>
-            </ul>
+            <footer class="footer">
+                <a href="https://jacobseekstruth.github.io/jacobs-bsg-app/" class="main-menu-btn main-menu-link">Main Menu</a>
+                <button id="optionsBtn" class="options-subtle" type="button" aria-haspopup="dialog"><span aria-hidden="true">&#9881;</span> Options</button>
+            </footer>
         </div>
-        <button id="closeLearnMoreBtn" class="btn-back">Back</button>
-    </div>
-</div>
 
-    <!-- COMING SOON MODAL -->
-    <div id="comingSoonModal" class="modal">
-        <div class="modal-content coming-soon-content">
-            <h3>Coming Soon!</h3>
-            <p>This book is not available yet. Check back later.</p>
-            <button id="closeComingSoonBtn" class="btn-back">Back</button>
+        <!-- GAME VIEW -->
+        <div id="gameView" class="game-zone hidden">
+            <div id="verseDisplayHeader" class="verse-header"></div>
+            
+            <!-- Curriculum controls -->
+            <div class="control-buttons" id="gameControls">
+                <button class="btn-hint" id="showHintBtn">💡 Look at Hint</button>
+                <button class="btn-back-main" id="newVerseBtn">Back to Main</button>
+            </div>
+            
+            <div class="drop-title">Your Verse <span class="hint-text">(Tap to remove • Hold a word to insert/move • Cancel to close)</span></div>
+            
+            <div id="insertControls" class="insert-controls hidden">
+                <span class="insert-label">Insert relative to highlighted word:</span>
+                <div class="insert-buttons">
+                    <button id="insertBeforeBtn" class="btn-insert">Insert Before</button>
+                    <button id="insertAfterBtn" class="btn-insert">Insert After</button>
+                </div>
+                <div class="move-row">
+                    <button id="moveLeftBtn" class="btn-move">←</button>
+                    <button id="cancelInsertBtn" class="btn-cancel-insert">Cancel</button>
+                    <button id="moveRightBtn" class="btn-move">→</button>
+                </div>
+            </div>
+            
+            <div id="dropZone" class="drop-zone"></div>
+
+            <div class="pool-title">Scrambled Word Pieces <span class="hint-text">(Tap cards to pick)</span></div>
+            <div id="wordPool" class="word-pool"></div>
+            
+            <!-- Success block -->
+            <div id="successBlock" class="success-message hidden">
+                <span>🎉 Well done! You've perfectly completed the verse from memory!</span>
+                
+                <!-- Curriculum success buttons -->
+                <div class="success-nav" id="curriculumSuccessNav">
+                    <button class="btn-next" id="nextTrackBtn">Next Verse ➔</button>
+                    <div class="success-second-row">
+                        <button class="btn-retry" id="retryBtn">Retry</button>
+                        <button class="btn-back-menu" id="backToDirBtn">Back to Menu</button>
+                    </div>
+                </div>
+
+                <!-- Custom success – only Retry -->
+                <div class="success-nav hidden" id="customSuccessNav">
+                    <button class="btn-next" id="customRetryBtn">Retry</button>
+                </div>
+            </div>
+
+            <!-- Status (curriculum only) -->
+            <div id="puzzleStatus" class="puzzle-status">Status: Not Done</div>
+
+            <!-- Custom verse – Back to Options always at the very bottom -->
+            <div id="customBottomBack" class="custom-bottom-back hidden">
+                <button class="btn-custom-back" id="customBackBtn">Back to Options</button>
+            </div>
         </div>
     </div>
 
-    <!-- BOOK MODAL -->
-    <div id="enochModal" class="modal">
+    <!-- OPTIONS MODAL -->
+    <div id="optionsModal" class="modal">
+        <div class="modal-content options-content">
+            <h3>Options</h3>
+            
+            <div class="option-row">
+                <label for="darkModeToggle"><strong id="modeLabel">Night Mode</strong></label>
+                <label class="switch">
+                    <input type="checkbox" id="darkModeToggle">
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <!-- 1. Memorize a Custom Verse -->
+            <div class="options-section">
+                <div class="section-header left-align" id="customVerseToggleBtn">Memorize a Custom Verse ▾</div>
+                <div id="customVerseContent" class="section-content hidden">
+                    <label class="field-label">Add Custom Verse Text:</label>
+                    <textarea id="verseInput" placeholder="Type or paste any target verse here..."></textarea>
+                    
+                    <label class="field-label">Verse Reference:</label>
+                    <input type="text" id="referenceInput" placeholder="e.g., John 3:16">
+                    
+                    <button id="generateBtn">Start Custom Verse</button>
+                </div>
+            </div>
+
+            <!-- 2. Alternative Translations -->
+            <div class="options-section">
+                <div class="section-header" id="langToggleBtn">Alternative Translations ▾</div>
+                <div id="langContent" class="section-content hidden">
+                    <p class="lang-desc">Different Bible translations add crucial context missed in English. Wherever available, I’ve included original Hebrew or Greek insights to capture these deeper meanings.</p>
+                    
+                    <div class="divider"></div>
+                    <p class="instruction-text">Select drop-down to see verse translation.</p>
+                    <button class="btn-expand-all" id="expandAllTop">Expand ▾</button>
+
+                    <!-- Hebrew -->
+                    <div class="lang-subsection">
+                        <div class="lang-header hebrew-header" id="hebrewToggleBtn">Hebrew ▾</div>
+                        <div id="hebrewContent" class="lang-subcontent hidden">
+                            <p class="instruction-text" style="text-align:left;">King David’s prayer of praise, echoed by the doxology ending of the Lord’s Prayer.</p>
+                            <div class="verse-dropdown" data-ref="1 Chronicles 29:11">
+                                <div class="verse-title" data-verse-toggle>1 Chronicles 29:11 ▾</div>
+                                <div class="verse-body hidden">
+                                    <span class="orig" dir="rtl">לְךָ יְהוָה הַגְּדֻלָּה וְהַגְּבוּרָה וְהַתִּפְאֶרֶת וְהַנֵּצַח וְהַהוֹד כִּי־כֹל בַּשָּׁמַיִם וּבָאָרֶץ לְךָ יְהוָה הַמַּמְלָכָה וְהַמִּתְנַשֵּׂא לְכֹל לְרֹאשׁ</span><br>
+                                    <em>Lekha YHWH hagedullah vehagevurah vehatif’eret vehanetsach vehahod ki-khol bashamayim uva’arets lekha YHWH hamamlakhah vehamitnasse lekhol lerosh</em><br><br>
+                                    <strong>Literal:</strong> “To you, Yahweh, is the greatness and the power and the glory and the victory and the majesty, for all in the heavens and in the earth; to you, Yahweh, is the kingdom, and the one exalting himself as head over all.”
+                                    <div class="english-line"></div>
+                                </div>
+                            </div>
+                            <div class="divider"></div>
+                        </div>
+                    </div>
+
+                    <!-- Greek -->
+                    <div class="lang-subsection">
+                        <div class="lang-header greek-header" id="greekToggleBtn">Greek ▾</div>
+                        <div id="greekContent" class="lang-subcontent hidden">
+                            <div class="verse-dropdown" data-ref="Matthew 6:9">
+                                <div class="verse-title" data-verse-toggle>Matthew 6:9 ▾</div>
+                                <div class="verse-body hidden">
+                                    <span class="orig">Πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς· ἁγιασθήτω τὸ ὄνομά σου·</span><br>
+                                    <em>Pater hēmōn ho en tois ouranois; hagiasthētō to onoma sou;</em><br><br>
+                                    <strong>Literal:</strong> “Father of us, the [one] in the heavens, let it be hallowed, the name of you.”
+                                    <div class="english-line"></div>
+                                </div>
+                            </div>
+                            <div class="divider"></div>
+                            <div class="verse-dropdown" data-ref="Matthew 6:10">
+                                <div class="verse-title" data-verse-toggle>Matthew 6:10 ▾</div>
+                                <div class="verse-body hidden">
+                                    <span class="orig">ἐλθέτω ἡ βασιλεία σου· γενηθήτω τὸ θέλημά σου, ὡς ἐν οὐρανῷ καὶ ἐπὶ γῆς·</span><br>
+                                    <em>Elthetō hē basileia sou; genēthētō to thelēma sou, hōs en ouranō kai epi gēs;</em><br><br>
+                                    <strong>Literal:</strong> “Let it come, the kingdom of you; let it come to be, the will of you, as in heaven, also upon earth.”
+                                    <div class="english-line"></div>
+                                </div>
+                            </div>
+                            <div class="divider"></div>
+                            <div class="verse-dropdown" data-ref="Matthew 6:11">
+                                <div class="verse-title" data-verse-toggle>Matthew 6:11 ▾</div>
+                                <div class="verse-body hidden">
+                                    <span class="orig">τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ἡμῖν σήμερον·</span><br>
+                                    <em>Ton arton hēmōn ton epiousion dos hēmin sēmeron;</em><br><br>
+                                    <strong>Literal:</strong> “The bread of us, the daily [bread], give to us today.”
+                                    <div class="english-line"></div>
+                                </div>
+                            </div>
+                            <div class="divider"></div>
+                            <div class="verse-dropdown" data-ref="Matthew 6:12">
+                                <div class="verse-title" data-verse-toggle>Matthew 6:12 ▾</div>
+                                <div class="verse-body hidden">
+                                    <span class="orig">καὶ ἄφες ἡμῖν τὰ ὀφειλήματα ἡμῶν, ὡς καὶ ἡμεῖς ἀφήκαμεν τοῖς ὀφειλέταις ἡμῶν·</span><br>
+                                    <em>Kai aphes hēmin ta opheilēmata hēmōn, hōs kai hēmeis aphēkamen tois opheiletais hēmōn;</em><br><br>
+                                    <strong>Literal:</strong> “And forgive us the debts of us, as also we have forgiven the debtors of us.”
+                                    <div class="english-line"></div>
+                                </div>
+                            </div>
+                            <div class="divider"></div>
+                            <div class="verse-dropdown" data-ref="Matthew 6:13a">
+                                <div class="verse-title" data-verse-toggle>Matthew 6:13a ▾</div>
+                                <div class="verse-body hidden">
+                                    <span class="orig">καὶ μὴ εἰσενέγκῃς ἡμᾶς εἰς πειρασμόν, ἀλλὰ ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ.</span><br>
+                                    <em>Kai mē eisenenkēs hēmas eis peirasmon, alla rhysai hēmas apo tou ponērou.</em><br><br>
+                                    <strong>Literal:</strong> “And do not bring us into temptation, but deliver us from the evil [one].”
+                                    <div class="english-line"></div>
+                                </div>
+                            </div>
+                            <div class="divider"></div>
+                            <div class="verse-dropdown" data-ref="Matthew 6:13b">
+                                <div class="verse-title" data-verse-toggle>Matthew 6:13b · Doxology (later manuscripts) ▾</div>
+                                <div class="verse-body hidden">
+                                    <span class="orig">ὅτι σοῦ ἐστιν ἡ βασιλεία καὶ ἡ δύναμις καὶ ἡ δόξα εἰς τοὺς αἰῶνας. ἀμήν.</span><br>
+                                    <em>Hoti sou estin hē basileia kai hē dynamis kai hē doxa eis tous aiōnas. amēn.</em><br><br>
+                                    <strong>Literal:</strong> “For of you is the kingdom and the power and the glory unto the ages. Amen.”
+                                    <div class="english-line"></div>
+                                </div>
+                            </div>
+                            <div class="divider"></div>
+                        </div>
+                    </div>
+
+                    <button class="btn-expand-all" id="expandAllBottom">Expand ▾</button>
+                </div>
+            </div>
+
+            <!-- 3. Background Music -->
+            <div class="options-section">
+                <div class="section-header" id="musicSectionToggleBtn">Background Music ▾</div>
+                <div id="musicSectionContent" class="section-content hidden">
+                    <div id="musicControls" class="music-controls">
+                        <p class="music-title" id="currentSongTitle">Apricot Tree</p>
+                        
+                        <div class="music-buttons">
+                            <button id="playPauseBtn" class="btn-music btn-play">Play</button>
+                            <div class="music-second-row">
+                                <button id="muteMusicBtn" class="btn-music">Mute</button>
+                                <button id="restartMusicBtn" class="btn-music">Restart</button>
+                            </div>
+                        </div>
+                        
+                        <button id="selectSongBtn" class="text-btn select-song-btn">Select Song</button>
+                        
+                        <audio id="bgMusic" loop preload="none">
+                            <source id="audioSource" src="https://archive.org/download/09-apricot-tree/59.%20Djivan%20Gasparyan%20-%20Moon%20Shines%20At%20Night%20%28CD%20RIP%29/09%20Apricot%20Tree.FLAC" type="audio/flac">
+                        </audio>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Reset -->
+            <div class="options-section">
+                <div class="section-header" id="resetToggleBtn">Reset ▾</div>
+                <div id="resetContent" class="section-content hidden">
+                    <p class="reset-desc">
+                        This will reset all verses that are currently marked as “Mastered” back to “Not Done”. 
+                        It will also clear the unlocked Devotional so it becomes locked again until you complete every verse (or use the secret unlock).
+                    </p>
+                    <button id="resetProgressBtn" class="btn-reset">Reset All Progress</button>
+
+                    <div class="divider"></div>
+
+                    <div class="hint-toggle" id="devotionalHintToggle">Devotional Hint ▾</div>
+                    <div id="devotionalHintContent" class="hint-content hidden">
+                        <p>
+                            <strong>Secret unlock:</strong> On the main screen, press and hold the locked Devotional button for about 3 seconds. 
+                            It will unlock even if you have not finished every verse.
+                        </p>
+                        <p>
+                            If you are having trouble completing the full curriculum, you can use this hint (or “cheat”) to unlock the Devotional message at any time.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <button id="closeOptionsBtn" class="btn-close-modal" style="margin-top: 16px;">Close Options</button>
+
+            <!-- Updates (volume update date) -->
+            <p class="updates-date options-updates" id="updatesLine"><strong>Updates:</strong> Volume 2 test draft started 12/22/2026</p>
+        </div>
+    </div>
+
+    <!-- SELECT SONG MODAL -->
+    <div id="songSelectModal" class="modal">
         <div class="modal-content">
-            <h3>The First Book of Adam &amp; Eve</h3>
+            <h3>Select a Song</h3>
+            <p class="song-subtitle">Songs by Djivan Gasparyan</p>
+            <div class="song-list">
+                <button class="song-option" data-src="https://archive.org/download/09-apricot-tree/59.%20Djivan%20Gasparyan%20-%20Moon%20Shines%20At%20Night%20%28CD%20RIP%29/09%20Apricot%20Tree.FLAC" data-title="Apricot Tree">Apricot Tree</button>
+                <button class="song-option" data-src="https://archive.org/download/06-your-strong-mind/46.%20I%20Will%20Not%20Be%20Sad%20In%20This%20World%20-%20Djivan%20Gasparyan%20%28CD%20RIP%29/06%20Your%20Strong%20Mind.FLAC" data-title="Your Strong Mind">Your Strong Mind</button>
+                <button class="song-option" data-src="https://archive.org/download/02-erzerum-dance-tunes/61.%20Djivan%20Gasparyan%20-%20Apricots%20From%20Eden%20%28CD%20RIP%29/02%20Erzerum%20Dance%20Tunes.FLAC" data-title="Erzerum Dance Tunes">Erzerum Dance Tunes</button>
+            </div>
+            <button id="closeSongSelectBtn" class="btn-close-modal">Back</button>
+        </div>
+    </div>
 
-            <!-- ABOUT -->
-            <div class="accordion-item">
-                <button class="accordion-header main-header" data-target="aboutContent">
-                    About
-                    <span class="accordion-icon">▼</span>
-                </button>
-                <div class="accordion-content" id="aboutContent">
-                    <div class="about-text">
-                        <h4>Historical &amp; Textual Background</h4>
-                        <p>The First Book of Adam and Eve is the opening portion of an ancient Christian work known as <em>The Conflict of Adam and Eve with Satan</em> (in Ethiopic, <em>Gadla Adam</em>, &ldquo;The Book of Adam&rdquo;). It is an apocryphal, or pseudepigraphal, writing: it is not part of the biblical canon, but it was treasured in Eastern Christian tradition, especially in Ethiopia.</p>
-                        <p>The work survives in Ethiopic (Ge&rsquo;ez) and in Arabic, and scholars generally date it to the 5th&ndash;6th centuries AD. The Ethiopic text is thought to have been translated from an Arabic original, which may itself rest on older traditions. It retells and greatly expands the Genesis account of Adam and Eve after the expulsion from Eden, and it continues through the lives of the early patriarchs.</p>
+    <!-- HINT MODAL -->
+    <div id="hintModal" class="modal">
+        <div class="modal-content">
+            <h3 id="hintRef"></h3>
+            <p id="hintPhrase" class="hint-phrase"></p>
+            <button id="seeFullVerseBtn" class="btn-see-full">See Full Verse</button>
+            <p id="hintText" class="full-verse hidden"></p>
+            <button id="closeHintBtn" class="btn-close-modal">Close</button>
+        </div>
+    </div>
 
-                        <h4>Translation History</h4>
-                        <p>The text was first translated from Ethiopic into German by August Dillmann, and an English translation by <strong>S. C. Malan</strong> followed in <strong>1882</strong>, published as <em>The Book of Adam and Eve, also called The Conflict of Adam and Eve with Satan</em>. In <strong>1926</strong>, editor <strong>Rutherford Hayes Platt, Jr.</strong> included the first half of Malan&rsquo;s translation in <em>The Forgotten Books of Eden</em>, dividing it into &ldquo;The First Book of Adam and Eve&rdquo; and &ldquo;The Second Book of Adam and Eve.&rdquo; This edition made the book widely known to modern readers, and it is the text read in the LibriVox audiobook on this page.</p>
+    <!-- REWARD / DEVOTIONAL MODAL -->
+    <div id="rewardModal" class="modal">
+        <div class="modal-content reward-content">
+            <h2 class="devotional-title">The Lord’s Prayer – Praying as Jesus Taught Us</h2>
+            <div class="divider"></div>
+            
+            <p>Congratulations on finishing every section of the Lord’s Prayer!</p>
+            
+            <div class="divider"></div>
+            
+            <h3 class="devotional-heading">Devotional</h3>
+            
+            <div class="devotional-body">
+                <p>When His disciples asked Him how to pray, Jesus taught them to begin with relationship: <em>“Our Father in heaven, hallowed be your name”</em> <span class="verse-ref">(Matthew 6:9)</span>. Before we bring our needs, we lift our eyes to our Father and honor His holy name.</p>
+                
+                <p><em>“Your kingdom come, your will be done, on earth as it is in heaven”</em> <span class="verse-ref">(Matthew 6:10)</span>. Prayer aligns our hearts with God’s purposes, asking that His reign and His will shape our lives and our world.</p>
+                
+                <p><em>“Give us this day our daily bread”</em> <span class="verse-ref">(Matthew 6:11)</span>. God cares about our daily needs, and He invites us to depend on Him one day at a time.</p>
+                
+                <p><em>“And forgive us our debts, as we also have forgiven our debtors”</em> <span class="verse-ref">(Matthew 6:12)</span>. Having received God’s forgiveness, we are called to extend that same forgiveness to others.</p>
+                
+                <p><em>“And lead us not into temptation, but deliver us from evil”</em> <span class="verse-ref">(Matthew 6:13a)</span>. We ask our Father to guard us, guide us, and rescue us from the evil one.</p>
 
-                        <h4>Structure</h4>
-                        <p>The First Book of Adam and Eve is made up of <strong>79 chapters</strong>. It opens with Adam and Eve leaving the garden and follows them through:</p>
-                        <ul>
-                            <li><strong>The expulsion from Eden</strong> and their grief at being separated from the garden.</li>
-                            <li><strong>Life in the Cave of Treasures</strong>, where they mourn, fast, and pray.</li>
-                            <li><strong>Trials and temptations</strong>, as Satan repeatedly tries to deceive and destroy them.</li>
-                            <li><strong>Early family life</strong>, including the birth of Cain and Abel, Cain&rsquo;s offering and jealousy, and Abel&rsquo;s murder.</li>
-                            <li><strong>The covenant promise of redemption</strong>, in which God promises to save Adam after 5,500 years.</li>
-                        </ul>
-
-                        <h4>Key Themes</h4>
-                        <ul>
-                            <li><strong>Repentance:</strong> Adam and Eve confess their sin and seek God&rsquo;s forgiveness through prayer, fasting, and sorrow.</li>
-                            <li><strong>Spiritual warfare:</strong> Satan&rsquo;s deceptions are shown in many forms, and the book stresses watchfulness and trust in God.</li>
-                            <li><strong>Divine mercy and providence:</strong> Even in judgment, God comforts, protects, and sustains the first couple.</li>
-                            <li><strong>Christological foreshadowing:</strong> God&rsquo;s promise that His Word will come to save Adam is read by Christian readers as pointing ahead to the coming of Christ.</li>
-                        </ul>
-                    </div>
-                </div>
+                <p><strong>Missing Ending / Doxology Variation:</strong> <em>“For thine is the kingdom, and the power, and the glory, for ever. Amen.”</em> <span class="verse-ref">(Matthew 6:13b)</span>. This traditional ending turns the prayer into praise, echoing King David’s words, <em>“Yours is the kingdom, O LORD”</em> <span class="verse-ref">(1 Chronicles 29:11)</span>.</p>
+                
+                <p class="closing">Pray as Jesus taught. Come to the Father with trust, seek His kingdom, depend on His provision, forgive as you have been forgiven, and rest in His deliverance.</p>
             </div>
 
-            <!-- LISTEN TO AUDIO -->
-            <div class="accordion-item">
-                <button class="accordion-header main-header" data-target="listenContent">
-                    Listen to Audio
-                    <span class="accordion-icon">▼</span>
-                </button>
-                <div class="accordion-content" id="listenContent">
+            <div class="divider"></div>
 
-                    <!-- THE FIRST BOOK OF ADAM AND EVE (LibriVox) -->
-                    <div class="book-section-header">THE FIRST BOOK OF ADAM &amp; EVE</div>
-
-                    <!-- 0 - Prologue -->
-                    <div class="accordion-item nested">
-                        <button class="accordion-header nested-header" data-target="ch0">
-                            0 - Prologue
-                            <span class="accordion-icon">▼</span>
-                        </button>
-                        <div class="accordion-content nested-content" id="ch0">
-                            <div class="chapter-block">
-                                <audio preload="metadata">
-                                    <source src="https://archive.org/download/firstbook_adameve_1001_librivox/adamandeve1_0_platt.mp3" type="audio/mpeg">
-                                </audio>
-                                <div class="progress-container">
-                                    <span class="current-time">0:00</span>
-                                    <input type="range" class="progress-bar" value="0" min="0" max="100" step="0.1">
-                                    <span class="total-time">0:00</span>
-                                </div>
-                                <button class="player-btn primary play-pause-btn">Play</button>
-                                <div class="seek-controls">
-                                    <button class="player-btn rewind-btn">−15s</button>
-                                    <button class="player-btn restart-btn">Restart</button>
-                                    <button class="player-btn forward-btn">+15s</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 1 - Chapters 1-10 -->
-                    <div class="accordion-item nested">
-                        <button class="accordion-header nested-header" data-target="ch1">
-                            1 - Chapters 1-10
-                            <span class="accordion-icon">▼</span>
-                        </button>
-                        <div class="accordion-content nested-content" id="ch1">
-                            <div class="chapter-block">
-                                <audio preload="metadata">
-                                    <source src="https://archive.org/download/firstbook_adameve_1001_librivox/adamandeve1_1_platt.mp3" type="audio/mpeg">
-                                </audio>
-                                <div class="progress-container">
-                                    <span class="current-time">0:00</span>
-                                    <input type="range" class="progress-bar" value="0" min="0" max="100" step="0.1">
-                                    <span class="total-time">0:00</span>
-                                </div>
-                                <button class="player-btn primary play-pause-btn">Play</button>
-                                <div class="seek-controls">
-                                    <button class="player-btn rewind-btn">−15s</button>
-                                    <button class="player-btn restart-btn">Restart</button>
-                                    <button class="player-btn forward-btn">+15s</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 2 - Chapters 11-20 -->
-                    <div class="accordion-item nested">
-                        <button class="accordion-header nested-header" data-target="ch2">
-                            2 - Chapters 11-20
-                            <span class="accordion-icon">▼</span>
-                        </button>
-                        <div class="accordion-content nested-content" id="ch2">
-                            <div class="chapter-block">
-                                <audio preload="metadata">
-                                    <source src="https://archive.org/download/firstbook_adameve_1001_librivox/adamandeve1_2_platt.mp3" type="audio/mpeg">
-                                </audio>
-                                <div class="progress-container">
-                                    <span class="current-time">0:00</span>
-                                    <input type="range" class="progress-bar" value="0" min="0" max="100" step="0.1">
-                                    <span class="total-time">0:00</span>
-                                </div>
-                                <button class="player-btn primary play-pause-btn">Play</button>
-                                <div class="seek-controls">
-                                    <button class="player-btn rewind-btn">−15s</button>
-                                    <button class="player-btn restart-btn">Restart</button>
-                                    <button class="player-btn forward-btn">+15s</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 3 - Chapters 21-30 -->
-                    <div class="accordion-item nested">
-                        <button class="accordion-header nested-header" data-target="ch3">
-                            3 - Chapters 21-30
-                            <span class="accordion-icon">▼</span>
-                        </button>
-                        <div class="accordion-content nested-content" id="ch3">
-                            <div class="chapter-block">
-                                <audio preload="metadata">
-                                    <source src="https://archive.org/download/firstbook_adameve_1001_librivox/adamandeve1_3_platt.mp3" type="audio/mpeg">
-                                </audio>
-                                <div class="progress-container">
-                                    <span class="current-time">0:00</span>
-                                    <input type="range" class="progress-bar" value="0" min="0" max="100" step="0.1">
-                                    <span class="total-time">0:00</span>
-                                </div>
-                                <button class="player-btn primary play-pause-btn">Play</button>
-                                <div class="seek-controls">
-                                    <button class="player-btn rewind-btn">−15s</button>
-                                    <button class="player-btn restart-btn">Restart</button>
-                                    <button class="player-btn forward-btn">+15s</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 4 - Chapters 31-40 -->
-                    <div class="accordion-item nested">
-                        <button class="accordion-header nested-header" data-target="ch4">
-                            4 - Chapters 31-40
-                            <span class="accordion-icon">▼</span>
-                        </button>
-                        <div class="accordion-content nested-content" id="ch4">
-                            <div class="chapter-block">
-                                <audio preload="metadata">
-                                    <source src="https://archive.org/download/firstbook_adameve_1001_librivox/adamandeve1_4_platt.mp3" type="audio/mpeg">
-                                </audio>
-                                <div class="progress-container">
-                                    <span class="current-time">0:00</span>
-                                    <input type="range" class="progress-bar" value="0" min="0" max="100" step="0.1">
-                                    <span class="total-time">0:00</span>
-                                </div>
-                                <button class="player-btn primary play-pause-btn">Play</button>
-                                <div class="seek-controls">
-                                    <button class="player-btn rewind-btn">−15s</button>
-                                    <button class="player-btn restart-btn">Restart</button>
-                                    <button class="player-btn forward-btn">+15s</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 5 - Chapters 41-50 -->
-                    <div class="accordion-item nested">
-                        <button class="accordion-header nested-header" data-target="ch5">
-                            5 - Chapters 41-50
-                            <span class="accordion-icon">▼</span>
-                        </button>
-                        <div class="accordion-content nested-content" id="ch5">
-                            <div class="chapter-block">
-                                <audio preload="metadata">
-                                    <source src="https://archive.org/download/firstbook_adameve_1001_librivox/adamandeve1_5_platt.mp3" type="audio/mpeg">
-                                </audio>
-                                <div class="progress-container">
-                                    <span class="current-time">0:00</span>
-                                    <input type="range" class="progress-bar" value="0" min="0" max="100" step="0.1">
-                                    <span class="total-time">0:00</span>
-                                </div>
-                                <button class="player-btn primary play-pause-btn">Play</button>
-                                <div class="seek-controls">
-                                    <button class="player-btn rewind-btn">−15s</button>
-                                    <button class="player-btn restart-btn">Restart</button>
-                                    <button class="player-btn forward-btn">+15s</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 6 - Chapters 51-60 -->
-                    <div class="accordion-item nested">
-                        <button class="accordion-header nested-header" data-target="ch6">
-                            6 - Chapters 51-60
-                            <span class="accordion-icon">▼</span>
-                        </button>
-                        <div class="accordion-content nested-content" id="ch6">
-                            <div class="chapter-block">
-                                <audio preload="metadata">
-                                    <source src="https://archive.org/download/firstbook_adameve_1001_librivox/adamandeve1_6_platt.mp3" type="audio/mpeg">
-                                </audio>
-                                <div class="progress-container">
-                                    <span class="current-time">0:00</span>
-                                    <input type="range" class="progress-bar" value="0" min="0" max="100" step="0.1">
-                                    <span class="total-time">0:00</span>
-                                </div>
-                                <button class="player-btn primary play-pause-btn">Play</button>
-                                <div class="seek-controls">
-                                    <button class="player-btn rewind-btn">−15s</button>
-                                    <button class="player-btn restart-btn">Restart</button>
-                                    <button class="player-btn forward-btn">+15s</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 7 - Chapters 61-70 -->
-                    <div class="accordion-item nested">
-                        <button class="accordion-header nested-header" data-target="ch7">
-                            7 - Chapters 61-70
-                            <span class="accordion-icon">▼</span>
-                        </button>
-                        <div class="accordion-content nested-content" id="ch7">
-                            <div class="chapter-block">
-                                <audio preload="metadata">
-                                    <source src="https://archive.org/download/firstbook_adameve_1001_librivox/adamandeve1_7_platt.mp3" type="audio/mpeg">
-                                </audio>
-                                <div class="progress-container">
-                                    <span class="current-time">0:00</span>
-                                    <input type="range" class="progress-bar" value="0" min="0" max="100" step="0.1">
-                                    <span class="total-time">0:00</span>
-                                </div>
-                                <button class="player-btn primary play-pause-btn">Play</button>
-                                <div class="seek-controls">
-                                    <button class="player-btn rewind-btn">−15s</button>
-                                    <button class="player-btn restart-btn">Restart</button>
-                                    <button class="player-btn forward-btn">+15s</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 8 - Chapters 71-79 -->
-                    <div class="accordion-item nested">
-                        <button class="accordion-header nested-header" data-target="ch8">
-                            8 - Chapters 71-79
-                            <span class="accordion-icon">▼</span>
-                        </button>
-                        <div class="accordion-content nested-content" id="ch8">
-                            <div class="chapter-block">
-                                <audio preload="metadata">
-                                    <source src="https://archive.org/download/firstbook_adameve_1001_librivox/adamandeve1_8_platt.mp3" type="audio/mpeg">
-                                </audio>
-                                <div class="progress-container">
-                                    <span class="current-time">0:00</span>
-                                    <input type="range" class="progress-bar" value="0" min="0" max="100" step="0.1">
-                                    <span class="total-time">0:00</span>
-                                </div>
-                                <button class="player-btn primary play-pause-btn">Play</button>
-                                <div class="seek-controls">
-                                    <button class="player-btn rewind-btn">−15s</button>
-                                    <button class="player-btn restart-btn">Restart</button>
-                                    <button class="player-btn forward-btn">+15s</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-
-                </div>
+            <h3 class="devotional-heading">Learn More: The Missing Ending</h3>
+            <div class="devotional-body study-note-inline">
+                <p>Three Bibles from Dr. Lewis’s own collection appear throughout: a <strong>1582 Douay-Rheims New Testament</strong>, translated from the Latin Vulgate and <strong>missing the doxology entirely</strong>, and a <strong>1685 King James Bible</strong>, <strong>carrying the full ending</strong>. Also shown: a <strong>Hebrew Tanakh</strong>, opened to its traditional final book, <strong>Chronicles</strong>, the same book Jesus references when he speaks of the righteous blood <em>“from Abel to Zechariah”</em> <span class="verse-ref">(Matthew 23:35)</span>.</p>
+                <p>The earliest Greek manuscripts, such as Codex Sinaiticus and Codex Vaticanus, end the prayer at <em>“deliver us from evil.”</em> Later manuscripts in the Byzantine tradition, which stands behind the King James Bible, include the doxology, and it has been prayed in Christian worship for centuries.</p>
+                <p>The language of the doxology closely echoes <span class="verse-ref">1 Chronicles 29:11</span>, from Chronicles, the closing book of the Hebrew Scriptures, where David praises God: <em>“Yours, O LORD, is the greatness and the power and the glory and the victory and the majesty… Yours is the kingdom, O LORD.”</em></p>
             </div>
 
-            <!-- READ THE BOOK -->
-            <div class="accordion-item">
-                <button class="accordion-header main-header" data-target="readContent">
-                    Read the Book
-                    <span class="accordion-icon">▼</span>
-                </button>
-                <div class="accordion-content" id="readContent">
-                    <a href="https://archive.org/download/bookofadameveals00malaiala/bookofadameveals00malaiala.pdf"
-                       class="download-btn" target="_blank" rel="noopener">
-                        Download PDF
-                        <small>The Book of Adam and Eve &middot; S. C. Malan translation (1882)</small>
-                    </a>
-                </div>
-            </div>
+            <div class="divider"></div>
 
-            <!-- REFERENCES -->
-            <div class="accordion-item">
-                <button class="accordion-header main-header" data-target="refContent">
-                    References
-                    <span class="accordion-icon">▼</span>
-                </button>
-                <div class="accordion-content" id="refContent">
-                    <a href="https://en.wikipedia.org/wiki/Conflict_of_Adam_and_Eve_with_Satan" 
-                       class="download-btn wiki-btn" target="_blank" rel="noopener">
-                        Wikipedia: Conflict of Adam and Eve with Satan
-                    </a>
-                </div>
+            <div class="devotional-verse-select">
+                <label for="devotionalVerseSelect"><strong>View a Section:</strong></label>
+                <select id="devotionalVerseSelect">
+                    <option value="">— Select a section —</option>
+                    <option value="Matthew 6:9">Matthew 6:9</option>
+                    <option value="Matthew 6:10">Matthew 6:10</option>
+                    <option value="Matthew 6:11">Matthew 6:11</option>
+                    <option value="Matthew 6:12">Matthew 6:12</option>
+                    <option value="Matthew 6:13a">Matthew 6:13a · Standard Ending</option>
+                    <option value="Matthew 6:13b">Matthew 6:13b · Missing Ending / Doxology Variation</option>
+                    <option value="Matthew 6:9-13a">Matthew 6:9–13a · Full Prayer (Standard Ending)</option>
+                    <option value="Matthew 6:9-13b">Matthew 6:9–13 · Full Prayer with Doxology Variation</option>
+                </select>
+                <div id="devotionalVerseDisplay" class="devotional-verse-display hidden"></div>
             </div>
+            
+            <button id="closeRewardBtn">Close Devotional Message</button>
+        </div>
+    </div>
 
-            <button id="closeEnochBtn" class="btn-back">Back</button>
+    <!-- LOCKED DEVOTIONAL POPUP -->
+    <div id="lockedModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="lockedModalText">
+        <div class="modal-content locked-content">
+            <div class="locked-icon" aria-hidden="true">&#128274;</div>
+            <p id="lockedModalText" class="locked-text">Complete all curriculum to unlock.</p>
+            <button id="closeLockedBtn" class="btn-close-modal" type="button">OK</button>
         </div>
     </div>
 

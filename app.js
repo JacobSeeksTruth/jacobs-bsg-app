@@ -23,7 +23,17 @@ document.addEventListener('DOMContentLoaded', () => {
     // ===== Night / Light Mode =====
     function applyTheme(isDark) {
         document.body.classList.toggle('dark-mode', isDark);
-        if (themeToggleBtn) themeToggleBtn.textContent = isDark ? 'Light Mode' : 'Night Mode';
+        if (themeToggleBtn) {
+            const icon = themeToggleBtn.querySelector('.tt-icon');
+            const lbl = themeToggleBtn.querySelector('.tt-label');
+            if (icon && lbl) {
+                icon.innerHTML = isDark ? '&#9728;' : '&#9790;';
+                lbl.textContent = isDark ? 'Light' : 'Night';
+                themeToggleBtn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+            } else {
+                themeToggleBtn.textContent = isDark ? 'Light Mode' : 'Night Mode';
+            }
+        }
         localStorage.setItem('mainMenuDarkMode', isDark ? 'true' : 'false');
     }
 

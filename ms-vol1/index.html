@@ -15,12 +15,12 @@
         <div class="hero-top">
             <div class="brand"><span class="brand-mark" aria-hidden="true">&#10022;</span> Jacob Seeks Truth <span class="dot">&middot;</span> Bible Study Guide</div>
             <div class="header-buttons">
-                <button id="themeToggleBtn" class="theme-btn">Night Mode</button>
+                <button id="themeToggleBtn" class="theme-toggle" type="button" aria-label="Switch between light and night mode"><span class="tt-icon" aria-hidden="true">&#9790;</span><span class="tt-label">Night</span></button>
             </div>
         </div>
         <div class="header hero-main">
             <p class="eyebrow">Memorize Scripture &middot; Volume 1</p>
-            <h1>Walking in<br>God’s Love</h1>
+            <h1>Walking in<br><span class="tone">God’s Love</span></h1>
             <div class="rule" aria-hidden="true"><i></i></div>
             <p class="subtitle">Study and memorize ten foundational verses from Scripture.</p>
         </div>
@@ -47,13 +47,14 @@
                 <div id="rewardContainer"></div>
             </div>
 
-            <button id="optionsBtn" class="btn-options">Options</button>
-
             <a id="downloadGuideBtn" class="btn-download" href="https://shop.beacons.ai/jacobseekstruth/e6d8bf01-234a-4347-a2ef-042fa18c832b" target="_blank" rel="noopener">
                 Download Full Study Guide
             </a>
 
-            <footer class="footer"><a href="https://jacobseekstruth.github.io/jacobs-bsg-app/" class="main-menu-btn main-menu-link">Main Menu</a></footer>
+            <footer class="footer">
+                <a href="https://jacobseekstruth.github.io/jacobs-bsg-app/" class="main-menu-btn main-menu-link">Main Menu</a>
+                <button id="optionsBtn" class="options-subtle" type="button" aria-haspopup="dialog"><span aria-hidden="true">&#9881;</span> Options</button>
+            </footer>
         </div>
 
         <!-- GAME VIEW -->
@@ -302,14 +303,6 @@
                 </div>
             </div>
 
-            <!-- 4. Latest Updates -->
-            <div class="options-section">
-                <div class="section-header" id="updatesToggleBtn">Latest Updates ▾</div>
-                <div id="updatesContent" class="section-content hidden">
-                    <p class="updates-date">Published on 11/5/2026</p>
-                </div>
-            </div>
-
             <!-- 5. Reset -->
             <div class="options-section">
                 <div class="section-header" id="resetToggleBtn">Reset ▾</div>
@@ -336,6 +329,9 @@
             </div>
 
             <button id="closeOptionsBtn" class="btn-close-modal" style="margin-top: 16px;">Close Options</button>
+
+            <!-- Updates (volume update date) -->
+            <p class="updates-date options-updates" id="updatesLine"><strong>Updates:</strong> Published on 11/5/2026</p>
         </div>
     </div>
 
@@ -409,6 +405,15 @@
             </div>
             
             <button id="closeRewardBtn">Close Devotional Message</button>
+        </div>
+    </div>
+
+    <!-- LOCKED DEVOTIONAL POPUP -->
+    <div id="lockedModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="lockedModalText">
+        <div class="modal-content locked-content">
+            <div class="locked-icon" aria-hidden="true">&#128274;</div>
+            <p id="lockedModalText" class="locked-text">Complete all curriculum to unlock.</p>
+            <button id="closeLockedBtn" class="btn-close-modal" type="button">OK</button>
         </div>
     </div>
 

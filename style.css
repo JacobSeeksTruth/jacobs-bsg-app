@@ -427,3 +427,116 @@ body.dark-mode .btn-back { border-color: #3D5A82; color: var(--accentL); }
     .modal-content { padding: 28px 26px 24px; }
 }
 :focus-visible { outline: 3px solid var(--accentL); outline-offset: 2px; }
+
+/* =====================================================================
+   Dec 2026 updates: Book Finder-style theme toggle (top right), two-tone
+   blue title, subtle Options link, green Download CTA, locked popup
+   ===================================================================== */
+
+/* Theme toggle – Book Finder pill style, pinned top right */
+.hero-top { flex-wrap: nowrap !important; align-items: center; }
+.hero-top .brand { flex: 1 1 auto !important; min-width: 0; }
+.header-buttons { width: auto !important; flex: none; flex-wrap: nowrap !important; justify-content: flex-end; margin-left: auto; }
+.theme-toggle {
+    flex: none;
+    width: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(169, 203, 247, .12);
+    border: 1px solid rgba(169, 203, 247, .55);
+    color: var(--accentL);
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    min-height: 36px;
+    box-shadow: none;
+    font-family: inherit;
+    line-height: 1.2;
+    transition: background .2s, border-color .2s;
+}
+.theme-toggle:hover { background: rgba(169, 203, 247, .22); border-color: var(--accentL); }
+.theme-toggle .tt-icon { font-size: 14px; line-height: 1; }
+.header-buttons .theme-btn { box-shadow: none; width: auto; }
+
+/* Two-tone title (Book Finder pattern, blue theme) */
+h1 .tone {
+    background: linear-gradient(180deg, #EAF3FF 0%, #BFD9FB 32%, #7FB2F5 62%, #D6E7FD 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+body.dark-mode h1 .tone {
+    background: linear-gradient(180deg, #E3EEFC 0%, #B9D6FB 35%, #6FA6EE 62%, #CFE1FA 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* Subtle Options control in the footer */
+.options-subtle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    width: auto;
+    margin: 12px auto 0;
+    padding: 5px 10px;
+    min-height: 30px;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    color: var(--muted-text) !important;
+    font-size: 13px;
+    font-weight: 600;
+    opacity: .8;
+    border-radius: 8px;
+}
+.footer .options-subtle { display: flex; }
+.options-subtle:hover { opacity: 1; text-decoration: underline; filter: none; }
+
+/* Updates line at the bottom of the Options panel */
+.options-updates {
+    margin: 16px 0 0;
+    padding-top: 12px;
+    border-top: 1px solid var(--border-color);
+    text-align: center;
+    font-size: 13px;
+    color: var(--muted-text);
+}
+.options-updates strong { color: var(--muted-text); font-weight: 700; }
+
+/* Green "Download Full Study Guide" conversion button */
+.btn-download {
+    background: linear-gradient(180deg, #22A355 0%, #16A34A 55%, #15803D 100%) !important;
+    border-color: #86EFAC !important;
+    box-shadow: 0 4px 14px rgba(22, 163, 74, .35) !important;
+    color: #FFFFFF !important;
+}
+.btn-download:hover { filter: brightness(1.07); }
+body.dark-mode .btn-download {
+    background: linear-gradient(180deg, #1F9A50 0%, #15803D 55%, #116632 100%) !important;
+    border-color: #4ADE80 !important;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, .45) !important;
+}
+
+/* Locked devotional is tappable (shows popup) */
+.reward-item.locked { cursor: pointer; }
+.reward-item.locked:hover { border-color: var(--accentL); }
+.locked-content { text-align: center; max-width: 340px; }
+.locked-icon { font-size: 38px; line-height: 1; margin-bottom: 8px; }
+.locked-text {
+    font-family: var(--serif);
+    font-size: 21px;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin: 6px 0 18px;
+}
+
+@media (max-width: 420px) {
+    .hero-top .brand { font-size: 9px; letter-spacing: .06em; }
+    .theme-toggle { padding: 6px 11px; font-size: 12.5px; }
+    .header-buttons .theme-btn { padding: 6px 10px; font-size: 12.5px; }
+}
