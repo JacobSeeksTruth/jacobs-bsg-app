@@ -499,34 +499,71 @@ function setupMusic() {
     const songSelectModal = document.getElementById('songSelectModal');
     const closeSongSelectBtn = document.getElementById('closeSongSelectBtn');
     const currentSongTitle = document.getElementById('currentSongTitle');
+    if (!audio || !playPauseBtn) return;
 
-    audio.pause();
-    audio.currentTime = 0;
+    let playRequestId = 0;
+
+    function setPlayButton(playing) {
+        playPauseBtn.textContent = playing ? 'Pause' : 'Play';
+        playPauseBtn.classList.toggle('btn-pause', playing);
+        playPauseBtn.classList.toggle('btn-play', !playing);
+    }
+
+    // Start playback from inside the tap/click gesture. Only a genuine failure shows a message;
+    // AbortError just means this play request was superseded (e.g., by Pause), so it is ignored.
+    function startPlayback(retried) {
+        const requestId = ++playRequestId;
+        let p;
+        try {
+            p = audio.play();
+        } catch (e) {
+            p = Promise.reject(e);
+        }
+        if (!p || typeof p.then !== 'function') {
+            setPlayButton(!audio.paused);
+            return;
+        }
+        p.then(() => {
+            if (requestId === playRequestId) setPlayButton(true);
+        }).catch((err) => {
+            if (requestId !== playRequestId) return; // superseded by a newer request
+            if (err && err.name === 'AbortError') return;
+            if (!retried) {
+                // Not ready yet: try once more as soon as the audio can play
+                const retry = () => {
+                    audio.removeEventListener('canplay', retry);
+                    if (requestId === playRequestId && audio.paused) startPlayback(true);
+                };
+                audio.addEventListener('canplay', retry);
+                setTimeout(() => {
+                    audio.removeEventListener('canplay', retry);
+                    if (requestId === playRequestId && audio.paused) startPlayback(true);
+                }, 1500);
+                return;
+            }
+            setPlayButton(false);
+            alert('Unable to play audio. Please try again or select a different song.');
+        });
+    }
+
+    // Keep the button in sync with the real audio state
+    audio.addEventListener('playing', () => setPlayButton(true));
+    audio.addEventListener('pause', () => setPlayButton(false));
+    audio.addEventListener('ended', () => setPlayButton(false));
 
     playPauseBtn.addEventListener('click', () => {
         if (audio.paused) {
-            audio.play().then(() => {
-                playPauseBtn.textContent = 'Pause';
-                playPauseBtn.classList.remove('btn-play');
-                playPauseBtn.classList.add('btn-pause');
-            }).catch(() => {
-                alert('Unable to play audio. Please try again or select a different song.');
-            });
+            startPlayback(false);
         } else {
+            playRequestId++;
             audio.pause();
-            playPauseBtn.textContent = 'Play';
-            playPauseBtn.classList.remove('btn-pause');
-            playPauseBtn.classList.add('btn-play');
+            setPlayButton(false);
         }
     });
 
     restartBtn.addEventListener('click', () => {
-        audio.currentTime = 0;
-        audio.play().then(() => {
-            playPauseBtn.textContent = 'Pause';
-            playPauseBtn.classList.remove('btn-play');
-            playPauseBtn.classList.add('btn-pause');
-        }).catch(() => {});
+        try { audio.currentTime = 0; } catch (e) {}
+        startPlayback(false);
     });
 
     muteBtn.addEventListener('click', () => {
@@ -551,17 +588,18 @@ function setupMusic() {
         btn.addEventListener('click', () => {
             const newSrc = btn.getAttribute('data-src');
             const newTitle = btn.getAttribute('data-title');
-            
+            const wasPlaying = !audio.paused;
+
+            playRequestId++;
             audio.pause();
             source.src = newSrc;
+            if (btn.getAttribute('data-type')) source.type = btn.getAttribute('data-type');
             audio.load();
             currentSongTitle.textContent = newTitle;
-            
-            playPauseBtn.textContent = 'Play';
-            playPauseBtn.classList.remove('btn-pause');
-            playPauseBtn.classList.add('btn-play');
-            
+            setPlayButton(false);
+
             songSelectModal.classList.remove('open');
+            if (wasPlaying) startPlayback(false);
         });
     });
 }

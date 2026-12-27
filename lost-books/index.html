@@ -33,6 +33,7 @@
                     <a href="../jacobs-library/" class="menu-item"><span class="mi-icon" aria-hidden="true">&#128218;</span> Jacob&rsquo;s Library</a>
                     <div class="menu-sep"></div>
                     <a href="https://jacobseekstruth.com/" class="menu-item" target="_blank" rel="noopener noreferrer"><span class="mi-icon" aria-hidden="true">&#127760;</span> Jacob Seeks Truth Website <span class="mi-ext" aria-hidden="true">&#8599;</span></a>
+                    <button id="bookmarkBtn" class="menu-item" type="button"><span class="mi-icon" aria-hidden="true">&#128278;</span> Bookmark This Page</button>
                 </nav>
             </div>
         </div>
@@ -89,6 +90,25 @@
             <h3>Coming Soon!</h3>
             <p>This book is not available yet. Check back later.</p>
             <button id="closeComingSoonBtn" class="btn-back">Back</button>
+        </div>
+    </div>
+
+
+    <!-- BOOKMARK HELP POPUP -->
+    <div id="bookmarkModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="bookmarkTitle">
+        <div class="modal-content bookmark-content">
+            <div class="blurb-icon" aria-hidden="true">&#128278;</div>
+            <h3 id="bookmarkTitle">Bookmark This Page</h3>
+            <ul class="bookmark-tips">
+                <li data-tip="apple"><strong>iPhone / iPad:</strong> tap the <strong>Share</strong> button, then <strong>Add Bookmark</strong> or <strong>Add to Home Screen</strong>.</li>
+                <li data-tip="android"><strong>Android (Chrome):</strong> tap the <strong>&#8942;</strong> menu, then the <strong>&#9734;</strong> star.</li>
+                <li data-tip="desktop"><strong>Computer:</strong> press <strong>Ctrl+D</strong> (Windows) or <strong>&#8984;+D</strong> (Mac).</li>
+            </ul>
+            <input type="text" id="bookmarkUrl" class="bookmark-url" readonly aria-label="Page link">
+            <div class="bookmark-actions">
+                <button id="bookmarkCopyBtn" class="btn-bookmark-copy" type="button">Copy link</button>
+                <button id="closeBookmarkBtn" class="btn-close-modal" type="button">Close</button>
+            </div>
         </div>
     </div>
 

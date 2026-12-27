@@ -1,4 +1,60 @@
 
+/* ===== Bookmark this page (hamburger menu) ===== */
+function setupBookmarkButton() {
+    const btn = document.getElementById('bookmarkBtn');
+    if (!btn) return;
+    const modal = document.getElementById('bookmarkModal');
+    const urlInput = document.getElementById('bookmarkUrl');
+    const copyBtn = document.getElementById('bookmarkCopyBtn');
+    const closeBtn = document.getElementById('closeBookmarkBtn');
+    const isApple = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    const isAndroid = /Android/.test(navigator.userAgent);
+
+    function showHelp() {
+        if (!modal) return;
+        if (urlInput) urlInput.value = location.href;
+        if (copyBtn) copyBtn.textContent = 'Copy link';
+        // Highlight the tip that matches this device
+        modal.querySelectorAll('[data-tip]').forEach(li => {
+            const tip = li.getAttribute('data-tip');
+            li.classList.toggle('tip-match', (tip === 'apple' && isApple) || (tip === 'android' && isAndroid) || (tip === 'desktop' && !isApple && !isAndroid));
+        });
+        modal.classList.add('open');
+    }
+    function closeHelp() { modal?.classList.remove('open'); }
+
+    btn.addEventListener('click', async () => {
+        const data = { title: document.title, url: location.href };
+        if (navigator.share) {
+            try {
+                await navigator.share(data);
+                return; // share sheet includes Add Bookmark / Add to Home Screen
+            } catch (err) {
+                if (err && err.name === 'AbortError') return; // user closed the share sheet
+                // share failed or not allowed: fall through to the help popup
+            }
+        }
+        showHelp();
+    });
+
+    copyBtn?.addEventListener('click', async () => {
+        const url = location.href;
+        let ok = false;
+        try {
+            if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(url); ok = true; }
+        } catch (e) { ok = false; }
+        if (!ok && urlInput) {
+            urlInput.focus();
+            urlInput.select();
+            try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        }
+        copyBtn.textContent = ok ? '✓ Copied' : 'Select and copy the link';
+    });
+    closeBtn?.addEventListener('click', closeHelp);
+    modal?.addEventListener('click', (e) => { if (e.target === modal) closeHelp(); });
+}
+
+
 /* ===== Hamburger menu ===== */
 function setupHamburgerMenu() {
     const btn = document.getElementById('menuBtn');
@@ -75,6 +131,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     setupHamburgerMenu();
+    setupBookmarkButton();
 
     // Close app switcher when clicking outside
     document.addEventListener('click', (e) => {

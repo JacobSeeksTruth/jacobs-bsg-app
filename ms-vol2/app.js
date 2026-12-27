@@ -1,4 +1,60 @@
 
+/* ===== Bookmark this page (hamburger menu) ===== */
+function setupBookmarkButton() {
+    const btn = document.getElementById('bookmarkBtn');
+    if (!btn) return;
+    const modal = document.getElementById('bookmarkModal');
+    const urlInput = document.getElementById('bookmarkUrl');
+    const copyBtn = document.getElementById('bookmarkCopyBtn');
+    const closeBtn = document.getElementById('closeBookmarkBtn');
+    const isApple = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    const isAndroid = /Android/.test(navigator.userAgent);
+
+    function showHelp() {
+        if (!modal) return;
+        if (urlInput) urlInput.value = location.href;
+        if (copyBtn) copyBtn.textContent = 'Copy link';
+        // Highlight the tip that matches this device
+        modal.querySelectorAll('[data-tip]').forEach(li => {
+            const tip = li.getAttribute('data-tip');
+            li.classList.toggle('tip-match', (tip === 'apple' && isApple) || (tip === 'android' && isAndroid) || (tip === 'desktop' && !isApple && !isAndroid));
+        });
+        modal.classList.add('open');
+    }
+    function closeHelp() { modal?.classList.remove('open'); }
+
+    btn.addEventListener('click', async () => {
+        const data = { title: document.title, url: location.href };
+        if (navigator.share) {
+            try {
+                await navigator.share(data);
+                return; // share sheet includes Add Bookmark / Add to Home Screen
+            } catch (err) {
+                if (err && err.name === 'AbortError') return; // user closed the share sheet
+                // share failed or not allowed: fall through to the help popup
+            }
+        }
+        showHelp();
+    });
+
+    copyBtn?.addEventListener('click', async () => {
+        const url = location.href;
+        let ok = false;
+        try {
+            if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(url); ok = true; }
+        } catch (e) { ok = false; }
+        if (!ok && urlInput) {
+            urlInput.focus();
+            urlInput.select();
+            try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        }
+        copyBtn.textContent = ok ? '✓ Copied' : 'Select and copy the link';
+    });
+    closeBtn?.addEventListener('click', closeHelp);
+    modal?.addEventListener('click', (e) => { if (e.target === modal) closeHelp(); });
+}
+
+
 /* ===== Hamburger menu ===== */
 function setupHamburgerMenu() {
     const btn = document.getElementById('menuBtn');
@@ -121,10 +177,11 @@ function setExpandAllState(expanded) {
     if (topBtn) topBtn.textContent = expanded ? 'Collapse ▾' : 'Expand ▾';
     if (bottomBtn) bottomBtn.textContent = expanded ? 'Collapse ▾' : 'Expand ▾';
 
-    const hebrewContent = document.getElementById('hebrewContent');
-    const greekContent = document.getElementById('greekContent');
-    if (hebrewContent) hebrewContent.classList.toggle('hidden', !expanded);
-    if (greekContent) greekContent.classList.toggle('hidden', !expanded);
+    ['hebrewContent', 'greekContent', 'aramaicContent', 'latinContent'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.classList.toggle('hidden', !expanded);
+    });
+    document.querySelectorAll('details.wfw').forEach(d => { d.open = expanded; });
 
     document.querySelectorAll('.verse-body').forEach(body => {
         body.classList.toggle('hidden', !expanded);
@@ -528,34 +585,71 @@ function setupMusic() {
     const songSelectModal = document.getElementById('songSelectModal');
     const closeSongSelectBtn = document.getElementById('closeSongSelectBtn');
     const currentSongTitle = document.getElementById('currentSongTitle');
+    if (!audio || !playPauseBtn) return;
 
-    audio.pause();
-    audio.currentTime = 0;
+    let playRequestId = 0;
+
+    function setPlayButton(playing) {
+        playPauseBtn.textContent = playing ? 'Pause' : 'Play';
+        playPauseBtn.classList.toggle('btn-pause', playing);
+        playPauseBtn.classList.toggle('btn-play', !playing);
+    }
+
+    // Start playback from inside the tap/click gesture. Only a genuine failure shows a message;
+    // AbortError just means this play request was superseded (e.g., by Pause), so it is ignored.
+    function startPlayback(retried) {
+        const requestId = ++playRequestId;
+        let p;
+        try {
+            p = audio.play();
+        } catch (e) {
+            p = Promise.reject(e);
+        }
+        if (!p || typeof p.then !== 'function') {
+            setPlayButton(!audio.paused);
+            return;
+        }
+        p.then(() => {
+            if (requestId === playRequestId) setPlayButton(true);
+        }).catch((err) => {
+            if (requestId !== playRequestId) return; // superseded by a newer request
+            if (err && err.name === 'AbortError') return;
+            if (!retried) {
+                // Not ready yet: try once more as soon as the audio can play
+                const retry = () => {
+                    audio.removeEventListener('canplay', retry);
+                    if (requestId === playRequestId && audio.paused) startPlayback(true);
+                };
+                audio.addEventListener('canplay', retry);
+                setTimeout(() => {
+                    audio.removeEventListener('canplay', retry);
+                    if (requestId === playRequestId && audio.paused) startPlayback(true);
+                }, 1500);
+                return;
+            }
+            setPlayButton(false);
+            alert('Unable to play audio. Please try again or select a different song.');
+        });
+    }
+
+    // Keep the button in sync with the real audio state
+    audio.addEventListener('playing', () => setPlayButton(true));
+    audio.addEventListener('pause', () => setPlayButton(false));
+    audio.addEventListener('ended', () => setPlayButton(false));
 
     playPauseBtn.addEventListener('click', () => {
         if (audio.paused) {
-            audio.play().then(() => {
-                playPauseBtn.textContent = 'Pause';
-                playPauseBtn.classList.remove('btn-play');
-                playPauseBtn.classList.add('btn-pause');
-            }).catch(() => {
-                alert('Unable to play audio. Please try again or select a different song.');
-            });
+            startPlayback(false);
         } else {
+            playRequestId++;
             audio.pause();
-            playPauseBtn.textContent = 'Play';
-            playPauseBtn.classList.remove('btn-pause');
-            playPauseBtn.classList.add('btn-play');
+            setPlayButton(false);
         }
     });
 
     restartBtn.addEventListener('click', () => {
-        audio.currentTime = 0;
-        audio.play().then(() => {
-            playPauseBtn.textContent = 'Pause';
-            playPauseBtn.classList.remove('btn-play');
-            playPauseBtn.classList.add('btn-pause');
-        }).catch(() => {});
+        try { audio.currentTime = 0; } catch (e) {}
+        startPlayback(false);
     });
 
     muteBtn.addEventListener('click', () => {
@@ -580,17 +674,18 @@ function setupMusic() {
         btn.addEventListener('click', () => {
             const newSrc = btn.getAttribute('data-src');
             const newTitle = btn.getAttribute('data-title');
-            
+            const wasPlaying = !audio.paused;
+
+            playRequestId++;
             audio.pause();
             source.src = newSrc;
+            if (btn.getAttribute('data-type')) source.type = btn.getAttribute('data-type');
             audio.load();
             currentSongTitle.textContent = newTitle;
-            
-            playPauseBtn.textContent = 'Play';
-            playPauseBtn.classList.remove('btn-pause');
-            playPauseBtn.classList.add('btn-play');
-            
+            setPlayButton(false);
+
             songSelectModal.classList.remove('open');
+            if (wasPlaying) startPlayback(false);
         });
     });
 }
@@ -605,6 +700,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     setupHamburgerMenu();
+    setupBookmarkButton();
 
     renderCurriculum();
     setupMusic();
@@ -661,6 +757,12 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     document.getElementById('greekToggleBtn')?.addEventListener('click', () => {
         document.getElementById('greekContent').classList.toggle('hidden');
+    });
+    document.getElementById('aramaicToggleBtn')?.addEventListener('click', () => {
+        document.getElementById('aramaicContent').classList.toggle('hidden');
+    });
+    document.getElementById('latinToggleBtn')?.addEventListener('click', () => {
+        document.getElementById('latinContent').classList.toggle('hidden');
     });
 
     // Individual verses
