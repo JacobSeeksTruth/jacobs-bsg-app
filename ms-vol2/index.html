@@ -664,7 +664,7 @@
             <button id="closeOptionsBtn" class="btn-close-modal" style="margin-top: 16px;">Close Options</button>
 
             <!-- Updates (volume update date) -->
-            <p class="updates-date options-updates" id="updatesLine"><strong>Updates:</strong> 12/26/2026</p>
+            <p class="updates-date options-updates" id="updatesLine"><strong>Updates:</strong> 12/27/2026</p>
         </div>
     </div>
 
@@ -693,15 +693,51 @@
         </div>
     </div>
 
-    <!-- REWARD / DEVOTIONAL MODAL (placeholder) -->
-    <div id="rewardModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="devoPlaceholderTitle">
-        <div class="modal-content reward-content blurb-content">
-            <div class="blurb-icon" aria-hidden="true">&#128591;</div>
-            <h2 class="devotional-title" id="devoPlaceholderTitle">Devotional Coming Soon</h2>
+    <!-- REWARD / DEVOTIONAL MODAL -->
+    <div id="rewardModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="devoTitle">
+        <div class="modal-content reward-content">
+            <h2 class="devotional-title" id="devoTitle">Praying to Our Father as Jesus Taught Us</h2>
             <div class="divider"></div>
-            <p>Congratulations on completing the Lord’s Prayer curriculum!</p>
-            <p class="blurb-sub">The Volume 2 devotional is a placeholder for now and is still being written. Check back soon.</p>
-            <button id="closeRewardBtn">Close</button>
+
+            <p>Congratulations on finishing every section! This prayer is a beautiful pattern Jesus gave us for talking with God.</p>
+
+            <div class="divider"></div>
+
+            <h3 class="devotional-heading">Devotional</h3>
+
+            <div class="devotional-body">
+                <p>Jesus introduced this prayer with the words, “After this manner therefore pray ye” <span class="verse-ref">(Matthew 6:9)</span>. It begins, “Our Father which art in heaven, Hallowed be thy name” <span class="verse-ref">(Matthew 6:9)</span>. “Hallowed” means honored as holy. We start by honoring God’s name as our Father.</p>
+
+                <p>“Thy kingdom come. Thy will be done in earth, as it is in heaven” <span class="verse-ref">(Matthew 6:10)</span>. We ask for God’s rule to come, and for His will to be done here the way it is done in heaven.</p>
+
+                <p>“Give us this day our daily bread” <span class="verse-ref">(Matthew 6:11)</span>. Jesus had just said, “your Father knoweth what things ye have need of, before ye ask him” <span class="verse-ref">(Matthew 6:8)</span>. We can bring our everyday needs to Him with trust.</p>
+
+                <p>“And forgive us our debts, as we forgive our debtors” <span class="verse-ref">(Matthew 6:12)</span>. Asking God for forgiveness goes hand in hand with forgiving others.</p>
+
+                <p>“And lead us not into temptation, but deliver us from evil” <span class="verse-ref">(Matthew 6:13a)</span>. We ask God to keep us from temptation and to rescue us from evil. Some Bibles end the prayer here. Others add words of praise: “For thine is the kingdom, and the power, and the glory, for ever. Amen” <span class="verse-ref">(Matthew 6:13b)</span>. This ending echoes King David’s prayer, “thine is the kingdom, O LORD, and thou art exalted as head above all” <span class="verse-ref">(1 Chronicles 29:11)</span>.</p>
+
+                <p class="closing">Come to your Father in heaven. Honor His name, seek His will, trust Him for each day, forgive as you have been forgiven, and rest in His care. He hears you.</p>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="devotional-verse-select">
+                <label for="devotionalVerseSelect"><strong>View a Verse:</strong></label>
+                <select id="devotionalVerseSelect">
+                    <option value="">— Select a verse —</option>
+                    <option value="Matthew 6:9">Matthew 6:9</option>
+                    <option value="Matthew 6:10">Matthew 6:10</option>
+                    <option value="Matthew 6:11">Matthew 6:11</option>
+                    <option value="Matthew 6:12">Matthew 6:12</option>
+                    <option value="Matthew 6:13a">Matthew 6:13a · Standard Ending</option>
+                    <option value="Matthew 6:13b">Matthew 6:13b · Missing Ending / Doxology Variation</option>
+                    <option value="Matthew 6:9-13a">Matthew 6:9–13a · Full Prayer (Standard Ending)</option>
+                    <option value="Matthew 6:9-13b">Matthew 6:9–13 · Full Prayer with Doxology Variation</option>
+                </select>
+                <div id="devotionalVerseDisplay" class="devotional-verse-display hidden"></div>
+            </div>
+
+            <button id="closeRewardBtn">Close Devotional Message</button>
         </div>
     </div>
 

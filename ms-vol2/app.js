@@ -216,11 +216,11 @@ function renderCurriculum() {
     
     if (isUnlocked) {
         rewardBtn.className = "reward-item unlocked";
-        rewardBtn.innerHTML = `<span class="devotional-blue">Devotional</span> (Coming Soon Placeholder)`;
+        rewardBtn.innerHTML = `<span class="devotional-blue">Devotional: Praying to Our Father as Jesus Taught Us</span> (Unlocked)`;
         rewardBtn.onclick = () => toggleRewardModal(true);
     } else {
         rewardBtn.className = "reward-item locked";
-        rewardBtn.innerText = "Devotional (Locked · Coming Soon Placeholder)";
+        rewardBtn.innerText = "Devotional: Praying to Our Father as Jesus Taught Us (Locked)";
         rewardBtn.setAttribute('role', 'button');
         rewardBtn.setAttribute('tabindex', '0');
         rewardBtn.setAttribute('aria-disabled', 'true');
