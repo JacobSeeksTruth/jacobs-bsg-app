@@ -61,6 +61,13 @@
       return { id: id, def: b, keywords: (b.keywords || []).map(normalize).filter(Boolean) };
     });
 
+    // Also honor the healing/deliverance redirects if any are not already listed in safety.boundaries.
+    var redirects = (data.safety.healingDeliverance && data.safety.healingDeliverance.redirects) || {};
+    Object.keys(redirects).forEach(function (id) {
+      if (data.safety.boundaries && data.safety.boundaries[id]) return;
+      boundaries.push({ id: id, def: redirects[id], keywords: (redirects[id].keywords || []).map(normalize).filter(Boolean) });
+    });
+
     var prayerIntent = (data.matching.prayerIntentKeywords || []).map(normalize).filter(Boolean);
     var scoring = data.matching.scoring || {};
     var S_LABEL = scoring.exactCategoryLabel || 10;
@@ -70,15 +77,8 @@
     var MIN = data.matching.minimumScore || 2;
     var MARGIN = data.matching.ambiguityMargin == null ? 1 : data.matching.ambiguityMargin;
 
-    // Prayer intent for an advice topic -> most relevant prayer (spec step 5).
-    var PRAYER_MAP = {
-      "anxiety-worry": "prayer-peace",
-      "fear": "prayer-peace",
-      "grief-loss": "prayer-comfort",
-      "illness-suffering": "prayer-healing",
-      "forgiveness": "prayer-forgiveness",
-      "parenting": "prayer-family"
-    };
+    // Prayer intent for an advice topic -> most relevant prayer, from the content JSON.
+    var PRAYER_MAP = data.matching.adviceToPrayerMap || {};
     var BEREAVEMENT = ["died", "dies", "passed away", "funeral", "miscarriage"].map(normalize);
 
     function detectCrisis(norm) {
@@ -164,7 +164,7 @@
         scored.forEach(function (s) {
           if (s.entry.cat.type === "advice" && s.base > 0 && (!bestAdvice || s.base > bestAdvice.base)) bestAdvice = s;
         });
-        if (bestAdvice && PRAYER_MAP[bestAdvice.entry.cat.id]) {
+        if (bestAdvice && Object.prototype.hasOwnProperty.call(PRAYER_MAP, bestAdvice.entry.cat.id) && PRAYER_MAP[bestAdvice.entry.cat.id]) {
           var target = byId(PRAYER_MAP[bestAdvice.entry.cat.id]);
           scored.forEach(function (s) {
             if (s.entry === target) s.score += Math.max(S_MULTI, bestAdvice.base) + (s.base > 0 ? 0 : S_BONUS);
@@ -194,6 +194,13 @@
       result.alternatives = scored.slice(1).filter(function (s) {
         return s.score >= MIN && best.score - s.score <= MARGIN;
       }).slice(0, 2).map(function (s) { return s.entry.cat; });
+      // Fill any remaining alternative slots with related categories from the content.
+      (best.entry.cat.relatedCategories || []).forEach(function (id) {
+        var e = byId(id);
+        if (e && result.alternatives.length < 2 && e.cat !== best.entry.cat && result.alternatives.indexOf(e.cat) === -1) {
+          result.alternatives.push(e.cat);
+        }
+      });
       return result;
     }
 

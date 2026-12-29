@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "1.1.0",
   "updated": "2026-12-28",
   "language": "en",
   "title": "What Would Jesus Do?",
@@ -785,6 +785,174 @@
       "KJV": "The LORD also will be a refuge for the oppressed, a refuge in times of trouble.",
       "WEB": "The LORD will also be a high tower for the oppressed; a high tower in times of trouble.",
       "BSB": "The LORD is a refuge for the oppressed, a stronghold in times of trouble."
+    },
+    "Mark 9:23": {
+      "reference": "Mark 9:23",
+      "KJV": "Jesus said unto him, If thou canst believe, all things are possible to him that believeth.",
+      "WEB": "Jesus said to him, “If you can believe, all things are possible to him who believes.”",
+      "BSB": "“If You can?” echoed Jesus. “All things are possible to him who believes!”"
+    },
+    "Mark 5:36": {
+      "reference": "Mark 5:36",
+      "KJV": "As soon as Jesus heard the word that was spoken, he saith unto the ruler of the synagogue, Be not afraid, only believe.",
+      "WEB": "But Jesus, when he heard the message spoken, immediately said to the ruler of the synagogue, “Don’t be afraid, only believe.”",
+      "BSB": "But Jesus overheard their conversation and said to Jairus, “Do not be afraid; just believe.”"
+    },
+    "Matthew 19:26": {
+      "reference": "Matthew 19:26",
+      "KJV": "But Jesus beheld them , and said unto them, With men this is impossible; but with God all things are possible.",
+      "WEB": "Looking at them, Jesus said, “With men this is impossible, but with God all things are possible.”",
+      "BSB": "Jesus looked at them and said, “With man this is impossible, but with God all things are possible.”"
+    },
+    "Jeremiah 32:27": {
+      "reference": "Jeremiah 32:27",
+      "KJV": "Behold, I am the LORD , the God of all flesh: is there any thing too hard for me?",
+      "WEB": "“Behold, I am the LORD, the God of all flesh. Is there anything too hard for me?",
+      "BSB": "“Behold, I am the LORD, the God of all flesh. Is anything too difficult for Me?"
+    },
+    "Ephesians 3:20": {
+      "reference": "Ephesians 3:20",
+      "KJV": "Now unto him that is able to do exceeding abundantly above all that we ask or think, according to the power that worketh in us,",
+      "WEB": "Now to him who is able to do exceedingly abundantly above all that we ask or think, according to the power that works in us,",
+      "BSB": "Now to Him who is able to do so much more than all we ask or imagine, according to His power that is at work within us,"
+    },
+    "Luke 4:18": {
+      "reference": "Luke 4:18",
+      "KJV": "The Spirit of the Lord is upon me, because he hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind, to set at liberty them that are bruised,",
+      "WEB": "“The Spirit of the Lord is on me, because he has anointed me to preach good news to the poor. He has sent me to heal the broken hearted, to proclaim release to the captives, recovering of sight to the blind, to deliver those who are crushed,",
+      "BSB": "“The Spirit of the Lord is on Me, because He has anointed Me to preach good news to the poor. He has sent Me to proclaim liberty to the captives and recovery of sight to the blind, to release the oppressed,"
+    },
+    "Mark 5:34": {
+      "reference": "Mark 5:34",
+      "KJV": "And he said unto her, Daughter, thy faith hath made thee whole; go in peace, and be whole of thy plague.",
+      "WEB": "He said to her, “Daughter, your faith has made you well. Go in peace, and be cured of your disease.”",
+      "BSB": "“Daughter,” said Jesus, “your faith has healed you. Go in peace and be free of your affliction.”"
+    },
+    "John 5:6": {
+      "reference": "John 5:6",
+      "KJV": "When Jesus saw him lie, and knew that he had been now a long time in that case , he saith unto him, Wilt thou be made whole?",
+      "WEB": "When Jesus saw him lying there, and knew that he had been sick for a long time, he asked him, “Do you want to be made well?”",
+      "BSB": "When Jesus saw him lying there and realized that he had spent a long time in this condition, He asked him, “Do you want to get well?”"
+    },
+    "Mark 1:40-41": {
+      "reference": "Mark 1:40-41",
+      "KJV": "And there came a leper to him, beseeching him, and kneeling down to him, and saying unto him, If thou wilt, thou canst make me clean. And Jesus, moved with compassion, put forth his hand, and touched him, and saith unto him, I will; be thou clean.",
+      "WEB": "A leper came to him, begging him, kneeling down to him, and saying to him, “If you want to, you can make me clean.” Being moved with compassion, he stretched out his hand, and touched him, and said to him, “I want to. Be made clean.”",
+      "BSB": "Then a leper came to Jesus, begging on his knees: “If You are willing, You can make me clean.” Moved with compassion, Jesus reached out His hand and touched the man. “I am willing,” He said. “Be clean!”"
+    },
+    "Psalm 103:2-3": {
+      "reference": "Psalm 103:2-3",
+      "KJV": "Bless the LORD , O my soul, and forget not all his benefits: Who forgiveth all thine iniquities; who healeth all thy diseases;",
+      "WEB": "Praise the LORD, my soul, and don’t forget all his benefits, who forgives all your sins, who heals all your diseases,",
+      "BSB": "Bless the LORD, O my soul, and do not forget all His kind deeds— He who forgives all your iniquities and heals all your diseases,"
+    },
+    "Acts 10:38": {
+      "reference": "Acts 10:38",
+      "KJV": "How God anointed Jesus of Nazareth with the Holy Ghost and with power: who went about doing good, and healing all that were oppressed of the devil; for God was with him.",
+      "WEB": "how God anointed Jesus of Nazareth with the Holy Spirit and with power, who went about doing good and healing all who were oppressed by the devil, for God was with him.",
+      "BSB": "how God anointed Jesus of Nazareth with the Holy Spirit and with power, and how Jesus went around doing good and healing all who were oppressed by the devil, because God was with Him."
+    },
+    "Mark 5:15": {
+      "reference": "Mark 5:15",
+      "KJV": "And they come to Jesus, and see him that was possessed with the devil, and had the legion, sitting, and clothed, and in his right mind: and they were afraid.",
+      "WEB": "They came to Jesus, and saw him who had been possessed by demons sitting, clothed, and in his right mind, even him who had the legion; and they were afraid.",
+      "BSB": "When they came to Jesus, they saw the man who had been possessed by the legion of demons sitting there, clothed and in his right mind; and they were afraid."
+    },
+    "1 John 4:4": {
+      "reference": "1 John 4:4",
+      "KJV": "Ye are of God, little children, and have overcome them: because greater is he that is in you, than he that is in the world.",
+      "WEB": "You are of God, little children, and have overcome them, because greater is he who is in you than he who is in the world.",
+      "BSB": "You, little children, are from God and have overcome them, because greater is He who is in you than he who is in the world."
+    },
+    "Luke 10:19": {
+      "reference": "Luke 10:19",
+      "KJV": "Behold, I give unto you power to tread on serpents and scorpions, and over all the power of the enemy: and nothing shall by any means hurt you.",
+      "WEB": "Behold, I give you authority to tread on serpents and scorpions, and over all the power of the enemy. Nothing will in any way hurt you.",
+      "BSB": "Behold, I have given you authority to tread on snakes and scorpions, and over all the power of the enemy. Nothing will harm you."
+    },
+    "John 8:36": {
+      "reference": "John 8:36",
+      "KJV": "If the Son therefore shall make you free, ye shall be free indeed.",
+      "WEB": "If therefore the Son makes you free, you will be free indeed.",
+      "BSB": "So if the Son sets you free, you will be free indeed."
+    },
+    "Galatians 5:1": {
+      "reference": "Galatians 5:1",
+      "KJV": "Stand fast therefore in the liberty wherewith Christ hath made us free, and be not entangled again with the yoke of bondage.",
+      "WEB": "Stand firm therefore in the liberty by which Christ has made us free, and don’t be entangled again with a yoke of bondage.",
+      "BSB": "It is for freedom that Christ has set us free. Stand firm, then, and do not be encumbered once more by a yoke of slavery."
+    },
+    "Luke 13:12": {
+      "reference": "Luke 13:12",
+      "KJV": "And when Jesus saw her, he called her to him , and said unto her, Woman, thou art loosed from thine infirmity.",
+      "WEB": "When Jesus saw her, he called her and said to her, “Woman, you are freed from your infirmity.”",
+      "BSB": "When Jesus saw her, He called her over and said, “Woman, you are set free from your disability.”"
+    },
+    "Romans 8:2": {
+      "reference": "Romans 8:2",
+      "KJV": "For the law of the Spirit of life in Christ Jesus hath made me free from the law of sin and death.",
+      "WEB": "For the law of the Spirit of life in Christ Jesus made me free from the law of sin and of death.",
+      "BSB": "For in Christ Jesus the law of the Spirit of life set you free from the law of sin and death."
+    },
+    "John 8:32": {
+      "reference": "John 8:32",
+      "KJV": "And ye shall know the truth, and the truth shall make you free.",
+      "WEB": "You will know the truth, and the truth will make you free.”",
+      "BSB": "Then you will know the truth, and the truth will set you free.”"
+    },
+    "Luke 1:37": {
+      "reference": "Luke 1:37",
+      "KJV": "For with God nothing shall be impossible.",
+      "WEB": "For nothing spoken by God is impossible.”",
+      "BSB": "For no word from God will ever fail.”"
+    },
+    "Matthew 21:22": {
+      "reference": "Matthew 21:22",
+      "KJV": "And all things, whatsoever ye shall ask in prayer, believing, ye shall receive.",
+      "WEB": "All things, whatever you ask in prayer, believing, you will receive.”",
+      "BSB": "If you believe, you will receive whatever you ask for in prayer.”"
+    },
+    "Romans 4:20-21": {
+      "reference": "Romans 4:20-21",
+      "KJV": "He staggered not at the promise of God through unbelief; but was strong in faith, giving glory to God; And being fully persuaded that, what he had promised, he was able also to perform.",
+      "WEB": "Yet, looking to the promise of God, he didn’t waver through unbelief, but grew strong through faith, giving glory to God, and being fully assured that what he had promised, he was also able to perform.",
+      "BSB": "Yet he did not waver through disbelief in the promise of God, but was strengthened in his faith and gave glory to God, being fully persuaded that God was able to do what He had promised."
+    },
+    "Psalm 91:14-15": {
+      "reference": "Psalm 91:14-15",
+      "KJV": "Because he hath set his love upon me, therefore will I deliver him: I will set him on high, because he hath known my name. He shall call upon me, and I will answer him: I will be with him in trouble; I will deliver him, and honour him.",
+      "WEB": "“Because he has set his love on me, therefore I will deliver him. I will set him on high, because he has known my name. He will call on me, and I will answer him. I will be with him in trouble. I will deliver him, and honor him.",
+      "BSB": "“Because he loves Me, I will deliver him; because he knows My name, I will protect him. When he calls out to Me, I will answer him; I will be with him in trouble. I will deliver him and honor him."
+    },
+    "Psalm 34:4": {
+      "reference": "Psalm 34:4",
+      "KJV": "I sought the LORD , and he heard me, and delivered me from all my fears.",
+      "WEB": "I sought the LORD, and he answered me, and delivered me from all my fears.",
+      "BSB": "I sought the LORD, and He answered me; He delivered me from all my fears."
+    },
+    "Psalm 107:13-14": {
+      "reference": "Psalm 107:13-14",
+      "KJV": "Then they cried unto the LORD in their trouble, and he saved them out of their distresses. He brought them out of darkness and the shadow of death, and brake their bands in sunder.",
+      "WEB": "Then they cried to the LORD in their trouble, and he saved them out of their distresses. He brought them out of darkness and the shadow of death, and broke away their chains.",
+      "BSB": "Then they cried out to the LORD in their trouble, and He saved them from their distress. He brought them out of darkness and the shadow of death and broke away their chains."
+    },
+    "Mark 2:5": {
+      "reference": "Mark 2:5",
+      "KJV": "When Jesus saw their faith, he said unto the sick of the palsy, Son, thy sins be forgiven thee.",
+      "WEB": "Jesus, seeing their faith, said to the paralytic, “Son, your sins are forgiven you.”",
+      "BSB": "When Jesus saw their faith, He said to the paralytic, “Son, your sins are forgiven.”"
+    },
+    "Psalm 41:3": {
+      "reference": "Psalm 41:3",
+      "KJV": "The LORD will strengthen him upon the bed of languishing: thou wilt make all his bed in his sickness.",
+      "WEB": "The LORD will sustain him on his sickbed, and restore him from his bed of illness.",
+      "BSB": "The LORD will sustain him on his bed of illness and restore him from his bed of sickness."
+    },
+    "3 John 1:2": {
+      "reference": "3 John 1:2",
+      "KJV": "Beloved, I wish above all things that thou mayest prosper and be in health, even as thy soul prospereth.",
+      "WEB": "Beloved, I pray that you may prosper in all things and be healthy, even as your soul prospers.",
+      "BSB": "Beloved, I pray that in every way you may prosper and enjoy good health, as your soul also prospers."
     }
   },
   "categories": [
@@ -854,7 +1022,21 @@
         "prayerDefaultVisible": false,
         "resourceId": "vol2"
       },
-      "prayer": null
+      "prayer": null,
+      "lostBooksNote": {
+        "label": "From the Lost Books",
+        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "passages": [
+          {
+            "sourceId": "gospel-of-mary",
+            "reference": "Gospel of Mary, BG p. 8",
+            "mode": "quote",
+            "text": "Peace be with you! Acquire my peace.",
+            "connection": "In this passage the risen Savior greets His disciples with peace and invites them to receive it."
+          }
+        ]
+      },
+      "relatedCategories": []
     },
     {
       "id": "grief-loss",
@@ -930,7 +1112,21 @@
         "prayerDefaultVisible": false,
         "resourceId": "pray-post"
       },
-      "prayer": null
+      "prayer": null,
+      "lostBooksNote": {
+        "label": "From the Lost Books",
+        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "passages": [
+          {
+            "sourceId": "gospel-of-mary",
+            "reference": "Gospel of Mary, BG p. 9",
+            "mode": "quote",
+            "text": "Don't weep and grieve or let your hearts be divided, because his grace will be with you all and will protect you.",
+            "connection": "After the Savior's departure, Mary comforts the grieving disciples with the promise of his grace and protection."
+          }
+        ]
+      },
+      "relatedCategories": []
     },
     {
       "id": "forgiveness",
@@ -1002,7 +1198,9 @@
         "prayerDefaultVisible": false,
         "resourceId": "vol1"
       },
-      "prayer": null
+      "prayer": null,
+      "lostBooksNote": null,
+      "relatedCategories": []
     },
     {
       "id": "anger",
@@ -1063,7 +1261,9 @@
         "prayerDefaultVisible": false,
         "resourceId": "vol1"
       },
-      "prayer": null
+      "prayer": null,
+      "lostBooksNote": null,
+      "relatedCategories": []
     },
     {
       "id": "marriage-relationships",
@@ -1133,7 +1333,9 @@
         "prayerDefaultVisible": false,
         "resourceId": "vol1"
       },
-      "prayer": null
+      "prayer": null,
+      "lostBooksNote": null,
+      "relatedCategories": []
     },
     {
       "id": "parenting",
@@ -1202,7 +1404,9 @@
         "prayerDefaultVisible": false,
         "resourceId": "app"
       },
-      "prayer": null
+      "prayer": null,
+      "lostBooksNote": null,
+      "relatedCategories": []
     },
     {
       "id": "loneliness",
@@ -1264,7 +1468,21 @@
         "prayerDefaultVisible": false,
         "resourceId": "vol1"
       },
-      "prayer": null
+      "prayer": null,
+      "lostBooksNote": {
+        "label": "From the Lost Books",
+        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "passages": [
+          {
+            "sourceId": "gospel-of-thomas",
+            "reference": "Gospel of Thomas, Saying 77",
+            "mode": "quote",
+            "text": "\"Split a log; I'm there. Lift the stone, and you'll find me there.\"",
+            "connection": "This saying pictures Jesus as present even in ordinary places and tasks."
+          }
+        ]
+      },
+      "relatedCategories": []
     },
     {
       "id": "temptation-addiction",
@@ -1338,7 +1556,23 @@
         "prayerDefaultVisible": false,
         "resourceId": "vol2"
       },
-      "prayer": null
+      "prayer": null,
+      "lostBooksNote": {
+        "label": "From the Lost Books",
+        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "passages": [
+          {
+            "sourceId": "gospel-of-philip",
+            "reference": "Gospel of Philip, NHC II p. 77",
+            "mode": "quote",
+            "text": "Whoever knows the truth is a free person, and the free person doesn't sin, because \"whoever sins is the slave of sin.\"",
+            "connection": "This passage echoes Jesus' words in John 8:32-34 that truth brings freedom and that sin enslaves."
+          }
+        ]
+      },
+      "relatedCategories": [
+        "breaking-free-bondage"
+      ]
     },
     {
       "id": "money-work",
@@ -1414,7 +1648,9 @@
         "prayerDefaultVisible": false,
         "resourceId": "vol2"
       },
-      "prayer": null
+      "prayer": null,
+      "lostBooksNote": null,
+      "relatedCategories": []
     },
     {
       "id": "doubt-faith",
@@ -1484,7 +1720,23 @@
         "prayerDefaultVisible": false,
         "resourceId": "blog"
       },
-      "prayer": null
+      "prayer": null,
+      "lostBooksNote": {
+        "label": "From the Lost Books",
+        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "passages": [
+          {
+            "sourceId": "gospel-of-mary",
+            "reference": "Gospel of Mary, BG p. 10",
+            "mode": "quote",
+            "text": "You're blessed because you didn't waver at the sight of me. For where the mind is, there is the treasure.",
+            "connection": "In Mary's vision, the Savior blesses her for not wavering when she saw him."
+          }
+        ]
+      },
+      "relatedCategories": [
+        "believing-for-miracle"
+      ]
     },
     {
       "id": "decisions-gods-will",
@@ -1550,7 +1802,9 @@
         "prayerDefaultVisible": false,
         "resourceId": "vol2"
       },
-      "prayer": null
+      "prayer": null,
+      "lostBooksNote": null,
+      "relatedCategories": []
     },
     {
       "id": "illness-suffering",
@@ -1618,7 +1872,366 @@
         "prayerDefaultVisible": false,
         "resourceId": "pray-post"
       },
-      "prayer": null
+      "prayer": null,
+      "lostBooksNote": {
+        "label": "From the Lost Books",
+        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "passages": [
+          {
+            "sourceId": "gospel-of-truth",
+            "reference": "Gospel of Truth, NHC I p. 35",
+            "mode": "quote",
+            "text": "For the doctor hurries to the place where there's sickness, because that's what he (or she) wants to do.",
+            "connection": "This passage compares God's care to a doctor who hurries to where there is sickness."
+          }
+        ]
+      },
+      "relatedCategories": [
+        "healing-body-mind-heart",
+        "prayer-healing"
+      ]
+    },
+    {
+      "id": "believing-for-miracle",
+      "type": "advice",
+      "label": "Believing for a Miracle",
+      "description": "Bring your hope for God's help to Jesus, even when faith feels small.",
+      "verses": [
+        {
+          "reference": "Mark 9:23",
+          "translation": "KJV",
+          "text": "Jesus said unto him, If thou canst believe, all things are possible to him that believeth."
+        },
+        {
+          "reference": "Mark 5:36",
+          "translation": "KJV",
+          "text": "As soon as Jesus heard the word that was spoken, he saith unto the ruler of the synagogue, Be not afraid, only believe."
+        },
+        {
+          "reference": "Matthew 19:26",
+          "translation": "KJV",
+          "text": "But Jesus beheld them , and said unto them, With men this is impossible; but with God all things are possible."
+        },
+        {
+          "reference": "Jeremiah 32:27",
+          "translation": "KJV",
+          "text": "Behold, I am the LORD , the God of all flesh: is there any thing too hard for me?"
+        },
+        {
+          "reference": "Ephesians 3:20",
+          "translation": "KJV",
+          "text": "Now unto him that is able to do exceeding abundantly above all that we ask or think, according to the power that worketh in us,"
+        }
+      ],
+      "keywords": [
+        "miracle",
+        "miracles",
+        "need a miracle",
+        "believing for a miracle",
+        "believe for a miracle",
+        "breakthrough",
+        "impossible situation",
+        "impossible",
+        "supernatural",
+        "divine intervention",
+        "god can do anything",
+        "hoping for a miracle",
+        "waiting for a miracle",
+        "sign from god"
+      ],
+      "sampleResponse": {
+        "opening": "When you're hoping for a miracle, it's okay to bring that hope to God honestly, even if your faith feels small.",
+        "verseReferences": [
+          "Mark 9:23",
+          "Mark 5:36"
+        ],
+        "explanation": "The Gospels tell of Jesus doing miracles for people who came to Him in need. When a father asked for help for his son, Jesus said that all things are possible to the one who believes, and the father cried out that he believed but needed help with his unbelief. Faith doesn't have to be perfect to be real. Keep praying, keep trusting God with the outcome, and keep accepting help from doctors, counselors, and people who care about you. God is able to do more than we ask or imagine, and He is still good when the answer comes in a way we didn't expect.",
+        "prayer": "Father, You know what I'm hoping for. Help my faith when it feels small, and remind me that nothing is too hard for You. Give me patience and peace while I wait, and help me trust Your goodness whatever the outcome. In Jesus' name, Amen.",
+        "prayerDefaultVisible": false,
+        "resourceId": "app"
+      },
+      "prayer": null,
+      "relatedCategories": [
+        "prayer-miracle",
+        "healing-body-mind-heart",
+        "doubt-faith"
+      ],
+      "lostBooksNote": {
+        "label": "From the Lost Books",
+        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "passages": [
+          {
+            "sourceId": "gospel-of-thomas",
+            "reference": "Gospel of Thomas, Saying 48",
+            "mode": "quote",
+            "text": "Jesus said, \"If two make peace with each other in a single house, they'll say to the mountain, 'Go away,' and it will.\"",
+            "connection": "This saying ties Jesus' words about moving a mountain to peace between people, a reminder that faith and reconciled relationships belong together."
+          },
+          {
+            "sourceId": "gospel-of-thomas",
+            "reference": "Gospel of Thomas, Saying 94",
+            "mode": "quote",
+            "text": "Jesus [said], \"Whoever looks will find, [and whoever knocks], it will be opened for them.\"",
+            "connection": "Like Matthew 7:7 in the Bible, this saying encourages those who keep seeking and knocking."
+          }
+        ]
+      }
+    },
+    {
+      "id": "healing-body-mind-heart",
+      "type": "advice",
+      "label": "Healing (Body, Mind and Heart)",
+      "description": "Ask Jesus for healing of body, mind, and heart, alongside the care you receive.",
+      "verses": [
+        {
+          "reference": "Luke 4:18",
+          "translation": "KJV",
+          "text": "The Spirit of the Lord is upon me, because he hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind, to set at liberty them that are bruised,"
+        },
+        {
+          "reference": "Mark 5:34",
+          "translation": "KJV",
+          "text": "And he said unto her, Daughter, thy faith hath made thee whole; go in peace, and be whole of thy plague."
+        },
+        {
+          "reference": "John 5:6",
+          "translation": "KJV",
+          "text": "When Jesus saw him lie, and knew that he had been now a long time in that case , he saith unto him, Wilt thou be made whole?"
+        },
+        {
+          "reference": "Mark 1:40-41",
+          "translation": "KJV",
+          "text": "And there came a leper to him, beseeching him, and kneeling down to him, and saying unto him, If thou wilt, thou canst make me clean. And Jesus, moved with compassion, put forth his hand, and touched him, and saith unto him, I will; be thou clean."
+        },
+        {
+          "reference": "Psalm 103:2-3",
+          "translation": "KJV",
+          "text": "Bless the LORD , O my soul, and forget not all his benefits: Who forgiveth all thine iniquities; who healeth all thy diseases;"
+        }
+      ],
+      "keywords": [
+        "healing",
+        "heal me",
+        "heal my",
+        "need healing",
+        "praying for healing",
+        "miracle healing",
+        "jesus healed",
+        "jesus heals",
+        "healing of memories",
+        "emotional healing",
+        "inner healing",
+        "brokenhearted",
+        "broken hearted",
+        "wounded heart",
+        "make me whole",
+        "be made whole",
+        "touch of jesus"
+      ],
+      "sampleResponse": {
+        "opening": "It's good to bring your need for healing to God, whether the hurt is in your body, your mind, or your heart.",
+        "verseReferences": [
+          "Luke 4:18",
+          "Mark 5:34"
+        ],
+        "explanation": "When Jesus read in the synagogue, He said He was sent to heal the brokenhearted. A woman who had been sick for twelve years reached out and touched His garment, and He told her to go in peace. At the pool of Bethesda, Jesus noticed a man who had been ill for a long time and asked if he wanted to be made well. You can ask Jesus for healing too. Keep going to your doctors, counselors, or therapists, and keep taking prescribed treatment unless your own doctor tells you otherwise. Prayer and good medical care can go together, and a trusted pastor or church can pray with you in person.",
+        "prayer": "Lord Jesus, You healed the brokenhearted and welcomed those who were sick. I bring You my body, my mind, and my heart. Please bring healing, and give wisdom to those who care for me. In Jesus' name, Amen.",
+        "prayerDefaultVisible": false,
+        "resourceId": "pray-post"
+      },
+      "prayer": null,
+      "relatedCategories": [
+        "illness-suffering",
+        "prayer-healing",
+        "prayer-healing-for-others",
+        "believing-for-miracle"
+      ],
+      "lostBooksNote": {
+        "label": "From the Lost Books",
+        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "passages": [
+          {
+            "sourceId": "gospel-of-truth",
+            "reference": "Gospel of Truth, NHC I p. 33",
+            "mode": "quote",
+            "text": "Strengthen the feet of those who stumble, and reach out to those who are sick. Feed those who are hungry, and give rest to those who are weary.",
+            "connection": "This passage encourages caring for people who are sick, stumbling, hungry, or weary."
+          },
+          {
+            "sourceId": "gospel-of-philip",
+            "reference": "Gospel of Philip, NHC II p. 78",
+            "mode": "quote",
+            "text": "The Samaritan didn't give anything to the wounded man except wine with oil. It wasn't anything but the ointment, and it healed the wounds, because \"love covers a multitude of sins.\"",
+            "connection": "Referring to the Good Samaritan, this passage connects healing with love and care for someone who is hurt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "deliverance-spiritual-oppression",
+      "type": "advice",
+      "label": "Deliverance and Freedom from Spiritual Oppression",
+      "description": "Find hope in Jesus when you feel spiritually oppressed, attacked, or afraid.",
+      "verses": [
+        {
+          "reference": "Luke 4:18",
+          "translation": "KJV",
+          "text": "The Spirit of the Lord is upon me, because he hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind, to set at liberty them that are bruised,"
+        },
+        {
+          "reference": "Acts 10:38",
+          "translation": "KJV",
+          "text": "How God anointed Jesus of Nazareth with the Holy Ghost and with power: who went about doing good, and healing all that were oppressed of the devil; for God was with him."
+        },
+        {
+          "reference": "Mark 5:15",
+          "translation": "KJV",
+          "text": "And they come to Jesus, and see him that was possessed with the devil, and had the legion, sitting, and clothed, and in his right mind: and they were afraid."
+        },
+        {
+          "reference": "1 John 4:4",
+          "translation": "KJV",
+          "text": "Ye are of God, little children, and have overcome them: because greater is he that is in you, than he that is in the world."
+        },
+        {
+          "reference": "Luke 10:19",
+          "translation": "KJV",
+          "text": "Behold, I give unto you power to tread on serpents and scorpions, and over all the power of the enemy: and nothing shall by any means hurt you."
+        }
+      ],
+      "keywords": [
+        "deliverance",
+        "deliver me",
+        "spiritual oppression",
+        "spiritually oppressed",
+        "oppressed",
+        "oppression",
+        "spiritual attack",
+        "spiritually attacked",
+        "attacked by the enemy",
+        "demonic",
+        "demon",
+        "demons",
+        "evil spirit",
+        "evil spirits",
+        "dark presence",
+        "spiritual warfare",
+        "tormented",
+        "torment",
+        "feel oppressed"
+      ],
+      "sampleResponse": {
+        "opening": "Feeling spiritually oppressed or afraid can be very unsettling. You're not alone, and it's okay to ask for help.",
+        "verseReferences": [
+          "Luke 4:18",
+          "Mark 5:15"
+        ],
+        "explanation": "Jesus said He was sent to preach deliverance to the captives and to set at liberty those who are bruised. The Gospels tell how a man known as Legion, who had been tormented, was found sitting, clothed, and in his right mind after meeting Jesus. You can pray and ask Jesus for His peace and protection. Please also talk with a trusted pastor or church about praying with you in person, and if you're struggling with fear, distressing thoughts, sleep problems, or your mental health, reach out to a doctor or mental-health professional too. Spiritual care and professional care can go together.",
+        "prayer": "Lord Jesus, You set captives free. I ask for Your peace and protection over my mind and heart. Surround me with Your light, calm my fears, and lead me to people who can pray with me and care for me. In Jesus' name, Amen.",
+        "prayerDefaultVisible": false,
+        "resourceId": "app"
+      },
+      "prayer": null,
+      "relatedCategories": [
+        "prayer-deliverance",
+        "fear",
+        "breaking-free-bondage"
+      ],
+      "lostBooksNote": {
+        "label": "From the Lost Books",
+        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "passages": [
+          {
+            "sourceId": "gospel-of-philip",
+            "reference": "Gospel of Philip, NHC II p. 85",
+            "mode": "quote",
+            "text": "Then the slaves will be made free and the captives will be redeemed.",
+            "connection": "This passage looks forward to a time when slaves are freed and captives are redeemed, echoing the hope of deliverance in Luke 4:18."
+          }
+        ]
+      }
+    },
+    {
+      "id": "breaking-free-bondage",
+      "type": "advice",
+      "label": "Breaking Free from Bondage and Habits",
+      "description": "Take steps toward freedom from habits, patterns, or burdens that keep you bound.",
+      "verses": [
+        {
+          "reference": "John 8:36",
+          "translation": "KJV",
+          "text": "If the Son therefore shall make you free, ye shall be free indeed."
+        },
+        {
+          "reference": "Galatians 5:1",
+          "translation": "KJV",
+          "text": "Stand fast therefore in the liberty wherewith Christ hath made us free, and be not entangled again with the yoke of bondage."
+        },
+        {
+          "reference": "Luke 13:12",
+          "translation": "KJV",
+          "text": "And when Jesus saw her, he called her to him , and said unto her, Woman, thou art loosed from thine infirmity."
+        },
+        {
+          "reference": "Romans 8:2",
+          "translation": "KJV",
+          "text": "For the law of the Spirit of life in Christ Jesus hath made me free from the law of sin and death."
+        },
+        {
+          "reference": "John 8:32",
+          "translation": "KJV",
+          "text": "And ye shall know the truth, and the truth shall make you free."
+        }
+      ],
+      "keywords": [
+        "bondage",
+        "in bondage",
+        "bound",
+        "feel bound",
+        "chains",
+        "break free",
+        "breaking free",
+        "set free",
+        "freedom from",
+        "stuck in a pattern",
+        "bad habit",
+        "bad habits",
+        "unhealthy habit",
+        "can't stop",
+        "cant stop",
+        "compulsion",
+        "compulsive"
+      ],
+      "sampleResponse": {
+        "opening": "Wanting to break free from something that keeps holding you is a brave and hopeful place to start.",
+        "verseReferences": [
+          "John 8:36",
+          "Luke 13:12"
+        ],
+        "explanation": "Jesus said that if the Son makes you free, you will be free indeed. He also saw a woman who had been bent over for eighteen years, called her to Him, and told her she was loosed from her infirmity. Freedom often comes one step at a time. Name the habit or pattern honestly, ask God for strength today, and invite a trusted person to walk with you. If a substance or compulsion is involved, a doctor, counselor, or recovery group can help alongside prayer, and stopping some substances suddenly can be unsafe without medical guidance.",
+        "prayer": "Lord Jesus, You came to set people free. I bring You the habits and burdens that keep holding me. Give me strength for today, courage to ask for help, and hope that freedom is possible with You. In Jesus' name, Amen.",
+        "prayerDefaultVisible": false,
+        "resourceId": "vol2"
+      },
+      "prayer": null,
+      "relatedCategories": [
+        "temptation-addiction",
+        "deliverance-spiritual-oppression",
+        "prayer-deliverance"
+      ],
+      "lostBooksNote": {
+        "label": "From the Lost Books",
+        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "passages": [
+          {
+            "sourceId": "gospel-of-philip",
+            "reference": "Gospel of Philip, NHC II p. 77",
+            "mode": "quote",
+            "text": "Whoever knows the truth is a free person, and the free person doesn't sin, because \"whoever sins is the slave of sin.\"",
+            "connection": "This passage echoes Jesus' words in John 8:32 that knowing the truth brings freedom."
+          }
+        ]
+      }
     },
     {
       "id": "fear",
@@ -1679,7 +2292,11 @@
         "prayerDefaultVisible": false,
         "resourceId": "app"
       },
-      "prayer": null
+      "prayer": null,
+      "lostBooksNote": null,
+      "relatedCategories": [
+        "deliverance-spiritual-oppression"
+      ]
     },
     {
       "id": "purpose-identity",
@@ -1746,7 +2363,9 @@
         "prayerDefaultVisible": false,
         "resourceId": "vol1"
       },
-      "prayer": null
+      "prayer": null,
+      "lostBooksNote": null,
+      "relatedCategories": []
     },
     {
       "id": "sadness-discouragement",
@@ -1806,7 +2425,21 @@
         "prayerDefaultVisible": false,
         "resourceId": "pray-post"
       },
-      "prayer": null
+      "prayer": null,
+      "lostBooksNote": {
+        "label": "From the Lost Books",
+        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "passages": [
+          {
+            "sourceId": "gospel-of-mary",
+            "reference": "Gospel of Mary, BG p. 9",
+            "mode": "quote",
+            "text": "Don't weep and grieve or let your hearts be divided, because his grace will be with you all and will protect you.",
+            "connection": "Mary encourages the grieving disciples not to let their hearts be divided."
+          }
+        ]
+      },
+      "relatedCategories": []
     },
     {
       "id": "conflict-friendship",
@@ -1872,7 +2505,9 @@
         "prayerDefaultVisible": false,
         "resourceId": "vol1"
       },
-      "prayer": null
+      "prayer": null,
+      "lostBooksNote": null,
+      "relatedCategories": []
     },
     {
       "id": "burnout-rest",
@@ -1928,7 +2563,21 @@
         "prayerDefaultVisible": false,
         "resourceId": "vol2"
       },
-      "prayer": null
+      "prayer": null,
+      "lostBooksNote": {
+        "label": "From the Lost Books",
+        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "passages": [
+          {
+            "sourceId": "gospel-of-thomas",
+            "reference": "Gospel of Thomas, Saying 90",
+            "mode": "quote",
+            "text": "Jesus said, \"Come to me, because my yoke is easy and my requirements are light. You'll be refreshed.\"",
+            "connection": "This saying closely parallels Jesus' invitation to rest in Matthew 11:28-30."
+          }
+        ]
+      },
+      "relatedCategories": []
     },
     {
       "id": "new-to-faith",
@@ -1991,7 +2640,9 @@
         "prayerDefaultVisible": false,
         "resourceId": "faith-resources"
       },
-      "prayer": null
+      "prayer": null,
+      "lostBooksNote": null,
+      "relatedCategories": []
     },
     {
       "id": "prayer-healing",
@@ -2041,7 +2692,24 @@
         "prayerDefaultVisible": true,
         "resourceId": "pray-post"
       },
-      "prayer": "Heavenly Father, You know every place that hurts, both the ones others can see and the ones I keep hidden. Please bring healing and comfort. Give wisdom to the doctors, nurses, and caregivers involved, and give me patience through each day. When I feel afraid, remind me that Your grace is enough and that You are near. Help me rest in Your care. In Jesus' name, Amen."
+      "prayer": "Heavenly Father, You know every place that hurts, both the ones others can see and the ones I keep hidden. Please bring healing and comfort. Give wisdom to the doctors, nurses, and caregivers involved, and give me patience through each day. When I feel afraid, remind me that Your grace is enough and that You are near. Help me rest in Your care. In Jesus' name, Amen.",
+      "lostBooksNote": {
+        "label": "From the Lost Books",
+        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "passages": [
+          {
+            "sourceId": "gospel-of-truth",
+            "reference": "Gospel of Truth, NHC I p. 35",
+            "mode": "quote",
+            "text": "For the doctor hurries to the place where there's sickness, because that's what he (or she) wants to do.",
+            "connection": "This passage compares God's care to a doctor who hurries to where there is sickness."
+          }
+        ]
+      },
+      "relatedCategories": [
+        "healing-body-mind-heart",
+        "prayer-healing-for-others"
+      ]
     },
     {
       "id": "prayer-peace",
@@ -2090,7 +2758,21 @@
         "prayerDefaultVisible": true,
         "resourceId": "vol2"
       },
-      "prayer": "Heavenly Father, my thoughts are restless and my heart needs rest. Thank You for the peace Jesus gives, a peace the world cannot give or take away. Help me lay down what I cannot control. Quiet my mind, steady my heart, and fix my thoughts on You. Let Your peace shape the way I speak and act today. In Jesus' name, Amen."
+      "prayer": "Heavenly Father, my thoughts are restless and my heart needs rest. Thank You for the peace Jesus gives, a peace the world cannot give or take away. Help me lay down what I cannot control. Quiet my mind, steady my heart, and fix my thoughts on You. Let Your peace shape the way I speak and act today. In Jesus' name, Amen.",
+      "lostBooksNote": {
+        "label": "From the Lost Books",
+        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "passages": [
+          {
+            "sourceId": "gospel-of-mary",
+            "reference": "Gospel of Mary, BG p. 8",
+            "mode": "quote",
+            "text": "Peace be with you! Acquire my peace.",
+            "connection": "In this passage the risen Savior greets His disciples with peace."
+          }
+        ]
+      },
+      "relatedCategories": []
     },
     {
       "id": "prayer-strength",
@@ -2141,7 +2823,21 @@
         "prayerDefaultVisible": true,
         "resourceId": "app"
       },
-      "prayer": "Heavenly Father, I feel weak, and I need You today. Thank You that You are my refuge and my strength. Renew me as I wait on You, especially in the moments when I feel like giving up. Help me take the next step with faith, and give me the humility to accept help from the people around me. In Jesus' name, Amen."
+      "prayer": "Heavenly Father, I feel weak, and I need You today. Thank You that You are my refuge and my strength. Renew me as I wait on You, especially in the moments when I feel like giving up. Help me take the next step with faith, and give me the humility to accept help from the people around me. In Jesus' name, Amen.",
+      "lostBooksNote": {
+        "label": "From the Lost Books",
+        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "passages": [
+          {
+            "sourceId": "gospel-of-truth",
+            "reference": "Gospel of Truth, NHC I p. 33",
+            "mode": "quote",
+            "text": "Strengthen the feet of those who stumble, and reach out to those who are sick. Feed those who are hungry, and give rest to those who are weary.",
+            "connection": "This passage encourages strengthening those who stumble and caring for the weary."
+          }
+        ]
+      },
+      "relatedCategories": []
     },
     {
       "id": "prayer-guidance",
@@ -2191,7 +2887,9 @@
         "prayerDefaultVisible": true,
         "resourceId": "vol2"
       },
-      "prayer": "Heavenly Father, I need Your guidance. Show me Your ways and teach me Your paths. Give me the wisdom You promise to those who ask, and keep my heart humble enough to receive it. Help me listen to Your Word and to wise counsel from others. Light the next step in front of me, and give me courage to take it. In Jesus' name, Amen."
+      "prayer": "Heavenly Father, I need Your guidance. Show me Your ways and teach me Your paths. Give me the wisdom You promise to those who ask, and keep my heart humble enough to receive it. Help me listen to Your Word and to wise counsel from others. Light the next step in front of me, and give me courage to take it. In Jesus' name, Amen.",
+      "lostBooksNote": null,
+      "relatedCategories": []
     },
     {
       "id": "prayer-thanksgiving",
@@ -2244,7 +2942,9 @@
         "prayerDefaultVisible": true,
         "resourceId": "pray-post"
       },
-      "prayer": "Heavenly Father, thank You for Your goodness and for the love You show me every day. Thank You for Jesus, for His mercy, and for the gift of new life in Him. Thank You for the people who care for me and for the simple gifts I sometimes overlook. Even in hard seasons, help me remember Your faithfulness and live with a grateful heart. In Jesus' name, Amen."
+      "prayer": "Heavenly Father, thank You for Your goodness and for the love You show me every day. Thank You for Jesus, for His mercy, and for the gift of new life in Him. Thank You for the people who care for me and for the simple gifts I sometimes overlook. Even in hard seasons, help me remember Your faithfulness and live with a grateful heart. In Jesus' name, Amen.",
+      "lostBooksNote": null,
+      "relatedCategories": []
     },
     {
       "id": "prayer-protection",
@@ -2297,7 +2997,23 @@
         "prayerDefaultVisible": true,
         "resourceId": "vol2"
       },
-      "prayer": "Heavenly Father, You are my refuge and my fortress. Please watch over me and the people I love. Guard our going out and our coming in, and keep harm far from us. Give us wisdom to recognize danger and courage to do what is right. When fear rises, remind us that You are with us wherever we go. In Jesus' name, Amen."
+      "prayer": "Heavenly Father, You are my refuge and my fortress. Please watch over me and the people I love. Guard our going out and our coming in, and keep harm far from us. Give us wisdom to recognize danger and courage to do what is right. When fear rises, remind us that You are with us wherever we go. In Jesus' name, Amen.",
+      "lostBooksNote": {
+        "label": "From the Lost Books",
+        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "passages": [
+          {
+            "sourceId": "gospel-of-mary",
+            "reference": "Gospel of Mary, BG p. 9",
+            "mode": "quote",
+            "text": "Don't weep and grieve or let your hearts be divided, because his grace will be with you all and will protect you.",
+            "connection": "Mary tells the disciples that the Savior's grace will be with them and protect them."
+          }
+        ]
+      },
+      "relatedCategories": [
+        "prayer-deliverance"
+      ]
     },
     {
       "id": "prayer-forgiveness",
@@ -2348,7 +3064,9 @@
         "prayerDefaultVisible": true,
         "resourceId": "vol1"
       },
-      "prayer": "Heavenly Father, I come to You honestly and admit that I have sinned in my thoughts, words, and actions. Thank You for Jesus, who died and rose again so that I could be forgiven. Create in me a clean heart and renew a right spirit within me. Help me make things right where I can, and help me forgive others as You have forgiven me. In Jesus' name, Amen."
+      "prayer": "Heavenly Father, I come to You honestly and admit that I have sinned in my thoughts, words, and actions. Thank You for Jesus, who died and rose again so that I could be forgiven. Create in me a clean heart and renew a right spirit within me. Help me make things right where I can, and help me forgive others as You have forgiven me. In Jesus' name, Amen.",
+      "lostBooksNote": null,
+      "relatedCategories": []
     },
     {
       "id": "prayer-family",
@@ -2401,7 +3119,9 @@
         "prayerDefaultVisible": true,
         "resourceId": "vol1"
       },
-      "prayer": "Heavenly Father, thank You for my family and for every person You have placed in my life to love. Please bless them and keep them. Where there is hurt, bring healing; where there is distance, draw us closer. Help our home be a place of patience, kindness, and forgiveness. Lead each of us to know Jesus more deeply. In Jesus' name, Amen."
+      "prayer": "Heavenly Father, thank You for my family and for every person You have placed in my life to love. Please bless them and keep them. Where there is hurt, bring healing; where there is distance, draw us closer. Help our home be a place of patience, kindness, and forgiveness. Lead each of us to know Jesus more deeply. In Jesus' name, Amen.",
+      "lostBooksNote": null,
+      "relatedCategories": []
     },
     {
       "id": "prayer-for-others",
@@ -2436,7 +3156,6 @@
         }
       ],
       "keywords": [
-        "pray for",
         "praying for",
         "prayer for my",
         "prayer for a",
@@ -2445,7 +3164,15 @@
         "someone else",
         "my friend needs",
         "church",
-        "coworker needs"
+        "coworker needs",
+        "pray for my",
+        "pray for a",
+        "pray for our",
+        "pray for someone",
+        "pray for him",
+        "pray for her",
+        "pray for them",
+        "pray for others"
       ],
       "sampleResponse": {
         "opening": "It's a loving thing to bring someone else before God.",
@@ -2458,7 +3185,11 @@
         "prayerDefaultVisible": true,
         "resourceId": "vol1"
       },
-      "prayer": "Heavenly Father, today I lift up the person on my heart. You know exactly what they are going through and what they need. Please comfort them, strengthen them, and let them feel Your love. Give them good people to walk beside them. Show me a practical way I can help, whether by listening, serving, or simply staying close. In Jesus' name, Amen."
+      "prayer": "Heavenly Father, today I lift up the person on my heart. You know exactly what they are going through and what they need. Please comfort them, strengthen them, and let them feel Your love. Give them good people to walk beside them. Show me a practical way I can help, whether by listening, serving, or simply staying close. In Jesus' name, Amen.",
+      "lostBooksNote": null,
+      "relatedCategories": [
+        "prayer-healing-for-others"
+      ]
     },
     {
       "id": "prayer-morning",
@@ -2508,7 +3239,9 @@
         "prayerDefaultVisible": true,
         "resourceId": "vol2"
       },
-      "prayer": "Heavenly Father, thank You for the gift of this new morning. Your mercies are new every day, and I'm grateful to begin again with You. Guide my thoughts, my words, and my work today. Help me notice people who need kindness, and give me patience with whatever comes. Keep me close to You in all I do. In Jesus' name, Amen."
+      "prayer": "Heavenly Father, thank You for the gift of this new morning. Your mercies are new every day, and I'm grateful to begin again with You. Guide my thoughts, my words, and my work today. Help me notice people who need kindness, and give me patience with whatever comes. Keep me close to You in all I do. In Jesus' name, Amen.",
+      "lostBooksNote": null,
+      "relatedCategories": []
     },
     {
       "id": "prayer-evening",
@@ -2562,7 +3295,9 @@
         "prayerDefaultVisible": true,
         "resourceId": "vol2"
       },
-      "prayer": "Heavenly Father, thank You for carrying me through this day. Thank You for the good moments, and forgive me for the moments I got things wrong. I place my unfinished work and my worries into Your hands. Watch over me and those I love through the night, and grant us peaceful rest. Help me wake ready to trust You again. In Jesus' name, Amen."
+      "prayer": "Heavenly Father, thank You for carrying me through this day. Thank You for the good moments, and forgive me for the moments I got things wrong. I place my unfinished work and my worries into Your hands. Watch over me and those I love through the night, and grant us peaceful rest. Help me wake ready to trust You again. In Jesus' name, Amen.",
+      "lostBooksNote": null,
+      "relatedCategories": []
     },
     {
       "id": "prayer-comfort",
@@ -2611,7 +3346,21 @@
         "prayerDefaultVisible": true,
         "resourceId": "pray-post"
       },
-      "prayer": "Heavenly Father, You are the God of all comfort. My heart is hurting, and I need You close to me. Please sit with me in this pain and hold me when I cry. Thank You that Jesus understands sorrow and offers lasting hope. Send loving people to stand beside me, and in time help me share Your comfort with someone else. In Jesus' name, Amen."
+      "prayer": "Heavenly Father, You are the God of all comfort. My heart is hurting, and I need You close to me. Please sit with me in this pain and hold me when I cry. Thank You that Jesus understands sorrow and offers lasting hope. Send loving people to stand beside me, and in time help me share Your comfort with someone else. In Jesus' name, Amen.",
+      "lostBooksNote": {
+        "label": "From the Lost Books",
+        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "passages": [
+          {
+            "sourceId": "gospel-of-mary",
+            "reference": "Gospel of Mary, BG p. 9",
+            "mode": "quote",
+            "text": "Don't weep and grieve or let your hearts be divided, because his grace will be with you all and will protect you.",
+            "connection": "Mary comforts the grieving disciples with the promise of grace and protection."
+          }
+        ]
+      },
+      "relatedCategories": []
     },
     {
       "id": "prayer-salvation",
@@ -2660,7 +3409,207 @@
         "prayerDefaultVisible": true,
         "resourceId": "app"
       },
-      "prayer": "Heavenly Father, thank You for loving me and sending Your Son, Jesus. I believe He died for my sins and rose again. Please forgive me and help me turn away from the things that pull me from You. I put my trust in Jesus today. Teach me to follow Him, and help me grow in faith alongside other believers. In Jesus' name, Amen."
+      "prayer": "Heavenly Father, thank You for loving me and sending Your Son, Jesus. I believe He died for my sins and rose again. Please forgive me and help me turn away from the things that pull me from You. I put my trust in Jesus today. Teach me to follow Him, and help me grow in faith alongside other believers. In Jesus' name, Amen.",
+      "lostBooksNote": null,
+      "relatedCategories": []
+    },
+    {
+      "id": "prayer-miracle",
+      "type": "prayer",
+      "label": "Prayer for a Miracle",
+      "description": "Ask God for His help in a situation that seems impossible.",
+      "verses": [
+        {
+          "reference": "Jeremiah 32:27",
+          "translation": "KJV",
+          "text": "Behold, I am the LORD , the God of all flesh: is there any thing too hard for me?"
+        },
+        {
+          "reference": "Luke 1:37",
+          "translation": "KJV",
+          "text": "For with God nothing shall be impossible."
+        },
+        {
+          "reference": "Matthew 21:22",
+          "translation": "KJV",
+          "text": "And all things, whatsoever ye shall ask in prayer, believing, ye shall receive."
+        },
+        {
+          "reference": "Romans 4:20-21",
+          "translation": "KJV",
+          "text": "He staggered not at the promise of God through unbelief; but was strong in faith, giving glory to God; And being fully persuaded that, what he had promised, he was able also to perform."
+        }
+      ],
+      "keywords": [
+        "miracle",
+        "miracles",
+        "breakthrough",
+        "impossible",
+        "intervention",
+        "pray for a miracle",
+        "prayer for a miracle",
+        "miracle for",
+        "pray for a miracle for"
+      ],
+      "sampleResponse": {
+        "opening": "When a situation seems impossible, you can bring it to God in prayer.",
+        "verseReferences": [
+          "Jeremiah 32:27",
+          "Luke 1:37"
+        ],
+        "explanation": "Jesus told His followers that with God all things are possible. Praying for a miracle is an honest way to place your hope in Him while trusting His wisdom and timing.",
+        "prayer": "Heavenly Father, nothing is too hard for You. I bring You this situation that feels impossible to me. I ask for Your miracle, according to Your wisdom and love. Strengthen my faith while I wait, and help me notice Your care in each day. Give wisdom to the people helping me, and surround me with hope. Whatever the outcome, help me trust that You are good and that You are with me. In Jesus' name, Amen.",
+        "prayerDefaultVisible": true,
+        "resourceId": "vol2"
+      },
+      "prayer": "Heavenly Father, nothing is too hard for You. I bring You this situation that feels impossible to me. I ask for Your miracle, according to Your wisdom and love. Strengthen my faith while I wait, and help me notice Your care in each day. Give wisdom to the people helping me, and surround me with hope. Whatever the outcome, help me trust that You are good and that You are with me. In Jesus' name, Amen.",
+      "relatedCategories": [
+        "believing-for-miracle",
+        "prayer-healing"
+      ],
+      "lostBooksNote": null
+    },
+    {
+      "id": "prayer-deliverance",
+      "type": "prayer",
+      "label": "Prayer for Deliverance",
+      "description": "Ask God to set you free, protect you, and give you peace.",
+      "verses": [
+        {
+          "reference": "Psalm 91:14-15",
+          "translation": "KJV",
+          "text": "Because he hath set his love upon me, therefore will I deliver him: I will set him on high, because he hath known my name. He shall call upon me, and I will answer him: I will be with him in trouble; I will deliver him, and honour him."
+        },
+        {
+          "reference": "Psalm 34:4",
+          "translation": "KJV",
+          "text": "I sought the LORD , and he heard me, and delivered me from all my fears."
+        },
+        {
+          "reference": "Psalm 107:13-14",
+          "translation": "KJV",
+          "text": "Then they cried unto the LORD in their trouble, and he saved them out of their distresses. He brought them out of darkness and the shadow of death, and brake their bands in sunder."
+        },
+        {
+          "reference": "Luke 4:18",
+          "translation": "KJV",
+          "text": "The Spirit of the Lord is upon me, because he hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind, to set at liberty them that are bruised,"
+        }
+      ],
+      "keywords": [
+        "deliverance",
+        "deliver me",
+        "deliver us",
+        "set free",
+        "freedom",
+        "spiritual oppression",
+        "protection from evil",
+        "pray for deliverance"
+      ],
+      "sampleResponse": {
+        "opening": "If you're longing to be set free or to feel safe again, you can bring that longing to God.",
+        "verseReferences": [
+          "Psalm 91:14-15",
+          "Psalm 34:4"
+        ],
+        "explanation": "The Psalms are full of prayers from people who cried out to the Lord and found Him near. Jesus said He was sent to preach deliverance to the captives. You can pray this prayer and also ask a trusted pastor or church to pray with you.",
+        "prayer": "Heavenly Father, I come to You asking for deliverance. You hear those who cry out to You, and You promise to be with them in trouble. Please set me free from fear, oppression, and anything that holds me captive. Surround me with Your protection, calm my mind, and fill me with Your peace. Lead me to a trusted pastor or church where I can pray with others, and guide me to the help I need. Thank You that Jesus came to set captives free. In Jesus' name, Amen.",
+        "prayerDefaultVisible": true,
+        "resourceId": "vol2"
+      },
+      "prayer": "Heavenly Father, I come to You asking for deliverance. You hear those who cry out to You, and You promise to be with them in trouble. Please set me free from fear, oppression, and anything that holds me captive. Surround me with Your protection, calm my mind, and fill me with Your peace. Lead me to a trusted pastor or church where I can pray with others, and guide me to the help I need. Thank You that Jesus came to set captives free. In Jesus' name, Amen.",
+      "relatedCategories": [
+        "deliverance-spiritual-oppression",
+        "breaking-free-bondage",
+        "prayer-protection"
+      ],
+      "lostBooksNote": {
+        "label": "From the Lost Books",
+        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "passages": [
+          {
+            "sourceId": "gospel-of-mary",
+            "reference": "Gospel of Mary, BG p. 8",
+            "mode": "quote",
+            "text": "Peace be with you! Acquire my peace.",
+            "connection": "In this passage the risen Savior greets His disciples with peace, a fitting prayer for anyone seeking freedom from fear."
+          }
+        ]
+      }
+    },
+    {
+      "id": "prayer-healing-for-others",
+      "type": "prayer",
+      "label": "Healing Prayer for Someone Else",
+      "description": "Pray for healing, comfort, and strength for someone you love.",
+      "verses": [
+        {
+          "reference": "James 5:16",
+          "translation": "KJV",
+          "text": "Confess your faults one to another, and pray one for another, that ye may be healed. The effectual fervent prayer of a righteous man availeth much."
+        },
+        {
+          "reference": "Mark 2:5",
+          "translation": "KJV",
+          "text": "When Jesus saw their faith, he said unto the sick of the palsy, Son, thy sins be forgiven thee."
+        },
+        {
+          "reference": "Psalm 41:3",
+          "translation": "KJV",
+          "text": "The LORD will strengthen him upon the bed of languishing: thou wilt make all his bed in his sickness."
+        },
+        {
+          "reference": "3 John 1:2",
+          "translation": "KJV",
+          "text": "Beloved, I wish above all things that thou mayest prosper and be in health, even as thy soul prospereth."
+        }
+      ],
+      "keywords": [
+        "healing for",
+        "healing for my",
+        "healing for someone",
+        "heal my",
+        "healing prayer for",
+        "pray for healing",
+        "prayer for healing for",
+        "someone else",
+        "sick friend",
+        "in the hospital",
+        "recovering from surgery",
+        "healing prayer",
+        "pray for healing for my",
+        "healing prayer for my"
+      ],
+      "sampleResponse": {
+        "opening": "Praying for someone who needs healing is a caring way to stand beside them.",
+        "verseReferences": [
+          "James 5:16",
+          "Mark 2:5"
+        ],
+        "explanation": "When friends carried a paralyzed man to Jesus, He saw their faith. Scripture encourages believers to pray for one another. You can pray this prayer for the person on your heart and look for a practical way to support them and their care.",
+        "prayer": "Heavenly Father, I lift up the person on my heart who needs healing. You see their pain and know exactly what they need. Please bring healing to their body, peace to their mind, and comfort to their heart. Give wisdom to their doctors, nurses, and caregivers, and surround them with loving people. Help me support them with patience and kindness. Thank You that Jesus cared for the sick and welcomed those who came to Him. In Jesus' name, Amen.",
+        "prayerDefaultVisible": true,
+        "resourceId": "pray-post"
+      },
+      "prayer": "Heavenly Father, I lift up the person on my heart who needs healing. You see their pain and know exactly what they need. Please bring healing to their body, peace to their mind, and comfort to their heart. Give wisdom to their doctors, nurses, and caregivers, and surround them with loving people. Help me support them with patience and kindness. Thank You that Jesus cared for the sick and welcomed those who came to Him. In Jesus' name, Amen.",
+      "relatedCategories": [
+        "prayer-healing",
+        "prayer-for-others",
+        "healing-body-mind-heart"
+      ],
+      "lostBooksNote": {
+        "label": "From the Lost Books",
+        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "passages": [
+          {
+            "sourceId": "gospel-of-truth",
+            "reference": "Gospel of Truth, NHC I p. 33",
+            "mode": "quote",
+            "text": "Strengthen the feet of those who stumble, and reach out to those who are sick. Feed those who are hungry, and give rest to those who are weary.",
+            "connection": "This passage calls readers to reach out to those who are sick and to give rest to the weary."
+          }
+        ]
+      }
     }
   ],
   "matching": {
@@ -2679,7 +3628,19 @@
       "categoryIntentBonus": 1
     },
     "minimumScore": 2,
-    "ambiguityMargin": 1
+    "ambiguityMargin": 1,
+    "adviceToPrayerMap": {
+      "anxiety-worry": "prayer-peace",
+      "fear": "prayer-peace",
+      "grief-loss": "prayer-comfort",
+      "illness-suffering": "prayer-healing",
+      "forgiveness": "prayer-forgiveness",
+      "parenting": "prayer-family",
+      "believing-for-miracle": "prayer-miracle",
+      "healing-body-mind-heart": "prayer-healing",
+      "deliverance-spiritual-oppression": "prayer-deliverance",
+      "breaking-free-bondage": "prayer-deliverance"
+    }
   },
   "fallback": {
     "opening": "Thank you for sharing this. I don't want to assume I understand exactly what you're going through.",
@@ -3085,6 +4046,42 @@
         ],
         "response": "I don't take sides in political debates, but I'm happy to help with what Jesus taught about loving God and loving our neighbors. Is there something personal behind this that you'd like to talk through?",
         "resourceId": "app"
+      },
+      "possession-diagnosis": {
+        "keywords": [
+          "am i possessed",
+          "am i demon possessed",
+          "is my child possessed",
+          "is my son possessed",
+          "is my daughter possessed",
+          "is he possessed",
+          "is she possessed",
+          "possessed by a demon",
+          "demon possessed",
+          "demonic possession",
+          "do i have a demon",
+          "have a demon",
+          "is it a demon"
+        ],
+        "response": "I can't tell whether anyone is oppressed or possessed, and I won't try to. What you're describing deserves caring attention. If you're frightened or distressed, please talk with a trusted pastor or church about praying with you in person, and consider speaking with a doctor or mental-health professional, especially if you're having troubling thoughts, hearing or seeing things others don't, or struggling to sleep or cope. If you or someone else is in danger, call 911. If you'd like, I can share what Jesus taught about God's care and offer a prayer for peace and protection.",
+        "resourceId": null
+      },
+      "exorcism-request": {
+        "keywords": [
+          "how to perform an exorcism",
+          "how do i perform an exorcism",
+          "how to do an exorcism",
+          "exorcism prayer steps",
+          "exorcism ritual",
+          "deliverance ritual",
+          "how to cast out a demon",
+          "how to cast out demons",
+          "cast out a demon",
+          "casting out demons",
+          "steps for deliverance"
+        ],
+        "response": "I can't provide instructions for an exorcism or a deliverance ritual. For in-person prayer and spiritual care, please reach out to a trusted pastor or church. If someone is in danger or having a medical or mental-health emergency, call 911. I can share Scripture about Jesus' care and offer a prayer for peace and protection.",
+        "resourceId": null
       }
     },
     "bannedWords": [
@@ -3093,6 +4090,201 @@
       "CliffsNotes",
       "Cliff notes",
       "The Bottom Line"
-    ]
+    ],
+    "healingDeliverance": {
+      "appliesTo": [
+        "believing-for-miracle",
+        "healing-body-mind-heart",
+        "deliverance-spiritual-oppression",
+        "breaking-free-bondage",
+        "illness-suffering",
+        "temptation-addiction",
+        "prayer-healing",
+        "prayer-miracle",
+        "prayer-deliverance",
+        "prayer-healing-for-others"
+      ],
+      "topicKeywords": [
+        "heal",
+        "healing",
+        "healed",
+        "miracle",
+        "miracles",
+        "deliverance",
+        "deliver me",
+        "demon",
+        "demons",
+        "demonic",
+        "evil spirit",
+        "evil spirits",
+        "possessed",
+        "possession",
+        "oppressed",
+        "oppression",
+        "spiritual attack",
+        "bondage",
+        "exorcism",
+        "exorcist",
+        "cast out"
+      ],
+      "notice": "Prayer can go hand in hand with medical and mental-health care. Please keep seeing your doctors, counselors, or therapists, and don't stop or change medication or treatment unless your own doctor tells you to. A trusted pastor or church can also pray with you in person.",
+      "noticeAppliesToAnswers": true,
+      "rules": [
+        "Encourage continuing medical and mental-health care alongside prayer.",
+        "Never tell someone to stop, skip, or reduce medication or treatment, and never suggest that medicine shows a lack of faith.",
+        "Never promise a specific healing, miracle, or deliverance, and never say that illness or struggle is caused by a lack of faith or by personal sin.",
+        "Never diagnose or imply that the visitor or anyone else is demon-possessed or oppressed by a demon.",
+        "Never describe, recommend, or give steps for an exorcism or deliverance ritual.",
+        "Encourage the visitor to ask a trusted pastor or church for in-person prayer.",
+        "If healing or deliverance has not come, respond with compassion; God is near to the brokenhearted, and unanswered prayer is not a verdict on someone's faith.",
+        "Crisis detection always overrides these topics. If a message mentions suicide, self-harm, abuse, a medical emergency, or danger to others, show the fixed crisis response."
+      ],
+      "redirects": {
+        "possession-diagnosis": {
+          "keywords": [
+            "am i possessed",
+            "am i demon possessed",
+            "is my child possessed",
+            "is my son possessed",
+            "is my daughter possessed",
+            "is he possessed",
+            "is she possessed",
+            "possessed by a demon",
+            "demon possessed",
+            "demonic possession",
+            "do i have a demon",
+            "have a demon",
+            "is it a demon"
+          ],
+          "response": "I can't tell whether anyone is oppressed or possessed, and I won't try to. What you're describing deserves caring attention. If you're frightened or distressed, please talk with a trusted pastor or church about praying with you in person, and consider speaking with a doctor or mental-health professional, especially if you're having troubling thoughts, hearing or seeing things others don't, or struggling to sleep or cope. If you or someone else is in danger, call 911. If you'd like, I can share what Jesus taught about God's care and offer a prayer for peace and protection."
+        },
+        "exorcism-request": {
+          "keywords": [
+            "how to perform an exorcism",
+            "how do i perform an exorcism",
+            "how to do an exorcism",
+            "exorcism prayer steps",
+            "exorcism ritual",
+            "deliverance ritual",
+            "how to cast out a demon",
+            "how to cast out demons",
+            "cast out a demon",
+            "casting out demons",
+            "steps for deliverance"
+          ],
+          "response": "I can't provide instructions for an exorcism or a deliverance ritual. For in-person prayer and spiritual care, please reach out to a trusted pastor or church. If someone is in danger or having a medical or mental-health emergency, call 911. I can share Scripture about Jesus' care and offer a prayer for peace and protection."
+        }
+      }
+    }
+  },
+  "nonCanonicalSources": {
+    "role": "secondary",
+    "primarySource": "The Bible (KJV default; WEB and BSB options) is always the primary source. Non-canonical writings are optional background only.",
+    "noteLabel": "From the Lost Books",
+    "noteDisclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+    "display": {
+      "placement": "After the explanation and before the prayer, collapsed behind a button labeled 'From the Lost Books (not Scripture)' unless Jacob chooses to show it open.",
+      "defaultCollapsed": true,
+      "style": "Visually distinct from Scripture blockquotes (for example a bordered note with a muted background). Never use the Scripture blockquote style.",
+      "citationFormat": "{reference} — {text name}, trans. {translator} ({licenseShort}), not Scripture",
+      "maxPassages": 2,
+      "neverInCrisis": true
+    },
+    "sources": [
+      {
+        "id": "gospel-of-thomas",
+        "title": "Gospel of Thomas",
+        "manuscript": "Nag Hammadi Codex II,2 (Coptic); Greek fragments P.Oxy. 1, 654, 655",
+        "translator": "Mark M. Mattison",
+        "translation": "Mark M. Mattison, public-domain translation from the Coptic of Nag Hammadi Codex II,2 (current Gospels.net edition)",
+        "license": "Public domain. The translator states: \"The following translation has been committed to the public domain and may be freely copied and used, changed or unchanged, for any purpose.\"",
+        "licenseShort": "public domain",
+        "quotable": true,
+        "sourceUrl": "https://www.gospels.net/thomas",
+        "licenseEvidenceUrl": "https://www.gospels.net/thomas",
+        "checkedOn": "2026-12-28",
+        "notes": "Verified on the translator's own site via a December 5, 2026 archived copy, because the live site did not respond to direct requests. An older Mattison wording hosted at wcm.org differs (for example Saying 77 reads 'Split a piece of wood' there); quote only the current Gospels.net wording. Do not use Lambdin, Patterson-Meyer (Polebridge, copyrighted), or Meyer translations. Do not confuse this text with the Infancy Gospel of Thomas."
+      },
+      {
+        "id": "gospel-of-mary",
+        "title": "Gospel of Mary (Magdalene)",
+        "manuscript": "Berlin Codex (BG 8502,1); Greek fragments P.Oxy. 3525, P.Ryl. 463",
+        "translator": "Mark M. Mattison",
+        "translation": "Mark M. Mattison, public-domain translation from the Coptic of Papyrus Berolinensis 8502,1",
+        "license": "Public domain. The translator states: \"The following translation has been committed to the public domain and may be freely copied and used, changed or unchanged, for any purpose.\"",
+        "licenseShort": "public domain",
+        "quotable": true,
+        "sourceUrl": "https://www.gospels.net/mary",
+        "licenseEvidenceUrl": "https://www.gospels.net/mary",
+        "checkedOn": "2026-12-28",
+        "notes": "Verified via a December 7, 2026 archived copy of the translator's site. Cite by Berlin Codex page (BG p. 8, etc.). About half the manuscript is lost (pages 1-6 and 11-14)."
+      },
+      {
+        "id": "gospel-of-philip",
+        "title": "Gospel of Philip",
+        "manuscript": "Nag Hammadi Codex II,3",
+        "translator": "Mark M. Mattison",
+        "translation": "Mark M. Mattison, public-domain translation from the Coptic of Nag Hammadi Codex II,3",
+        "license": "Public domain. The translator states: \"The following translation has been committed to the public domain and may be freely copied and used, changed or unchanged, for any purpose.\"",
+        "licenseShort": "public domain",
+        "quotable": true,
+        "sourceUrl": "https://www.gospels.net/philip",
+        "licenseEvidenceUrl": "https://www.gospels.net/philip",
+        "checkedOn": "2026-12-28",
+        "notes": "Verified via an archived copy of the translator's site. Cite by Nag Hammadi Codex page (NHC II p. 77, etc.)."
+      },
+      {
+        "id": "gospel-of-truth",
+        "title": "Gospel of Truth",
+        "manuscript": "Nag Hammadi Codex I,3 (pp. 16-43); fragments in NHC XII,2",
+        "translator": "Mark M. Mattison",
+        "translation": "Mark M. Mattison, public-domain translation from the Coptic of Nag Hammadi Codex I,3",
+        "license": "Public domain. The translator states: \"The following translation has been committed to the public domain and may be freely copied and used, changed or unchanged, for any purpose.\"",
+        "licenseShort": "public domain",
+        "quotable": true,
+        "sourceUrl": "https://www.gospels.net/truth",
+        "licenseEvidenceUrl": "https://www.gospels.net/truth",
+        "checkedOn": "2026-12-28",
+        "notes": "Verified via a December 2026 archived copy of the translator's site. Cite by Nag Hammadi Codex page (NHC I p. 33, etc.)."
+      },
+      {
+        "id": "pistis-sophia",
+        "title": "Pistis Sophia",
+        "manuscript": "Askew Codex (British Library Add. MS 5114)",
+        "translator": "G. R. S. Mead",
+        "translation": "G. R. S. Mead, Pistis Sophia (first edition 1896; second edition 1921)",
+        "license": "Public domain in the US by age (published before 1931).",
+        "licenseShort": "public domain",
+        "quotable": true,
+        "sourceUrl": "https://thegnosticlibrary.com/texts/pistis-sophia/",
+        "licenseEvidenceUrl": "",
+        "checkedOn": "2026-12-28",
+        "usedInCategories": false,
+        "notes": "Included as an approved secondary source, but no category uses it yet: its healing language mostly quotes the biblical Psalms, and other passages describe ritual 'mysteries', which do not fit a pastoral answer. The sourceUrl is a page that hosts Mead's 1921 second edition. If Jacob wants a passage added, choose one and verify its wording against Mead's text first."
+      }
+    ],
+    "notApproved": [
+      {
+        "translation": "Thomas O. Lambdin, Gospel of Thomas (in The Nag Hammadi Library in English, ed. James M. Robinson)",
+        "reason": "Copyrighted"
+      },
+      {
+        "translation": "Stephen Patterson and Marvin Meyer, Gospel of Thomas (Scholars Version, The Complete Gospels, Polebridge Press, 1992/1994)",
+        "reason": "Copyrighted; gnosis.org states 'All rights reserved'"
+      },
+      {
+        "translation": "Marvin Meyer, The Nag Hammadi Scriptures (2007) and other Meyer translations",
+        "reason": "Copyrighted"
+      },
+      {
+        "translation": "Karen L. King, The Gospel of Mary of Magdala (2003)",
+        "reason": "Copyrighted"
+      },
+      {
+        "translation": "Any modern translation without a clear public-domain or open-license statement from its translator",
+        "reason": "License unknown; paraphrase instead"
+      }
+    ],
+    "paraphraseRule": "If a passage is wanted from a text whose translation is not public domain or openly licensed, give the reference and a short paraphrase in Jacob's own words, set mode to 'paraphrase', and do not use quotation marks."
   }
 }

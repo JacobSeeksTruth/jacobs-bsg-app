@@ -4,7 +4,7 @@
   "use strict";
 
   // Feature flag for a possible later Option B (Cloudflare Workers AI). Off, and no AI code is included.
-  var WWJD_CONFIG = { aiEnabled: false };
+  var WWJD_CONFIG = { aiEnabled: false, showLostBooksNotes: true };
 
   var root = document.getElementById("jst-wwjd");
   if (!root) return;
@@ -205,6 +205,7 @@
   }
 
   function resourceLine(resourceId) {
+    if (!resourceId) return null;
     var r = state.data.resources[resourceId];
     if (!r) return null;
     var p = el("p", "jw-resource");
@@ -223,7 +224,7 @@
 
   function answerText(card) {
     var parts = [];
-    Array.prototype.forEach.call(card.querySelectorAll(".jw-topic, .jw-copy, .jw-verse, .jw-prayer:not([hidden]) *, .jw-resource"), function (n) {
+    Array.prototype.forEach.call(card.querySelectorAll(".jw-topic, .jw-copy, .jw-verse, .jw-lost-panel:not([hidden]) .jw-lost-copy, .jw-prayer:not([hidden]) *, .jw-resource"), function (n) {
       if (n.classList.contains("jw-verse")) {
         parts.push(n.querySelector(".jw-verse-text").textContent + " \u2014 " + n.querySelector(".jw-verse-ref").textContent);
       } else if (n.classList.contains("jw-prayer-title")) {
@@ -296,7 +297,103 @@
   }
 
   // Renders a category answer (advice or prayer) or the fallback.
-  function categoryCard(cat, alts, isFallback) {
+  var lostId = 0;
+  function findSource(id) {
+    var reg = state.data.nonCanonicalSources;
+    if (!reg) return null;
+    var list = reg.sources || [];
+    for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i];
+    return null;
+  }
+
+  function lostBooksNote(cat) {
+    var note = cat.lostBooksNote;
+    var reg = state.data.nonCanonicalSources;
+    if (!WWJD_CONFIG.showLostBooksNotes || !note || !reg) return null;
+    var display = reg.display || {};
+    var max = display.maxPassages || 2;
+    var passages = (note.passages || []).filter(function (ps) {
+      var src = findSource(ps.sourceId);
+      // Only show labeled passages from the registry; never quote an unapproved translation.
+      return src && (ps.mode === "paraphrase" || src.quotable === true);
+    }).slice(0, max);
+    if (!passages.length) return null;
+
+    var wrap = el("div", "jw-lost");
+    var panel = el("div", "jw-lost-panel");
+    panel.id = "jwLost" + (++lostId);
+    var collapsed = display.defaultCollapsed !== false;
+    panel.hidden = collapsed;
+
+    var btn = el("button", "jw-lost-btn");
+    btn.type = "button";
+    btn.setAttribute("aria-expanded", collapsed ? "false" : "true");
+    btn.setAttribute("aria-controls", panel.id);
+    var label = (note.label || reg.noteLabel) + " (not Scripture)";
+    btn.appendChild(el("span", "jw-lost-btn-label", label));
+    var arrow = el("span", "jw-lost-arrow", collapsed ? "\u25BE" : "\u25B4");
+    arrow.setAttribute("aria-hidden", "true");
+    btn.appendChild(arrow);
+    btn.addEventListener("click", function () {
+      panel.hidden = !panel.hidden;
+      btn.setAttribute("aria-expanded", panel.hidden ? "false" : "true");
+      arrow.textContent = panel.hidden ? "\u25BE" : "\u25B4";
+      reportHeight();
+    });
+
+    panel.appendChild(el("p", "jw-lost-copy jw-lost-heading", label));
+    panel.appendChild(el("p", "jw-lost-copy jw-lost-disclaimer", note.disclaimer || reg.noteDisclaimer));
+    passages.forEach(function (ps) {
+      var src = findSource(ps.sourceId);
+      var item = el("div", "jw-lost-passage");
+      item.setAttribute("data-source", ps.sourceId);
+      var text;
+      if (ps.mode === "paraphrase") {
+        text = /^in this passage/i.test(ps.text) ? ps.text : "In this passage, " + ps.text;
+      } else if (/^[\"\u201C][\s\S]*[\"\u201D]$/.test(ps.text)) {
+        text = ps.text; // already wrapped in quotation marks in the source
+      } else {
+        text = "\u201C" + ps.text + "\u201D";
+      }
+      item.appendChild(el("p", "jw-lost-copy jw-lost-text", text));
+      var format = display.citationFormat || "{reference} \u2014 {text name}, trans. {translator} ({licenseShort}), not Scripture";
+      // Avoid repeating the book name when the reference already starts with it (spec 4A example).
+      var shortTitle = src.title.replace(/ \(.*\)$/, "");
+      if (ps.reference === shortTitle || ps.reference.indexOf(shortTitle + ",") === 0) {
+        format = "{reference}, trans. {translator} ({licenseShort}), not Scripture";
+      }
+      var citation = format
+        .replace("{reference}", ps.reference)
+        .replace("{text name}", src.title)
+        .replace("{translator}", src.translator)
+        .replace("{licenseShort}", src.licenseShort);
+      item.appendChild(el("p", "jw-lost-copy jw-lost-cite", citation));
+      if (ps.connection) item.appendChild(el("p", "jw-lost-copy jw-lost-connection", ps.connection));
+      panel.appendChild(item);
+    });
+    wrap.appendChild(btn);
+    wrap.appendChild(panel);
+    return wrap;
+  }
+
+  function careNotice(cat, visitorText) {
+    var h = state.data.safety.healingDeliverance;
+    if (!h || !h.notice || h.noticeAppliesToAnswers === false) return null;
+    var show = !!(cat && (h.appliesTo || []).indexOf(cat.id) !== -1);
+    if (!show && visitorText) {
+      var padded = " " + state.matcher.normalize(visitorText) + " ";
+      show = (h.topicKeywords || []).some(function (k) {
+        var n = state.matcher.normalize(k);
+        return n && padded.indexOf(" " + n + " ") !== -1;
+      });
+    }
+    if (!show) return null;
+    var box = el("div", "jw-care");
+    box.appendChild(el("p", "jw-copy", h.notice));
+    return box;
+  }
+
+  function categoryCard(cat, alts, isFallback, visitorText) {
     var sr = isFallback ? state.data.fallback : cat.sampleResponse;
     var isPrayer = !isFallback && cat.type === "prayer";
     var card = el("div", "jw-answer");
@@ -334,6 +431,11 @@
 
     card.appendChild(el("p", "jw-copy", sr.explanation));
 
+    if (!isFallback) {
+      var lost = lostBooksNote(cat);
+      if (lost) card.appendChild(lost);
+    }
+
     var prayerText = isPrayer ? (cat.prayer || sr.prayer) : sr.prayer;
     if (prayerText) {
       if (sr.prayerDefaultVisible || isPrayer) {
@@ -358,6 +460,9 @@
 
     var res = resourceLine(sr.resourceId);
     if (res) card.appendChild(res);
+
+    var care = careNotice(isFallback ? null : cat, visitorText);
+    if (care) card.appendChild(care);
 
     addStandardActions(card);
     addAlternatives(card, alts);
@@ -519,8 +624,8 @@
     }
     var card2;
     if (r.kind === "boundary") card2 = boundaryCard(r.boundary);
-    else if (r.kind === "category") card2 = categoryCard(r.category, r.alternatives, false);
-    else card2 = categoryCard(null, [], true);
+    else if (r.kind === "category") card2 = categoryCard(r.category, r.alternatives, false, text);
+    else card2 = categoryCard(null, [], true, text);
     finishAnswer(card2, false);
     // After a crisis earlier in this session, keep the crisis resources visible above the conversation.
     if (hadCrisisBefore) updatePin();
@@ -638,7 +743,7 @@
     root.setAttribute("data-ready", "true");
   }
 
-  fetch("wwjd-content.json?v=1", { credentials: "omit" })
+  fetch("wwjd-content.json?v=2", { credentials: "omit" })
     .then(function (r) { if (!r.ok) throw new Error("content " + r.status); return r.json(); })
     .then(init)
     .catch(function () {

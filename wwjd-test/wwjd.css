@@ -420,6 +420,57 @@
 .jst-wwjd .jw-modal-title { font-family: var(--jw-serif); font-size: 22px; margin: 0 0 8px; color: var(--jw-primary); }
 .jst-wwjd .jw-modal-box .jw-btn { width: 100%; margin-top: 6px; }
 
+
+/* Healing, miracles and deliverance: care notice */
+.jst-wwjd .jw-care {
+    margin: 12px 0 12px;
+    padding: 10px 12px;
+    border: 1px solid #8FB6EE;
+    border-radius: 10px;
+    background: var(--jw-accentP);
+    color: var(--jw-text);
+    font-size: 16px;
+}
+.jst-wwjd .jw-care p { margin: 0; }
+.jst-wwjd[data-theme="dark"] .jw-care { border-color: #4F7FC2; }
+
+/* Lost Books: secondary, non-canonical background. Deliberately unlike Scripture. */
+.jst-wwjd .jw-lost {
+    margin: 10px 0 12px;
+    border: 1px dashed #A88A4E;
+    border-radius: 10px;
+    background: #F6F0E3;
+    color: #3E3422;
+    overflow: hidden;
+}
+.jst-wwjd .jw-lost-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+    min-height: 44px;
+    padding: 8px 12px;
+    border: 0;
+    background: transparent;
+    color: #5E4614;
+    font-size: 15.5px;
+    font-weight: 700;
+    line-height: 1.3;
+    text-align: left;
+}
+.jst-wwjd .jw-lost-panel { padding: 10px 12px 2px; border-top: 1px dashed #A88A4E; }
+.jst-wwjd .jw-lost-panel p { font-family: var(--jw-sans); }
+.jst-wwjd .jw-lost-panel .jw-lost-heading { font-weight: 700; font-size: 16px; margin-bottom: 4px; }
+.jst-wwjd .jw-lost-panel .jw-lost-disclaimer { font-weight: 600; font-size: 15px; }
+.jst-wwjd .jw-lost-passage { margin: 10px 0 12px; }
+.jst-wwjd .jw-lost-panel .jw-lost-text { font-size: 16px; margin-bottom: 6px; }
+.jst-wwjd .jw-lost-panel .jw-lost-cite { font-size: 14.5px; font-weight: 700; margin-bottom: 4px; }
+.jst-wwjd .jw-lost-panel .jw-lost-connection { font-size: 15.5px; margin-bottom: 0; }
+.jst-wwjd[data-theme="dark"] .jw-lost { background: #28241B; border-color: #8F7848; color: #F0E6D0; }
+.jst-wwjd[data-theme="dark"] .jw-lost-btn { color: #EBD49F; }
+.jst-wwjd[data-theme="dark"] .jw-lost-panel { border-top-color: #8F7848; }
+
 @media (min-width: 600px) {
     .jst-wwjd .jw-cat-grid { grid-template-columns: 1fr 1fr; }
     .jst-wwjd .jw-title { font-size: 36px; }
