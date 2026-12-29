@@ -315,7 +315,7 @@
     var passages = (note.passages || []).filter(function (ps) {
       var src = findSource(ps.sourceId);
       // Only show labeled passages from the registry; never quote an unapproved translation.
-      return src && (ps.mode === "paraphrase" || src.quotable === true);
+      return src && src.quotable === true && src.usageStatus !== "not used" && ps.attributedTo === "Jesus";
     }).slice(0, max);
     if (!passages.length) return null;
 
@@ -329,8 +329,9 @@
     btn.type = "button";
     btn.setAttribute("aria-expanded", collapsed ? "false" : "true");
     btn.setAttribute("aria-controls", panel.id);
-    var label = (note.label || reg.noteLabel) + " (not Scripture)";
-    btn.appendChild(el("span", "jw-lost-btn-label", label));
+    var label = note.label || reg.noteLabel;
+    var buttonLabel = display.buttonLabel || label;
+    btn.appendChild(el("span", "jw-lost-btn-label", buttonLabel));
     var arrow = el("span", "jw-lost-arrow", collapsed ? "\u25BE" : "\u25B4");
     arrow.setAttribute("aria-hidden", "true");
     btn.appendChild(arrow);
@@ -743,7 +744,7 @@
     root.setAttribute("data-ready", "true");
   }
 
-  fetch("wwjd-content.json?v=2", { credentials: "omit" })
+  fetch("wwjd-content.json?v=3", { credentials: "omit" })
     .then(function (r) { if (!r.ok) throw new Error("content " + r.status); return r.json(); })
     .then(init)
     .catch(function () {

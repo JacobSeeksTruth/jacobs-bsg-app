@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "updated": "2026-12-28",
   "language": "en",
   "title": "What Would Jesus Do?",
@@ -1024,15 +1024,16 @@
       },
       "prayer": null,
       "lostBooksNote": {
-        "label": "From the Lost Books",
-        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "label": "Sayings of Jesus Outside the Bible",
+        "disclaimer": "These words are attributed to Jesus in ancient writings that are not part of the Bible. They're shared here as historical background, not as Scripture.",
         "passages": [
           {
             "sourceId": "gospel-of-mary",
             "reference": "Gospel of Mary, BG p. 8",
             "mode": "quote",
             "text": "Peace be with you! Acquire my peace.",
-            "connection": "In this passage the risen Savior greets His disciples with peace and invites them to receive it."
+            "connection": "In this passage the risen Savior greets His disciples with peace and invites them to receive it.",
+            "attributedTo": "Jesus"
           }
         ]
       },
@@ -1113,19 +1114,7 @@
         "resourceId": "pray-post"
       },
       "prayer": null,
-      "lostBooksNote": {
-        "label": "From the Lost Books",
-        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
-        "passages": [
-          {
-            "sourceId": "gospel-of-mary",
-            "reference": "Gospel of Mary, BG p. 9",
-            "mode": "quote",
-            "text": "Don't weep and grieve or let your hearts be divided, because his grace will be with you all and will protect you.",
-            "connection": "After the Savior's departure, Mary comforts the grieving disciples with the promise of his grace and protection."
-          }
-        ]
-      },
+      "lostBooksNote": null,
       "relatedCategories": []
     },
     {
@@ -1470,15 +1459,16 @@
       },
       "prayer": null,
       "lostBooksNote": {
-        "label": "From the Lost Books",
-        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "label": "Sayings of Jesus Outside the Bible",
+        "disclaimer": "These words are attributed to Jesus in ancient writings that are not part of the Bible. They're shared here as historical background, not as Scripture.",
         "passages": [
           {
             "sourceId": "gospel-of-thomas",
             "reference": "Gospel of Thomas, Saying 77",
             "mode": "quote",
             "text": "\"Split a log; I'm there. Lift the stone, and you'll find me there.\"",
-            "connection": "This saying pictures Jesus as present even in ordinary places and tasks."
+            "connection": "This saying pictures Jesus as present even in ordinary places and tasks.",
+            "attributedTo": "Jesus"
           }
         ]
       },
@@ -1558,15 +1548,16 @@
       },
       "prayer": null,
       "lostBooksNote": {
-        "label": "From the Lost Books",
-        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "label": "Sayings of Jesus Outside the Bible",
+        "disclaimer": "These words are attributed to Jesus in ancient writings that are not part of the Bible. They're shared here as historical background, not as Scripture.",
         "passages": [
           {
-            "sourceId": "gospel-of-philip",
-            "reference": "Gospel of Philip, NHC II p. 77",
+            "sourceId": "gospel-of-thomas",
+            "reference": "Gospel of Thomas, Saying 107",
             "mode": "quote",
-            "text": "Whoever knows the truth is a free person, and the free person doesn't sin, because \"whoever sins is the slave of sin.\"",
-            "connection": "This passage echoes Jesus' words in John 8:32-34 that truth brings freedom and that sin enslaves."
+            "text": "Jesus said, \"The kingdom can be compared to a shepherd who had a hundred sheep. The largest one strayed. He left the ninety-nine and looked for that one until he found it. Having gone through the trouble, he said to the sheep: 'I love you more than the ninety-nine.'\"",
+            "connection": "In this parable, the shepherd keeps looking for the sheep that strayed until he finds it, a reminder that a setback doesn't mean you are forgotten.",
+            "attributedTo": "Jesus"
           }
         ]
       },
@@ -1722,15 +1713,16 @@
       },
       "prayer": null,
       "lostBooksNote": {
-        "label": "From the Lost Books",
-        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "label": "Sayings of Jesus Outside the Bible",
+        "disclaimer": "These words are attributed to Jesus in ancient writings that are not part of the Bible. They're shared here as historical background, not as Scripture.",
         "passages": [
           {
             "sourceId": "gospel-of-mary",
             "reference": "Gospel of Mary, BG p. 10",
             "mode": "quote",
             "text": "You're blessed because you didn't waver at the sight of me. For where the mind is, there is the treasure.",
-            "connection": "In Mary's vision, the Savior blesses her for not wavering when she saw him."
+            "connection": "In Mary's vision, the Savior blesses her for not wavering when she saw him.",
+            "attributedTo": "Jesus"
           }
         ]
       },
@@ -1874,15 +1866,16 @@
       },
       "prayer": null,
       "lostBooksNote": {
-        "label": "From the Lost Books",
-        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "label": "Sayings of Jesus Outside the Bible",
+        "disclaimer": "These words are attributed to Jesus in ancient writings that are not part of the Bible. They're shared here as historical background, not as Scripture.",
         "passages": [
           {
-            "sourceId": "gospel-of-truth",
-            "reference": "Gospel of Truth, NHC I p. 35",
+            "sourceId": "gospel-of-thomas",
+            "reference": "Gospel of Thomas, Saying 90",
             "mode": "quote",
-            "text": "For the doctor hurries to the place where there's sickness, because that's what he (or she) wants to do.",
-            "connection": "This passage compares God's care to a doctor who hurries to where there is sickness."
+            "text": "Jesus said, \"Come to me, because my yoke is easy and my requirements are light. You'll be refreshed.\"",
+            "connection": "In this saying, Jesus invites people who are carrying a load to come to Him and be refreshed.",
+            "attributedTo": "Jesus"
           }
         ]
       },
@@ -1957,22 +1950,24 @@
         "doubt-faith"
       ],
       "lostBooksNote": {
-        "label": "From the Lost Books",
-        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "label": "Sayings of Jesus Outside the Bible",
+        "disclaimer": "These words are attributed to Jesus in ancient writings that are not part of the Bible. They're shared here as historical background, not as Scripture.",
         "passages": [
           {
             "sourceId": "gospel-of-thomas",
             "reference": "Gospel of Thomas, Saying 48",
             "mode": "quote",
             "text": "Jesus said, \"If two make peace with each other in a single house, they'll say to the mountain, 'Go away,' and it will.\"",
-            "connection": "This saying ties Jesus' words about moving a mountain to peace between people, a reminder that faith and reconciled relationships belong together."
+            "connection": "This saying ties Jesus' words about moving a mountain to peace between people, a reminder that faith and reconciled relationships belong together.",
+            "attributedTo": "Jesus"
           },
           {
             "sourceId": "gospel-of-thomas",
             "reference": "Gospel of Thomas, Saying 94",
             "mode": "quote",
             "text": "Jesus [said], \"Whoever looks will find, [and whoever knocks], it will be opened for them.\"",
-            "connection": "Like Matthew 7:7 in the Bible, this saying encourages those who keep seeking and knocking."
+            "connection": "Like Matthew 7:7 in the Bible, this saying encourages those who keep seeking and knocking.",
+            "attributedTo": "Jesus"
           }
         ]
       }
@@ -2046,26 +2041,7 @@
         "prayer-healing-for-others",
         "believing-for-miracle"
       ],
-      "lostBooksNote": {
-        "label": "From the Lost Books",
-        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
-        "passages": [
-          {
-            "sourceId": "gospel-of-truth",
-            "reference": "Gospel of Truth, NHC I p. 33",
-            "mode": "quote",
-            "text": "Strengthen the feet of those who stumble, and reach out to those who are sick. Feed those who are hungry, and give rest to those who are weary.",
-            "connection": "This passage encourages caring for people who are sick, stumbling, hungry, or weary."
-          },
-          {
-            "sourceId": "gospel-of-philip",
-            "reference": "Gospel of Philip, NHC II p. 78",
-            "mode": "quote",
-            "text": "The Samaritan didn't give anything to the wounded man except wine with oil. It wasn't anything but the ointment, and it healed the wounds, because \"love covers a multitude of sins.\"",
-            "connection": "Referring to the Good Samaritan, this passage connects healing with love and care for someone who is hurt."
-          }
-        ]
-      }
+      "lostBooksNote": null
     },
     {
       "id": "deliverance-spiritual-oppression",
@@ -2138,15 +2114,16 @@
         "breaking-free-bondage"
       ],
       "lostBooksNote": {
-        "label": "From the Lost Books",
-        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "label": "Sayings of Jesus Outside the Bible",
+        "disclaimer": "These words are attributed to Jesus in ancient writings that are not part of the Bible. They're shared here as historical background, not as Scripture.",
         "passages": [
           {
-            "sourceId": "gospel-of-philip",
-            "reference": "Gospel of Philip, NHC II p. 85",
+            "sourceId": "gospel-of-mary",
+            "reference": "Gospel of Mary, BG p. 8",
             "mode": "quote",
-            "text": "Then the slaves will be made free and the captives will be redeemed.",
-            "connection": "This passage looks forward to a time when slaves are freed and captives are redeemed, echoing the hope of deliverance in Luke 4:18."
+            "text": "Peace be with you! Acquire my peace.",
+            "connection": "In this passage the risen Savior offers His disciples His peace, a fitting word for anyone seeking peace when they feel afraid.",
+            "attributedTo": "Jesus"
           }
         ]
       }
@@ -2219,19 +2196,7 @@
         "deliverance-spiritual-oppression",
         "prayer-deliverance"
       ],
-      "lostBooksNote": {
-        "label": "From the Lost Books",
-        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
-        "passages": [
-          {
-            "sourceId": "gospel-of-philip",
-            "reference": "Gospel of Philip, NHC II p. 77",
-            "mode": "quote",
-            "text": "Whoever knows the truth is a free person, and the free person doesn't sin, because \"whoever sins is the slave of sin.\"",
-            "connection": "This passage echoes Jesus' words in John 8:32 that knowing the truth brings freedom."
-          }
-        ]
-      }
+      "lostBooksNote": null
     },
     {
       "id": "fear",
@@ -2427,15 +2392,16 @@
       },
       "prayer": null,
       "lostBooksNote": {
-        "label": "From the Lost Books",
-        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "label": "Sayings of Jesus Outside the Bible",
+        "disclaimer": "These words are attributed to Jesus in ancient writings that are not part of the Bible. They're shared here as historical background, not as Scripture.",
         "passages": [
           {
-            "sourceId": "gospel-of-mary",
-            "reference": "Gospel of Mary, BG p. 9",
+            "sourceId": "gospel-of-thomas",
+            "reference": "Gospel of Thomas, Saying 90",
             "mode": "quote",
-            "text": "Don't weep and grieve or let your hearts be divided, because his grace will be with you all and will protect you.",
-            "connection": "Mary encourages the grieving disciples not to let their hearts be divided."
+            "text": "Jesus said, \"Come to me, because my yoke is easy and my requirements are light. You'll be refreshed.\"",
+            "connection": "In this saying, Jesus invites people who feel weighed down to come to Him and be refreshed.",
+            "attributedTo": "Jesus"
           }
         ]
       },
@@ -2565,15 +2531,16 @@
       },
       "prayer": null,
       "lostBooksNote": {
-        "label": "From the Lost Books",
-        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "label": "Sayings of Jesus Outside the Bible",
+        "disclaimer": "These words are attributed to Jesus in ancient writings that are not part of the Bible. They're shared here as historical background, not as Scripture.",
         "passages": [
           {
             "sourceId": "gospel-of-thomas",
             "reference": "Gospel of Thomas, Saying 90",
             "mode": "quote",
             "text": "Jesus said, \"Come to me, because my yoke is easy and my requirements are light. You'll be refreshed.\"",
-            "connection": "This saying closely parallels Jesus' invitation to rest in Matthew 11:28-30."
+            "connection": "This saying closely parallels Jesus' invitation to rest in Matthew 11:28-30.",
+            "attributedTo": "Jesus"
           }
         ]
       },
@@ -2693,19 +2660,7 @@
         "resourceId": "pray-post"
       },
       "prayer": "Heavenly Father, You know every place that hurts, both the ones others can see and the ones I keep hidden. Please bring healing and comfort. Give wisdom to the doctors, nurses, and caregivers involved, and give me patience through each day. When I feel afraid, remind me that Your grace is enough and that You are near. Help me rest in Your care. In Jesus' name, Amen.",
-      "lostBooksNote": {
-        "label": "From the Lost Books",
-        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
-        "passages": [
-          {
-            "sourceId": "gospel-of-truth",
-            "reference": "Gospel of Truth, NHC I p. 35",
-            "mode": "quote",
-            "text": "For the doctor hurries to the place where there's sickness, because that's what he (or she) wants to do.",
-            "connection": "This passage compares God's care to a doctor who hurries to where there is sickness."
-          }
-        ]
-      },
+      "lostBooksNote": null,
       "relatedCategories": [
         "healing-body-mind-heart",
         "prayer-healing-for-others"
@@ -2760,15 +2715,16 @@
       },
       "prayer": "Heavenly Father, my thoughts are restless and my heart needs rest. Thank You for the peace Jesus gives, a peace the world cannot give or take away. Help me lay down what I cannot control. Quiet my mind, steady my heart, and fix my thoughts on You. Let Your peace shape the way I speak and act today. In Jesus' name, Amen.",
       "lostBooksNote": {
-        "label": "From the Lost Books",
-        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "label": "Sayings of Jesus Outside the Bible",
+        "disclaimer": "These words are attributed to Jesus in ancient writings that are not part of the Bible. They're shared here as historical background, not as Scripture.",
         "passages": [
           {
             "sourceId": "gospel-of-mary",
             "reference": "Gospel of Mary, BG p. 8",
             "mode": "quote",
             "text": "Peace be with you! Acquire my peace.",
-            "connection": "In this passage the risen Savior greets His disciples with peace."
+            "connection": "In this passage the risen Savior greets His disciples with peace.",
+            "attributedTo": "Jesus"
           }
         ]
       },
@@ -2824,19 +2780,7 @@
         "resourceId": "app"
       },
       "prayer": "Heavenly Father, I feel weak, and I need You today. Thank You that You are my refuge and my strength. Renew me as I wait on You, especially in the moments when I feel like giving up. Help me take the next step with faith, and give me the humility to accept help from the people around me. In Jesus' name, Amen.",
-      "lostBooksNote": {
-        "label": "From the Lost Books",
-        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
-        "passages": [
-          {
-            "sourceId": "gospel-of-truth",
-            "reference": "Gospel of Truth, NHC I p. 33",
-            "mode": "quote",
-            "text": "Strengthen the feet of those who stumble, and reach out to those who are sick. Feed those who are hungry, and give rest to those who are weary.",
-            "connection": "This passage encourages strengthening those who stumble and caring for the weary."
-          }
-        ]
-      },
+      "lostBooksNote": null,
       "relatedCategories": []
     },
     {
@@ -2998,19 +2942,7 @@
         "resourceId": "vol2"
       },
       "prayer": "Heavenly Father, You are my refuge and my fortress. Please watch over me and the people I love. Guard our going out and our coming in, and keep harm far from us. Give us wisdom to recognize danger and courage to do what is right. When fear rises, remind us that You are with us wherever we go. In Jesus' name, Amen.",
-      "lostBooksNote": {
-        "label": "From the Lost Books",
-        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
-        "passages": [
-          {
-            "sourceId": "gospel-of-mary",
-            "reference": "Gospel of Mary, BG p. 9",
-            "mode": "quote",
-            "text": "Don't weep and grieve or let your hearts be divided, because his grace will be with you all and will protect you.",
-            "connection": "Mary tells the disciples that the Savior's grace will be with them and protect them."
-          }
-        ]
-      },
+      "lostBooksNote": null,
       "relatedCategories": [
         "prayer-deliverance"
       ]
@@ -3348,15 +3280,16 @@
       },
       "prayer": "Heavenly Father, You are the God of all comfort. My heart is hurting, and I need You close to me. Please sit with me in this pain and hold me when I cry. Thank You that Jesus understands sorrow and offers lasting hope. Send loving people to stand beside me, and in time help me share Your comfort with someone else. In Jesus' name, Amen.",
       "lostBooksNote": {
-        "label": "From the Lost Books",
-        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "label": "Sayings of Jesus Outside the Bible",
+        "disclaimer": "These words are attributed to Jesus in ancient writings that are not part of the Bible. They're shared here as historical background, not as Scripture.",
         "passages": [
           {
             "sourceId": "gospel-of-mary",
-            "reference": "Gospel of Mary, BG p. 9",
+            "reference": "Gospel of Mary, BG p. 8",
             "mode": "quote",
-            "text": "Don't weep and grieve or let your hearts be divided, because his grace will be with you all and will protect you.",
-            "connection": "Mary comforts the grieving disciples with the promise of grace and protection."
+            "text": "Peace be with you! Acquire my peace.",
+            "connection": "In this passage the risen Savior greets His disciples with a gift of peace.",
+            "attributedTo": "Jesus"
           }
         ]
       },
@@ -3524,15 +3457,16 @@
         "prayer-protection"
       ],
       "lostBooksNote": {
-        "label": "From the Lost Books",
-        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "label": "Sayings of Jesus Outside the Bible",
+        "disclaimer": "These words are attributed to Jesus in ancient writings that are not part of the Bible. They're shared here as historical background, not as Scripture.",
         "passages": [
           {
             "sourceId": "gospel-of-mary",
             "reference": "Gospel of Mary, BG p. 8",
             "mode": "quote",
             "text": "Peace be with you! Acquire my peace.",
-            "connection": "In this passage the risen Savior greets His disciples with peace, a fitting prayer for anyone seeking freedom from fear."
+            "connection": "In this passage the risen Savior greets His disciples with peace, a fitting prayer for anyone seeking freedom from fear.",
+            "attributedTo": "Jesus"
           }
         ]
       }
@@ -3598,15 +3532,16 @@
         "healing-body-mind-heart"
       ],
       "lostBooksNote": {
-        "label": "From the Lost Books",
-        "disclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+        "label": "Sayings of Jesus Outside the Bible",
+        "disclaimer": "These words are attributed to Jesus in ancient writings that are not part of the Bible. They're shared here as historical background, not as Scripture.",
         "passages": [
           {
-            "sourceId": "gospel-of-truth",
-            "reference": "Gospel of Truth, NHC I p. 33",
+            "sourceId": "gospel-of-thomas",
+            "reference": "Gospel of Thomas, Saying 25",
             "mode": "quote",
-            "text": "Strengthen the feet of those who stumble, and reach out to those who are sick. Feed those who are hungry, and give rest to those who are weary.",
-            "connection": "This passage calls readers to reach out to those who are sick and to give rest to the weary."
+            "text": "Jesus said, \"Love your brother as your own soul. Protect them like the pupil of your eye.\"",
+            "connection": "In this saying, Jesus calls people to love and care deeply for others, much as you are doing by praying for someone you love.",
+            "attributedTo": "Jesus"
           }
         ]
       }
@@ -4179,16 +4114,17 @@
   },
   "nonCanonicalSources": {
     "role": "secondary",
-    "primarySource": "The Bible (KJV default; WEB and BSB options) is always the primary source. Non-canonical writings are optional background only.",
-    "noteLabel": "From the Lost Books",
-    "noteDisclaimer": "These writings are not part of the Bible. They're shared here as historical background, not as Scripture.",
+    "primarySource": "The Bible (KJV default; WEB and BSB options) is always the primary source. Sayings of Jesus Outside the Bible are optional background only.",
+    "noteLabel": "Sayings of Jesus Outside the Bible",
+    "noteDisclaimer": "These words are attributed to Jesus in ancient writings that are not part of the Bible. They're shared here as historical background, not as Scripture.",
     "display": {
-      "placement": "After the explanation and before the prayer, collapsed behind a button labeled 'From the Lost Books (not Scripture)' unless Jacob chooses to show it open.",
+      "placement": "After the explanation and before the prayer, collapsed behind a button labeled 'Sayings of Jesus Outside the Bible' unless Jacob chooses to show it open.",
       "defaultCollapsed": true,
       "style": "Visually distinct from Scripture blockquotes (for example a bordered note with a muted background). Never use the Scripture blockquote style.",
       "citationFormat": "{reference} — {text name}, trans. {translator} ({licenseShort}), not Scripture",
       "maxPassages": 2,
-      "neverInCrisis": true
+      "neverInCrisis": true,
+      "buttonLabel": "Sayings of Jesus Outside the Bible"
     },
     "sources": [
       {
@@ -4203,7 +4139,9 @@
         "sourceUrl": "https://www.gospels.net/thomas",
         "licenseEvidenceUrl": "https://www.gospels.net/thomas",
         "checkedOn": "2026-12-28",
-        "notes": "Verified on the translator's own site via a December 5, 2026 archived copy, because the live site did not respond to direct requests. An older Mattison wording hosted at wcm.org differs (for example Saying 77 reads 'Split a piece of wood' there); quote only the current Gospels.net wording. Do not use Lambdin, Patterson-Meyer (Polebridge, copyrighted), or Meyer translations. Do not confuse this text with the Infancy Gospel of Thomas."
+        "notes": "Verified on the translator's own site via a December 5, 2026 archived copy, because the live site did not respond to direct requests. An older Mattison wording hosted at wcm.org differs (for example Saying 77 reads 'Split a piece of wood' there); quote only the current Gospels.net wording. Do not use Lambdin, Patterson-Meyer (Polebridge, copyrighted), or Meyer translations. Do not confuse this text with the Infancy Gospel of Thomas.",
+        "usedInCategories": true,
+        "usageStatus": "used"
       },
       {
         "id": "gospel-of-mary",
@@ -4217,7 +4155,9 @@
         "sourceUrl": "https://www.gospels.net/mary",
         "licenseEvidenceUrl": "https://www.gospels.net/mary",
         "checkedOn": "2026-12-28",
-        "notes": "Verified via a December 7, 2026 archived copy of the translator's site. Cite by Berlin Codex page (BG p. 8, etc.). About half the manuscript is lost (pages 1-6 and 11-14)."
+        "notes": "Verified via a December 7, 2026 archived copy of the translator's site. Cite by Berlin Codex page (BG p. 8, etc.). About half the manuscript is lost (pages 1-6 and 11-14).",
+        "usedInCategories": true,
+        "usageStatus": "used"
       },
       {
         "id": "gospel-of-philip",
@@ -4231,7 +4171,9 @@
         "sourceUrl": "https://www.gospels.net/philip",
         "licenseEvidenceUrl": "https://www.gospels.net/philip",
         "checkedOn": "2026-12-28",
-        "notes": "Verified via an archived copy of the translator's site. Cite by Nag Hammadi Codex page (NHC II p. 77, etc.)."
+        "notes": "Verified via an archived copy of the translator's site. Cite by Nag Hammadi Codex page (NHC II p. 77, etc.). Not currently used: the previous quotes were the author's commentary. Most of this text is commentary; any future quote must be words the text itself attributes to Jesus.",
+        "usedInCategories": false,
+        "usageStatus": "not used"
       },
       {
         "id": "gospel-of-truth",
@@ -4241,11 +4183,13 @@
         "translation": "Mark M. Mattison, public-domain translation from the Coptic of Nag Hammadi Codex I,3",
         "license": "Public domain. The translator states: \"The following translation has been committed to the public domain and may be freely copied and used, changed or unchanged, for any purpose.\"",
         "licenseShort": "public domain",
-        "quotable": true,
+        "quotable": false,
         "sourceUrl": "https://www.gospels.net/truth",
         "licenseEvidenceUrl": "https://www.gospels.net/truth",
         "checkedOn": "2026-12-28",
-        "notes": "Verified via a December 2026 archived copy of the translator's site. Cite by Nag Hammadi Codex page (NHC I p. 33, etc.)."
+        "notes": "Verified via a December 2026 archived copy of the translator's site. Cite by Nag Hammadi Codex page (NHC I p. 33, etc.). Not used: this text is a homily about Jesus, not a collection of words spoken by Jesus. Do not include it in Sayings of Jesus Outside the Bible notes.",
+        "usedInCategories": false,
+        "usageStatus": "not used"
       },
       {
         "id": "pistis-sophia",
@@ -4260,7 +4204,8 @@
         "licenseEvidenceUrl": "",
         "checkedOn": "2026-12-28",
         "usedInCategories": false,
-        "notes": "Included as an approved secondary source, but no category uses it yet: its healing language mostly quotes the biblical Psalms, and other passages describe ritual 'mysteries', which do not fit a pastoral answer. The sourceUrl is a page that hosts Mead's 1921 second edition. If Jacob wants a passage added, choose one and verify its wording against Mead's text first."
+        "notes": "Included as an approved secondary source, but no category uses it yet: its healing language mostly quotes the biblical Psalms, and other passages describe ritual 'mysteries', which do not fit a pastoral answer. The sourceUrl is a page that hosts Mead's 1921 second edition. If Jacob wants a passage added, choose one and verify its wording against Mead's text first.",
+        "usageStatus": "not used"
       }
     ],
     "notApproved": [
@@ -4285,6 +4230,7 @@
         "reason": "License unknown; paraphrase instead"
       }
     ],
-    "paraphraseRule": "If a passage is wanted from a text whose translation is not public domain or openly licensed, give the reference and a short paraphrase in Jacob's own words, set mode to 'paraphrase', and do not use quotation marks."
+    "paraphraseRule": "If a passage is wanted from a text whose translation is not public domain or openly licensed, give the reference and a short paraphrase in Jacob's own words, set mode to 'paraphrase', and do not use quotation marks. It must still be words that the text itself attributes to Jesus, and Jacob must review it before it is added.",
+    "selectionRule": "Include only words that the ancient text itself attributes to Jesus speaking (for example 'Jesus said' or the Savior speaking in the Gospel of Mary). Exclude narration, commentary, homilies, and words spoken by anyone else. If no approved saying fits a category, set its note to null. Use only the Gospels of Thomas, Mary, and Philip in Mark M. Mattison's translation."
   }
 }

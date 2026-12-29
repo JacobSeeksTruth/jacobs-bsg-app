@@ -434,7 +434,7 @@
 .jst-wwjd .jw-care p { margin: 0; }
 .jst-wwjd[data-theme="dark"] .jw-care { border-color: #4F7FC2; }
 
-/* Lost Books: secondary, non-canonical background. Deliberately unlike Scripture. */
+/* Secondary non-canonical sayings note. Deliberately unlike Scripture. */
 .jst-wwjd .jw-lost {
     margin: 10px 0 12px;
     border: 1px dashed #A88A4E;
