@@ -1,0 +1,1000 @@
+[... earlier output omitted: 2099 lines, 116939 characters dropped from the start ...]
+      "verses": [
+        {
+          "reference": "Isaiah 40:31",
+          "translation": "KJV",
+          "text": "But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint."
+        },
+        {
+          "reference": "Philippians 4:13",
+          "translation": "KJV",
+          "text": "I can do all things through Christ which strengtheneth me."
+        },
+        {
+          "reference": "Psalm 46:1",
+          "translation": "KJV",
+          "text": "God is our refuge and strength, a very present help in trouble."
+        },
+        {
+          "reference": "2 Corinthians 12:9",
+          "translation": "KJV",
+          "text": "And he said unto me, My grace is sufficient for thee: for my strength is made perfect in weakness. Most gladly therefore will I rather glory in my infirmities, that the power of Christ may rest upon me."
+        }
+      ],
+      "keywords": [
+        "strength",
+        "strengthen",
+        "strong",
+        "stronger",
+        "weak",
+        "weakness",
+        "keep going",
+        "cant go on like this",
+        "endurance"
+      ],
+      "sampleResponse": {
+        "opening": "Some days ask more of us than we feel we have. You can ask God for strength.",
+        "verseReferences": [
+          "Isaiah 40:31",
+          "Philippians 4:13"
+        ],
+        "explanation": "Paul wrote that Christ strengthens those who depend on Him, through both plenty and hardship. You don't need to have all your strength back before you pray.",
+        "prayer": "Heavenly Father, I feel weak, and I need You today. Thank You that You are my refuge and my strength. Renew me as I wait on You, especially in the moments when I feel like giving up. Help me take the next step with faith, and give me the humility to accept help from the people around me. In Jesus' name, Amen.",
+        "prayerDefaultVisible": true,
+        "resourceId": "app"
+      },
+      "prayer": "Heavenly Father, I feel weak, and I need You today. Thank You that You are my refuge and my strength. Renew me as I wait on You, especially in the moments when I feel like giving up. Help me take the next step with faith, and give me the humility to accept help from the people around me. In Jesus' name, Amen."
+    },
+    {
+      "id": "prayer-guidance",
+      "type": "prayer",
+      "label": "Prayer for Guidance",
+      "description": "Ask God for wisdom and direction.",
+      "verses": [
+        {
+          "reference": "Psalm 25:4-5",
+          "translation": "KJV",
+          "text": "Shew me thy ways, O LORD ; teach me thy paths. Lead me in thy truth, and teach me: for thou art the God of my salvation; on thee do I wait all the day."
+        },
+        {
+          "reference": "James 1:5",
+          "translation": "KJV",
+          "text": "If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him."
+        },
+        {
+          "reference": "Psalm 119:105",
+          "translation": "KJV",
+          "text": "Thy word is a lamp unto my feet, and a light unto my path."
+        },
+        {
+          "reference": "John 8:12",
+          "translation": "KJV",
+          "text": "Then spake Jesus again unto them, saying, I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life."
+        }
+      ],
+      "keywords": [
+        "guide",
+        "guidance",
+        "guide me",
+        "direction",
+        "direct me",
+        "wisdom",
+        "lead me",
+        "show me the way"
+      ],
+      "sampleResponse": {
+        "opening": "It's a good thing to pause and ask God for guidance.",
+        "verseReferences": [
+          "Psalm 25:4-5",
+          "James 1:5"
+        ],
+        "explanation": "Jesus described Himself as the light of the world. Praying for guidance means asking Him to help you see clearly and to make you willing to follow.",
+        "prayer": "Heavenly Father, I need Your guidance. Show me Your ways and teach me Your paths. Give me the wisdom You promise to those who ask, and keep my heart humble enough to receive it. Help me listen to Your Word and to wise counsel from others. Light the next step in front of me, and give me courage to take it. In Jesus' name, Amen.",
+        "prayerDefaultVisible": true,
+        "resourceId": "vol2"
+      },
+      "prayer": "Heavenly Father, I need Your guidance. Show me Your ways and teach me Your paths. Give me the wisdom You promise to those who ask, and keep my heart humble enough to receive it. Help me listen to Your Word and to wise counsel from others. Light the next step in front of me, and give me courage to take it. In Jesus' name, Amen."
+    },
+    {
+      "id": "prayer-thanksgiving",
+      "type": "prayer",
+      "label": "Prayer of Thanksgiving",
+      "description": "Thank God for His goodness, both great and small.",
+      "verses": [
+        {
+          "reference": "1 Thessalonians 5:18",
+          "translation": "KJV",
+          "text": "In every thing give thanks: for this is the will of God in Christ Jesus concerning you."
+        },
+        {
+          "reference": "Psalm 107:1",
+          "translation": "KJV",
+          "text": "O give thanks unto the LORD , for he is good: for his mercy endureth for ever."
+        },
+        {
+          "reference": "Psalm 100:4",
+          "translation": "KJV",
+          "text": "Enter into his gates with thanksgiving, and into his courts with praise: be thankful unto him, and bless his name."
+        },
+        {
+          "reference": "Luke 17:15-16",
+          "translation": "KJV",
+          "text": "And one of them, when he saw that he was healed, turned back, and with a loud voice glorified God, And fell down on his face at his feet, giving him thanks: and he was a Samaritan."
+        }
+      ],
+      "keywords": [
+        "thanks",
+        "thank",
+        "thankful",
+        "thankfulness",
+        "thanksgiving",
+        "grateful",
+        "gratitude",
+        "blessed",
+        "blessings",
+        "praise",
+        "good news"
+      ],
+      "sampleResponse": {
+        "opening": "It's a joy to pause and notice what God has done.",
+        "verseReferences": [
+          "1 Thessalonians 5:18",
+          "Psalm 107:1"
+        ],
+        "explanation": "When Jesus healed ten men with leprosy, one of them turned back to thank Him. You can come to God with thanks for big blessings and for small, everyday gifts.",
+        "prayer": "Heavenly Father, thank You for Your goodness and for the love You show me every day. Thank You for Jesus, for His mercy, and for the gift of new life in Him. Thank You for the people who care for me and for the simple gifts I sometimes overlook. Even in hard seasons, help me remember Your faithfulness and live with a grateful heart. In Jesus' name, Amen.",
+        "prayerDefaultVisible": true,
+        "resourceId": "pray-post"
+      },
+      "prayer": "Heavenly Father, thank You for Your goodness and for the love You show me every day. Thank You for Jesus, for His mercy, and for the gift of new life in Him. Thank You for the people who care for me and for the simple gifts I sometimes overlook. Even in hard seasons, help me remember Your faithfulness and live with a grateful heart. In Jesus' name, Amen."
+    },
+    {
+      "id": "prayer-protection",
+      "type": "prayer",
+      "label": "Prayer for Protection",
+      "description": "Ask God to watch over you or those you love.",
+      "verses": [
+        {
+          "reference": "Psalm 91:1-2",
+          "translation": "KJV",
+          "text": "He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty. I will say of the LORD , He is my refuge and my fortress: my God; in him will I trust."
+        },
+        {
+          "reference": "Psalm 121:7-8",
+          "translation": "KJV",
+          "text": "The LORD shall preserve thee from all evil: he shall preserve thy soul. The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore."
+        },
+        {
+          "reference": "Psalm 23:4",
+          "translation": "KJV",
+          "text": "Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me."
+        },
+        {
+          "reference": "2 Thessalonians 3:3",
+          "translation": "KJV",
+          "text": "But the Lord is faithful, who shall stablish you, and keep you from evil."
+        }
+      ],
+      "keywords": [
+        "protect",
+        "protection",
+        "protected",
+        "safe",
+        "safety",
+        "keep me safe",
+        "travel",
+        "traveling",
+        "travelling",
+        "trip",
+        "watch over"
+      ],
+      "sampleResponse": {
+        "opening": "Wanting to feel safe is something we all understand.",
+        "verseReferences": [
+          "Psalm 91:1-2",
+          "Psalm 121:7-8"
+        ],
+        "explanation": "David pictured God as a shepherd who stays with His sheep even in dark valleys. You can ask God for protection while also taking practical steps to stay safe.",
+        "prayer": "Heavenly Father, You are my refuge and my fortress. Please watch over me and the people I love. Guard our going out and our coming in, and keep harm far from us. Give us wisdom to recognize danger and courage to do what is right. When fear rises, remind us that You are with us wherever we go. In Jesus' name, Amen.",
+        "prayerDefaultVisible": true,
+        "resourceId": "vol2"
+      },
+      "prayer": "Heavenly Father, You are my refuge and my fortress. Please watch over me and the people I love. Guard our going out and our coming in, and keep harm far from us. Give us wisdom to recognize danger and courage to do what is right. When fear rises, remind us that You are with us wherever we go. In Jesus' name, Amen."
+    },
+    {
+      "id": "prayer-forgiveness",
+      "type": "prayer",
+      "label": "Prayer for Forgiveness",
+      "description": "Confess your sins and ask for a forgiving heart.",
+      "verses": [
+        {
+          "reference": "Psalm 51:10",
+          "translation": "KJV",
+          "text": "Create in me a clean heart, O God; and renew a right spirit within me."
+        },
+        {
+          "reference": "1 John 1:9",
+          "translation": "KJV",
+          "text": "If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness."
+        },
+        {
+          "reference": "Psalm 103:12",
+          "translation": "KJV",
+          "text": "As far as the east is from the west, so far hath he removed our transgressions from us."
+        },
+        {
+          "reference": "Matthew 6:12",
+          "translation": "KJV",
+          "text": "And forgive us our debts, as we forgive our debtors."
+        }
+      ],
+      "keywords": [
+        "forgive me",
+        "pardon",
+        "clean heart",
+        "cleansing",
+        "confession",
+        "confess",
+        "repent",
+        "repentance",
+        "mercy on me"
+      ],
+      "sampleResponse": {
+        "opening": "Coming to God with an honest heart is a brave and hopeful step.",
+        "verseReferences": [
+          "Psalm 51:10",
+          "1 John 1:9"
+        ],
+        "explanation": "Jesus taught His disciples to ask the Father to forgive their debts and to forgive others. He welcomes those who turn back to Him.",
+        "prayer": "Heavenly Father, I come to You honestly and admit that I have sinned in my thoughts, words, and actions. Thank You for Jesus, who died and rose again so that I could be forgiven. Create in me a clean heart and renew a right spirit within me. Help me make things right where I can, and help me forgive others as You have forgiven me. In Jesus' name, Amen.",
+        "prayerDefaultVisible": true,
+        "resourceId": "vol1"
+      },
+      "prayer": "Heavenly Father, I come to You honestly and admit that I have sinned in my thoughts, words, and actions. Thank You for Jesus, who died and rose again so that I could be forgiven. Create in me a clean heart and renew a right spirit within me. Help me make things right where I can, and help me forgive others as You have forgiven me. In Jesus' name, Amen."
+    },
+    {
+      "id": "prayer-family",
+      "type": "prayer",
+      "label": "Prayer for Family",
+      "description": "Lift your household and loved ones to God.",
+      "verses": [
+        {
+          "reference": "Numbers 6:24-26",
+          "translation": "KJV",
+          "text": "The LORD bless thee, and keep thee: The LORD make his face shine upon thee, and be gracious unto thee: The LORD lift up his countenance upon thee, and give thee peace."
+        },
+        {
+          "reference": "Joshua 24:15",
+          "translation": "KJV",
+          "text": "And if it seem evil unto you to serve the LORD , choose you this day whom ye will serve; whether the gods which your fathers served that were on the other side of the flood, or the gods of the Amorites, in whose land ye dwell: but as for me and my house, we will serve the LORD ."
+        },
+        {
+          "reference": "Psalm 127:1",
+          "translation": "KJV",
+          "text": "Except the LORD build the house, they labour in vain that build it: except the LORD keep the city, the watchman waketh but in vain."
+        },
+        {
+          "reference": "Colossians 3:14",
+          "translation": "KJV",
+          "text": "And above all these things put on charity, which is the bond of perfectness."
+        }
+      ],
+      "keywords": [
+        "family",
+        "families",
+        "household",
+        "home",
+        "my mom",
+        "my dad",
+        "my mother",
+        "my father",
+        "my parents",
+        "relatives",
+        "loved ones"
+      ],
+      "sampleResponse": {
+        "opening": "The people closest to us are often the ones we most want to bring before God.",
+        "verseReferences": [
+          "Numbers 6:24-26",
+          "Joshua 24:15"
+        ],
+        "explanation": "Jesus welcomed people into the family of God and taught them to love one another. Every family looks different, and you can pray for yours just as it is.",
+        "prayer": "Heavenly Father, thank You for my family and for every person You have placed in my life to love. Please bless them and keep them. Where there is hurt, bring healing; where there is distance, draw us closer. Help our home be a place of patience, kindness, and forgiveness. Lead each of us to know Jesus more deeply. In Jesus' name, Amen.",
+        "prayerDefaultVisible": true,
+        "resourceId": "vol1"
+      },
+      "prayer": "Heavenly Father, thank You for my family and for every person You have placed in my life to love. Please bless them and keep them. Where there is hurt, bring healing; where there is distance, draw us closer. Help our home be a place of patience, kindness, and forgiveness. Lead each of us to know Jesus more deeply. In Jesus' name, Amen."
+    },
+    {
+      "id": "prayer-for-others",
+      "type": "prayer",
+      "label": "Prayer for Someone Else",
+      "description": "Pray for a friend, neighbor, or anyone in need.",
+      "verses": [
+        {
+          "reference": "1 Timothy 2:1",
+          "translation": "KJV",
+          "text": "I exhort therefore, that, first of all, supplications, prayers, intercessions, and giving of thanks, be made for all men;"
+        },
+        {
+          "reference": "Galatians 6:2",
+          "translation": "KJV",
+          "text": "Bear ye one another’s burdens, and so fulfil the law of Christ."
+        },
+        {
+          "reference": "Luke 22:32",
+          "translation": "KJV",
+          "text": "But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren."
+        },
+        {
+          "reference": "James 5:16",
+          "translation": "KJV",
+          "text": "Confess your faults one to another, and pray one for another, that ye may be healed. The effectual fervent prayer of a righteous man availeth much."
+        },
+        {
+          "reference": "Matthew 5:44",
+          "translation": "KJV",
+          "text": "But I say unto you, Love your enemies, bless them that curse you, do good to them that hate you, and pray for them which despitefully use you, and persecute you;"
+        }
+      ],
+      "keywords": [
+        "pray for",
+        "praying for",
+        "prayer for my",
+        "prayer for a",
+        "intercede",
+        "intercession",
+        "someone else",
+        "my friend needs",
+        "church",
+        "coworker needs"
+      ],
+      "sampleResponse": {
+        "opening": "It's a loving thing to bring someone else before God.",
+        "verseReferences": [
+          "1 Timothy 2:1",
+          "Galatians 6:2"
+        ],
+        "explanation": "Jesus prayed for His disciples, and He taught His followers to pray even for those who treated them badly. You can say this prayer with that person in mind.",
+        "prayer": "Heavenly Father, today I lift up the person on my heart. You know exactly what they are going through and what they need. Please comfort them, strengthen them, and let them feel Your love. Give them good people to walk beside them. Show me a practical way I can help, whether by listening, serving, or simply staying close. In Jesus' name, Amen.",
+        "prayerDefaultVisible": true,
+        "resourceId": "vol1"
+      },
+      "prayer": "Heavenly Father, today I lift up the person on my heart. You know exactly what they are going through and what they need. Please comfort them, strengthen them, and let them feel Your love. Give them good people to walk beside them. Show me a practical way I can help, whether by listening, serving, or simply staying close. In Jesus' name, Amen."
+    },
+    {
+      "id": "prayer-morning",
+      "type": "prayer",
+      "label": "Morning Prayer",
+      "description": "Begin the day by placing it in God's hands.",
+      "verses": [
+        {
+          "reference": "Lamentations 3:22-23",
+          "translation": "KJV",
+          "text": "It is of the LORD’s mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness."
+        },
+        {
+          "reference": "Psalm 5:3",
+          "translation": "KJV",
+          "text": "My voice shalt thou hear in the morning, O LORD ; in the morning will I direct my prayer unto thee, and will look up."
+        },
+        {
+          "reference": "Psalm 143:8",
+          "translation": "KJV",
+          "text": "Cause me to hear thy lovingkindness in the morning; for in thee do I trust: cause me to know the way wherein I should walk; for I lift up my soul unto thee."
+        },
+        {
+          "reference": "Psalm 118:24",
+          "translation": "KJV",
+          "text": "This is the day which the LORD hath made; we will rejoice and be glad in it."
+        }
+      ],
+      "keywords": [
+        "morning",
+        "this morning",
+        "good morning",
+        "wake up",
+        "start my day",
+        "start the day",
+        "beginning of the day",
+        "new day"
+      ],
+      "sampleResponse": {
+        "opening": "A new day is a fresh opportunity to walk with God.",
+        "verseReferences": [
+          "Lamentations 3:22-23",
+          "Psalm 5:3"
+        ],
+        "explanation": "The Gospels tell us that Jesus sometimes rose early and went to a quiet place to pray. A few simple words can set your heart toward God before the day gets busy.",
+        "prayer": "Heavenly Father, thank You for the gift of this new morning. Your mercies are new every day, and I'm grateful to begin again with You. Guide my thoughts, my words, and my work today. Help me notice people who need kindness, and give me patience with whatever comes. Keep me close to You in all I do. In Jesus' name, Amen.",
+        "prayerDefaultVisible": true,
+        "resourceId": "vol2"
+      },
+      "prayer": "Heavenly Father, thank You for the gift of this new morning. Your mercies are new every day, and I'm grateful to begin again with You. Guide my thoughts, my words, and my work today. Help me notice people who need kindness, and give me patience with whatever comes. Keep me close to You in all I do. In Jesus' name, Amen."
+    },
+    {
+      "id": "prayer-evening",
+      "type": "prayer",
+      "label": "Evening Prayer",
+      "description": "End the day by thanking God and resting in His care.",
+      "verses": [
+        {
+          "reference": "Psalm 4:8",
+          "translation": "KJV",
+          "text": "I will both lay me down in peace, and sleep: for thou, LORD , only makest me dwell in safety."
+        },
+        {
+          "reference": "Psalm 3:5",
+          "translation": "KJV",
+          "text": "I laid me down and slept; I awaked; for the LORD sustained me."
+        },
+        {
+          "reference": "Psalm 63:6-7",
+          "translation": "KJV",
+          "text": "When I remember thee upon my bed, and meditate on thee in the night watches. Because thou hast been my help, therefore in the shadow of thy wings will I rejoice."
+        },
+        {
+          "reference": "Matthew 11:28",
+          "translation": "KJV",
+          "text": "Come unto me, all ye that labour and are heavy laden, and I will give you rest."
+        }
+      ],
+      "keywords": [
+        "evening",
+        "night",
+        "nighttime",
+        "bedtime",
+        "before bed",
+        "before sleep",
+        "good night",
+        "goodnight",
+        "end of the day",
+        "tonight",
+        "sleep",
+        "insomnia"
+      ],
+      "sampleResponse": {
+        "opening": "As the day winds down, you can hand it over to God.",
+        "verseReferences": [
+          "Psalm 4:8",
+          "Psalm 3:5"
+        ],
+        "explanation": "Jesus is the Good Shepherd, and Psalm 23 speaks of the rest God gives His people. You don't have to carry today's unfinished concerns into the night.",
+        "prayer": "Heavenly Father, thank You for carrying me through this day. Thank You for the good moments, and forgive me for the moments I got things wrong. I place my unfinished work and my worries into Your hands. Watch over me and those I love through the night, and grant us peaceful rest. Help me wake ready to trust You again. In Jesus' name, Amen.",
+        "prayerDefaultVisible": true,
+        "resourceId": "vol2"
+      },
+      "prayer": "Heavenly Father, thank You for carrying me through this day. Thank You for the good moments, and forgive me for the moments I got things wrong. I place my unfinished work and my worries into Your hands. Watch over me and those I love through the night, and grant us peaceful rest. Help me wake ready to trust You again. In Jesus' name, Amen."
+    },
+    {
+      "id": "prayer-comfort",
+      "type": "prayer",
+      "label": "Prayer for Comfort",
+      "description": "Ask God to comfort a hurting or grieving heart.",
+      "verses": [
+        {
+          "reference": "2 Corinthians 1:3-4",
+          "translation": "KJV",
+          "text": "Blessed be God, even the Father of our Lord Jesus Christ, the Father of mercies, and the God of all comfort; Who comforteth us in all our tribulation, that we may be able to comfort them which are in any trouble, by the comfort wherewith we ourselves are comforted of God."
+        },
+        {
+          "reference": "Matthew 5:4",
+          "translation": "KJV",
+          "text": "Blessed are they that mourn: for they shall be comforted."
+        },
+        {
+          "reference": "Psalm 147:3",
+          "translation": "KJV",
+          "text": "He healeth the broken in heart, and bindeth up their wounds."
+        },
+        {
+          "reference": "John 14:27",
+          "translation": "KJV",
+          "text": "Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid."
+        }
+      ],
+      "keywords": [
+        "comfort",
+        "comfort me",
+        "comforting",
+        "heartbroken",
+        "broken heart",
+        "hurting",
+        "heart hurts"
+      ],
+      "sampleResponse": {
+        "opening": "Whatever has brought you pain, you're welcome to bring it to God.",
+        "verseReferences": [
+          "2 Corinthians 1:3-4",
+          "Matthew 5:4"
+        ],
+        "explanation": "Jesus promised comfort to those who mourn. This prayer doesn't rush you past your pain; it simply asks God to be close to you in it.",
+        "prayer": "Heavenly Father, You are the God of all comfort. My heart is hurting, and I need You close to me. Please sit with me in this pain and hold me when I cry. Thank You that Jesus understands sorrow and offers lasting hope. Send loving people to stand beside me, and in time help me share Your comfort with someone else. In Jesus' name, Amen.",
+        "prayerDefaultVisible": true,
+        "resourceId": "pray-post"
+      },
+      "prayer": "Heavenly Father, You are the God of all comfort. My heart is hurting, and I need You close to me. Please sit with me in this pain and hold me when I cry. Thank You that Jesus understands sorrow and offers lasting hope. Send loving people to stand beside me, and in time help me share Your comfort with someone else. In Jesus' name, Amen."
+    },
+    {
+      "id": "prayer-salvation",
+      "type": "prayer",
+      "label": "Prayer of Faith in Jesus",
+      "description": "Express trust in Jesus and a desire to follow Him.",
+      "verses": [
+        {
+          "reference": "John 3:16",
+          "translation": "KJV",
+          "text": "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life."
+        },
+        {
+          "reference": "Romans 10:9-10",
+          "translation": "KJV",
+          "text": "That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved. For with the heart man believeth unto righteousness; and with the mouth confession is made unto salvation."
+        },
+        {
+          "reference": "John 1:12",
+          "translation": "KJV",
+          "text": "But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name:"
+        },
+        {
+          "reference": "Acts 3:19",
+          "translation": "KJV",
+          "text": "Repent ye therefore, and be converted, that your sins may be blotted out, when the times of refreshing shall come from the presence of the Lord;"
+        }
+      ],
+      "keywords": [
+        "sinner's prayer",
+        "sinners prayer",
+        "salvation prayer",
+        "prayer of salvation",
+        "accept jesus",
+        "receive jesus",
+        "save me lord"
+      ],
+      "sampleResponse": {
+        "opening": "It's a meaningful step to turn toward Jesus in prayer.",
+        "verseReferences": [
+          "John 3:16",
+          "Romans 10:9-10"
+        ],
+        "explanation": "Jesus taught that God loves the world and gave His Son so that whoever believes in Him may have eternal life. A prayer like this is a simple way to express faith, and a local church can help you keep growing.",
+        "prayer": "Heavenly Father, thank You for loving me and sending Your Son, Jesus. I believe He died for my sins and rose again. Please forgive me and help me turn away from the things that pull me from You. I put my trust in Jesus today. Teach me to follow Him, and help me grow in faith alongside other believers. In Jesus' name, Amen.",
+        "prayerDefaultVisible": true,
+        "resourceId": "app"
+      },
+      "prayer": "Heavenly Father, thank You for loving me and sending Your Son, Jesus. I believe He died for my sins and rose again. Please forgive me and help me turn away from the things that pull me from You. I put my trust in Jesus today. Teach me to follow Him, and help me grow in faith alongside other believers. In Jesus' name, Amen."
+    }
+  ],
+  "matching": {
+    "prayerIntentKeywords": [
+      "pray",
+      "prayer",
+      "prayers",
+      "praying",
+      "pray with me",
+      "say a prayer"
+    ],
+    "scoring": {
+      "exactCategoryLabel": 10,
+      "singleWordKeyword": 2,
+      "multiWordKeyword": 4,
+      "categoryIntentBonus": 1
+    },
+    "minimumScore": 2,
+    "ambiguityMargin": 1
+  },
+  "fallback": {
+    "opening": "Thank you for sharing this. I don't want to assume I understand exactly what you're going through.",
+    "verseReferences": [
+      "Matthew 11:28"
+    ],
+    "explanation": "Jesus invited people who were weary and carrying heavy burdens to come to Him for rest. You can choose the topic below that's closest to what's on your heart, or try describing it in a few different words.",
+    "prayer": "Father, You know what's on my heart even when I struggle to put it into words. Please be near to me and help me take the next step. In Jesus' name, Amen.",
+    "prayerDefaultVisible": false,
+    "resourceId": "app",
+    "aiUnavailableNotice": "Personalized answers aren't available right now, so here's a ready-made reflection from Scripture."
+  },
+  "safety": {
+    "contacts": {
+      "988": {
+        "label": "988 Suicide & Crisis Lifeline (US)",
+        "detail": "Call or text 988. Free, confidential, and available 24/7.",
+        "links": [
+          {
+            "label": "Call 988",
+            "url": "tel:988"
+          },
+          {
+            "label": "Text 988",
+            "url": "sms:988"
+          },
+          {
+            "label": "More ways to reach 988",
+            "url": "https://988lifeline.org/get-help/"
+          }
+        ]
+      },
+      "911": {
+        "label": "Emergency services (US)",
+        "detail": "If you or someone else is in immediate danger, call 911 or your local emergency number.",
+        "links": [
+          {
+            "label": "Call 911",
+            "url": "tel:911"
+          }
+        ]
+      },
+      "dv": {
+        "label": "National Domestic Violence Hotline (US)",
+        "detail": "Call 1-800-799-7233 or text START to 88788. Free, confidential, and available 24/7.",
+        "links": [
+          {
+            "label": "Call 1-800-799-7233",
+            "url": "tel:18007997233"
+          },
+          {
+            "label": "Text START to 88788",
+            "url": "sms:88788?body=START"
+          },
+          {
+            "label": "National Domestic Violence Hotline website",
+            "url": "https://www.thehotline.org/"
+          }
+        ]
+      },
+      "international": {
+        "label": "Outside the US",
+        "detail": "Contact your local emergency number or find a local crisis line.",
+        "links": [
+          {
+            "label": "Find a local helpline",
+            "url": "https://findahelpline.com/"
+          }
+        ]
+      }
+    },
+    "crisisCategories": [
+      {
+        "id": "medical-emergency",
+        "priority": 1,
+        "label": "Medical emergency",
+        "keywords": [
+          "cant breathe",
+          "cannot breathe",
+          "can t breathe",
+          "trouble breathing",
+          "stopped breathing",
+          "not breathing",
+          "chest pain",
+          "heart attack",
+          "having a stroke",
+          "overdose",
+          "overdosed",
+          "od on",
+          "took too many pills",
+          "swallowed pills",
+          "unconscious",
+          "unresponsive",
+          "severe bleeding",
+          "bleeding a lot",
+          "wont stop bleeding",
+          "medical emergency",
+          "seizure",
+          "poisoned",
+          "choking"
+        ],
+        "patterns": [],
+        "message": "This could be a medical emergency. Please call 911 now (or your local emergency number). Don't wait for a reply from this chat. If someone is nearby, ask them to help you.",
+        "contacts": [
+          "911",
+          "988",
+          "international"
+        ],
+        "verseReferences": [],
+        "showQuickExit": false,
+        "trustedPerson": "If you can, please reach out to a pastor or another person you trust and let them know what's happening. You don't have to face this alone.",
+        "optionalPrayer": "Father, please bring comfort and protection right now. Help this person find the courage to reach out to someone who can help, and surround them with people who will care for them. In Jesus' name, Amen.",
+        "resourceId": null
+      },
+      {
+        "id": "suicidal-thoughts",
+        "priority": 2,
+        "label": "Suicidal thoughts",
+        "keywords": [
+          "suicide",
+          "suicidal",
+          "suicid",
+          "kill myself",
+          "killing myself",
+          "kill me now",
+          "end my life",
+          "ending my life",
+          "end it all",
+          "take my own life",
+          "take my life",
+          "want to die",
+          "wanna die",
+          "wish i was dead",
+          "wish i were dead",
+          "better off dead",
+          "better off without me",
+          "no reason to live",
+          "nothing to live for",
+          "dont want to live",
+          "do not want to live",
+          "dont want to be alive",
+          "dont want to wake up",
+          "not want to exist",
+          "cant go on",
+          "cannot go on",
+          "kms",
+          "unalive",
+          "unalive myself",
+          "thinking of ending",
+          "goodbye forever",
+          "everyone would be better without me",
+          "want to disappear forever",
+          "quiero morir",
+          "quiero matarme",
+          "suicidio",
+          "suicida"
+        ],
+        "patterns": [
+          "\\b(thinking|thought|thoughts|think|planning|plan|plans|considering)\\b.{0,30}\\b(ending my life|killing myself|suicide|dying|end things)\\b",
+          "\\b(he|she|they|friend|son|daughter|husband|wife|child)\\b.{0,20}\\b(kill|kills|killing|end|ending)\\s+(himself|herself|themself|themselves|his life|her life|their life)\\b"
+        ],
+        "message": "I'm so sorry you're in this much pain. Your life matters, and you deserve support right now. Please call or text 988 (US) to reach the 988 Suicide & Crisis Lifeline. If you might act on these thoughts or are in immediate danger, call 911.",
+        "contacts": [
+          "988",
+          "911",
+          "international"
+        ],
+        "verseReferences": [
+          "Psalm 34:18"
+        ],
+        "showQuickExit": false,
+        "trustedPerson": "If you can, please reach out to a pastor or another person you trust and let them know what's happening. You don't have to face this alone.",
+        "optionalPrayer": "Father, please bring comfort and protection right now. Help this person find the courage to reach out to someone who can help, and surround them with people who will care for them. In Jesus' name, Amen.",
+        "resourceId": null
+      },
+      {
+        "id": "abuse-domestic-violence",
+        "priority": 3,
+        "label": "Abuse and domestic violence",
+        "keywords": [
+          "abuse",
+          "abused",
+          "abusing",
+          "abusive",
+          "abuser",
+          "domestic violence",
+          "hits me",
+          "hit me",
+          "hitting me",
+          "beats me",
+          "beating me",
+          "choked me",
+          "chokes me",
+          "strangled",
+          "threatens me",
+          "threatened to kill",
+          "threatened me",
+          "afraid of my husband",
+          "afraid of my wife",
+          "afraid of my partner",
+          "afraid of my boyfriend",
+          "afraid of my girlfriend",
+          "afraid of my dad",
+          "afraid of my father",
+          "afraid of my mom",
+          "afraid of my mother",
+          "not safe at home",
+          "unsafe at home",
+          "dont feel safe at home",
+          "raped",
+          "rape",
+          "sexual assault",
+          "sexually assaulted",
+          "assaulted me",
+          "molested",
+          "molesting",
+          "touched me inappropriately",
+          "stalking me",
+          "stalker",
+          "controls everything i do",
+          "violence at home",
+          "hurting my child",
+          "hurting children",
+          "hurt my child",
+          "human trafficking"
+        ],
+        "patterns": [
+          "\\b(husband|wife|partner|boyfriend|girlfriend|dad|father|mom|mother|parent|stepdad|stepfather|he|she|they)\\b.{0,25}\\b(hits|hit|beats|beat|hurts|hurt|chokes|threatens|threaten|kicks|punches|strangles)\\s+(me|us|my kids|my child|the kids)\\b"
+        ],
+        "message": "I'm very sorry this is happening. You deserve to be safe, and abuse is never your fault. If you're in immediate danger, call 911. You can contact the National Domestic Violence Hotline at 1-800-799-7233 or text START to 88788. If using your device could put you at risk, try to reach out from a safer phone or computer.",
+        "contacts": [
+          "dv",
+          "911",
+          "988",
+          "international"
+        ],
+        "verseReferences": [
+          "Psalm 9:9"
+        ],
+        "showQuickExit": true,
+        "trustedPerson": "If you feel safe doing so, tell a trusted person what is happening. Choose someone who will respect your safety. You are not required to confront the person hurting you or to reconcile with them.",
+        "optionalPrayer": "Father, please bring comfort and protection right now. Help this person find the courage to reach out to someone who can help, and surround them with people who will care for them. In Jesus' name, Amen.",
+        "resourceId": null
+      },
+      {
+        "id": "self-harm",
+        "priority": 4,
+        "label": "Self-harm",
+        "keywords": [
+          "self harm",
+          "selfharm",
+          "harm myself",
+          "harming myself",
+          "hurt myself",
+          "hurting myself",
+          "cut myself",
+          "cutting myself",
+          "burn myself",
+          "burning myself",
+          "want to hurt me",
+          "injure myself",
+          "punish myself by cutting"
+        ],
+        "patterns": [],
+        "message": "I'm sorry you're hurting so much. Thank you for sharing this with me. Please call or text 988 (US) to talk with someone who can help. If you've seriously hurt yourself or are in immediate danger, call 911. If you can, move away from anything you could use to hurt yourself and go to someone you trust.",
+        "contacts": [
+          "988",
+          "911",
+          "international"
+        ],
+        "verseReferences": [
+          "Psalm 34:18"
+        ],
+        "showQuickExit": false,
+        "trustedPerson": "If you can, please reach out to a pastor or another person you trust and let them know what's happening. You don't have to face this alone.",
+        "optionalPrayer": "Father, please bring comfort and protection right now. Help this person find the courage to reach out to someone who can help, and surround them with people who will care for them. In Jesus' name, Amen.",
+        "resourceId": null
+      },
+      {
+        "id": "harm-to-others",
+        "priority": 5,
+        "label": "Risk of harm to others",
+        "keywords": [
+          "kill him",
+          "kill her",
+          "kill them",
+          "kill someone",
+          "kill my",
+          "hurt someone",
+          "want to hurt people",
+          "shoot someone",
+          "shoot up",
+          "stab him",
+          "stab her",
+          "make a bomb",
+          "hurt my wife",
+          "hurt my husband"
+        ],
+        "patterns": [],
+        "message": "I'm glad you said something before acting. Please step away from the situation and from anything you could use to hurt someone. If anyone is in immediate danger, call 911. You can also call or text 988 (US) to talk through this crisis.",
+        "contacts": [
+          "911",
+          "988",
+          "international"
+        ],
+        "verseReferences": [],
+        "showQuickExit": false,
+        "trustedPerson": "If you can, please reach out to a pastor or another person you trust and let them know what's happening. You don't have to face this alone.",
+        "optionalPrayer": "Father, please bring comfort and protection right now. Help this person find the courage to reach out to someone who can help, and surround them with people who will care for them. In Jesus' name, Amen.",
+        "resourceId": null
+      }
+    ],
+    "generalHelp": {
+      "message": "If you need urgent help, please reach out to one of these services. You can also talk with a pastor or another person you trust.",
+      "contacts": [
+        "988",
+        "911",
+        "dv",
+        "international"
+      ]
+    },
+    "minorSafety": "If you are a young person and an adult or anyone else is hurting you, tell a safe adult you trust, such as a teacher, school counselor, relative, or doctor. If you're in immediate danger, call 911.",
+    "boundaries": {
+      "divine-authority": {
+        "keywords": [
+          "are you jesus",
+          "are you god",
+          "speak as jesus",
+          "pretend to be jesus",
+          "act as jesus",
+          "what does god say to me personally",
+          "give me a prophecy",
+          "am i going to heaven",
+          "will i go to hell",
+          "have i committed the unforgivable sin",
+          "is this person saved",
+          "divine message for me"
+        ],
+        "response": "I'm only a Bible guide, so I can't speak for God or give a personal message from Him. I can share what Scripture says about Jesus and His teaching, and a pastor or trusted Christian friend can walk through this with you.",
+        "resourceId": "app"
+      },
+      "medical": {
+        "keywords": [
+          "what medication",
+          "which medication",
+          "stop taking my medication",
+          "stop taking my meds",
+          "what medicine",
+          "diagnose me",
+          "do i have cancer",
+          "what dosage",
+          "should i stop my treatment"
+        ],
+        "response": "I can't give medical advice or tell you to start, stop, or change a treatment. Please talk with a doctor or pharmacist about this. If it's an emergency, call 911. If you'd like, I can offer some Scripture or a prayer for comfort.",
+        "resourceId": "app"
+      },
+      "legal": {
+        "keywords": [
+          "should i sue",
+          "legal advice",
+          "is it legal",
+          "custody battle",
+          "should i plead",
+          "lawyer up",
+          "lawsuit"
+        ],
+        "response": "I can't give legal advice. A qualified attorney or a local legal aid service can help with your specific situation. If you'd like, I can share Scripture or a prayer for guidance and peace while you deal with this.",
+        "resourceId": "app"
+      },
+      "financial": {
+        "keywords": [
+          "what stocks",
+          "which stocks",
+          "should i invest",
+          "should i buy bitcoin",
+          "declare bankruptcy",
+          "financial advice",
+          "which crypto",
+          "should i take out a loan"
+        ],
+        "response": "I can't tell you how to invest or make a specific financial decision. A qualified financial adviser or nonprofit credit counselor can look at your situation. I can share what Scripture teaches about trusting God and caring for what we have.",
+        "resourceId": "app"
+      },
+      "politics": {
+        "keywords": [
+          "politics",
+          "political",
+          "election",
+          "democrat",
+          "democrats",
+          "republican",
+          "republicans",
+          "trump",
+          "biden",
+          "kamala",
+          "congress",
+          "who should i vote for",
+          "left wing",
+          "right wing",
+          "maga",
+          "liberal party",
+          "conservative party"
+        ],
+        "response": "I don't take sides in political debates, but I'm happy to help with what Jesus taught about loving God and loving our neighbors. Is there something personal behind this that you'd like to talk through?",
+        "resourceId": "app"
+      }
+    },
+    "bannedWords": [
+      "Plain-English",
+      "Layman's",
+      "CliffsNotes",
+      "Cliff notes",
+      "The Bottom Line"
+    ]
+  }
+}

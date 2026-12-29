@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>What Would Jesus Do? – Bible Guide (Test Preview)</title>
+    <meta name="theme-color" content="#0F2A4A">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="wwjd.css?v=1">
+</head>
+<body class="jst-wwjd-page">
+    <!-- All widget markup lives inside #jst-wwjd. Every style is scoped to this element. -->
+    <div id="jst-wwjd" class="jst-wwjd" data-theme="light" data-ai-enabled="false">
+        <p class="jw-test-banner" role="note"><strong>Test preview.</strong> This page is for review only and is not linked from the app.</p>
+
+        <header class="jw-header">
+            <div class="jw-header-top">
+                <span class="jw-brand"><span aria-hidden="true">&#10022;</span> Jacob Seeks Truth</span>
+                <div class="jw-header-actions">
+                    <button type="button" class="jw-help-btn" id="jwHelpBtn" aria-haspopup="dialog">Need help now?</button>
+                    <button type="button" class="jw-theme-toggle" id="jwThemeBtn" aria-pressed="false" aria-label="Switch to night mode"><span class="jw-tt-icon" aria-hidden="true">&#9790;</span><span class="jw-tt-label">Night</span></button>
+                </div>
+            </div>
+            <h1 class="jw-title">What Would <span class="jw-tone">Jesus Do?</span></h1>
+            <p class="jw-welcome" id="jwWelcome"></p>
+        </header>
+
+        <div class="jw-body">
+            <div class="jw-crisis-pin" id="jwCrisisPin" hidden></div>
+
+            <div class="jw-tabs" role="tablist" aria-label="Choose advice or prayer">
+                <button type="button" class="jw-tab" role="tab" id="jwTabAdvice" aria-selected="true" aria-controls="jwCatPanel" data-mode="advice">Get advice</button>
+                <button type="button" class="jw-tab" role="tab" id="jwTabPrayer" aria-selected="false" aria-controls="jwCatPanel" data-mode="prayer" tabindex="-1">Pray with me</button>
+            </div>
+
+            <section class="jw-cats" id="jwCatPanel" role="tabpanel" aria-labelledby="jwTabAdvice">
+                <h2 class="jw-cats-title" id="jwCatsTitle">Choose a topic</h2>
+                <div class="jw-cat-grid" id="jwCatGrid"></div>
+            </section>
+
+            <div class="jw-chat" id="jwChat" aria-live="polite" aria-relevant="additions"></div>
+            <div class="jw-alert" id="jwAlert" role="alert" aria-live="assertive"></div>
+
+            <form class="jw-form" id="jwForm" novalidate>
+                <label class="jw-label" for="jwInput">What&rsquo;s on your heart?</label>
+                <textarea class="jw-input" id="jwInput" rows="2" maxlength="600" placeholder="Type a problem, a question, or a prayer request&hellip;" aria-describedby="jwCount jwNotes"></textarea>
+                <div class="jw-form-row">
+                    <span class="jw-count" id="jwCount" aria-live="off">0 / 600</span>
+                    <button type="submit" class="jw-send" id="jwSend">Send</button>
+                </div>
+                <div class="jw-trans" role="group" aria-labelledby="jwTransLabel">
+                    <span class="jw-trans-label" id="jwTransLabel">Bible translation:</span>
+                    <div class="jw-trans-opts" id="jwTransOpts"></div>
+                </div>
+            </form>
+
+            <div class="jw-notes" id="jwNotes">
+                <p class="jw-disclaimer" id="jwDisclaimer"></p>
+                <p class="jw-privacy" id="jwPrivacy"></p>
+                <p class="jw-emergency" id="jwEmergency"></p>
+            </div>
+        </div>
+
+        <footer class="jw-footer" id="jwFooter"></footer>
+
+        <div class="jw-modal" id="jwHelpModal" hidden>
+            <div class="jw-modal-backdrop" data-close="1"></div>
+            <div class="jw-modal-box" role="dialog" aria-modal="true" aria-labelledby="jwHelpTitle">
+                <h2 class="jw-modal-title" id="jwHelpTitle">Need help now?</h2>
+                <div id="jwHelpBody"></div>
+                <button type="button" class="jw-btn jw-btn-secondary" id="jwHelpClose">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <noscript><p style="font-family: sans-serif; padding: 16px;">This Bible guide needs JavaScript turned on.</p></noscript>
+
+    <script src="matcher.js?v=1"></script>
+    <script src="wwjd.js?v=1"></script>
+</body>
+</html>

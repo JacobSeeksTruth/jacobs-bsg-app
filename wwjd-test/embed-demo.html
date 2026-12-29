@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>WWJD embed demo (test)</title>
+    <!-- This demo page deliberately uses a different font (Georgia serif) and its own colors,
+         to show that the embedded guide keeps its own style and does not change the host page. -->
+    <style>
+        body { font-family: Georgia, "Times New Roman", serif; background: #fbf6ee; color: #3b2f2f; margin: 0; padding: 18px 14px 40px; line-height: 1.7; }
+        h1 { font-family: Georgia, "Times New Roman", serif; font-size: 28px; margin: 0 0 8px; }
+        h2 { font-family: Georgia, "Times New Roman", serif; font-size: 22px; margin: 28px 0 8px; }
+        p { font-family: Georgia, "Times New Roman", serif; }
+        .demo-note { border-left: 4px solid #b08d57; padding: 6px 12px; background: #fff; }
+        .demo-font-check { font-size: 15px; }
+        code { font-family: "Courier New", monospace; font-size: 14px; }
+    </style>
+</head>
+<body>
+    <h1>Sample host page</h1>
+    <p class="demo-note">This is a plain demo page set in <strong>Georgia</strong>, a serif font. The What Would Jesus Do? guide below is loaded in an iframe, so it keeps its own fonts and colors, and this page keeps Georgia. <span id="fontCheck" class="demo-font-check"></span></p>
+    <p>Here is some sample text on the host page, written in the host page&rsquo;s own font, so you can compare it with the text inside the guide.</p>
+
+    <h2>Inline iframe</h2>
+    <section id="jst-wwjd" aria-label="What Would Jesus Do? Bible guide" style="max-width:900px;margin:16px auto;width:100%;">
+        <iframe
+            id="jst-wwjd-frame"
+            src="index.html"
+            title="What Would Jesus Do? — free Bible guide and prayers"
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+            style="display:block;width:100%;height:720px;border:1px solid #e6dfd3;border-radius:12px;background:#faf8f5;">
+        </iframe>
+        <p style="font-size:14px;margin-top:8px;">
+            <a href="index.html" target="_blank" rel="noopener noreferrer">Open the Bible guide in a new tab</a>
+        </p>
+    </section>
+
+    <h2>Chat bubble option</h2>
+    <p>The round <strong>WWJD</strong> button in the bottom-right corner opens the same guide in a small panel. The guide only loads the first time the button is tapped.</p>
+
+    <button id="jst-wwjd-bubble" type="button" aria-label="Open What Would Jesus Do? Bible guide" aria-expanded="false" aria-controls="jst-wwjd-panel"
+        style="position:fixed;right:16px;bottom:16px;z-index:9998;width:64px;height:64px;border-radius:50%;border:2px solid #A9CBF7;background:#0F2A4A;color:#F1F6FD;font:700 16px -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;box-shadow:0 6px 18px rgba(0,0,0,.25);cursor:pointer;">WWJD</button>
+    <div id="jst-wwjd-panel" hidden
+        style="position:fixed;right:8px;bottom:90px;z-index:9999;width:min(400px, calc(100vw - 16px));height:min(680px, calc(100vh - 110px));border-radius:14px;overflow:hidden;box-shadow:0 12px 40px rgba(0,0,0,.35);background:#EEF3FA;"></div>
+
+    <script>
+    (function () {
+        var GUIDE_ORIGIN = window.location.origin; // the demo and the guide share an origin
+        var frame = document.getElementById("jst-wwjd-frame");
+        var bubble = document.getElementById("jst-wwjd-bubble");
+        var panel = document.getElementById("jst-wwjd-panel");
+
+        // Show the host font so the isolation is easy to check.
+        var fc = document.getElementById("fontCheck");
+        fc.textContent = "(Host page font: " + getComputedStyle(document.body).fontFamily + ")";
+
+        bubble.addEventListener("click", function () {
+            var open = panel.hidden;
+            if (open && !panel.querySelector("iframe")) {
+                var f = document.createElement("iframe");
+                f.src = "index.html";
+                f.title = "What Would Jesus Do? — free Bible guide and prayers";
+                f.id = "jst-wwjd-bubble-frame";
+                f.style.cssText = "display:block;width:100%;height:100%;border:0;";
+                panel.appendChild(f);
+            }
+            panel.hidden = !open;
+            bubble.setAttribute("aria-expanded", open ? "true" : "false");
+            bubble.textContent = open ? "\u2715" : "WWJD";
+            bubble.setAttribute("aria-label", open ? "Close What Would Jesus Do? Bible guide" : "Open What Would Jesus Do? Bible guide");
+        });
+
+        // Bridge: auto-resize the inline iframe, and handle Quick exit from the abuse response.
+        window.addEventListener("message", function (event) {
+            if (event.origin !== GUIDE_ORIGIN) return;
+            var data = event.data;
+            if (!data || data.source !== "jst-wwjd") return;
+            if (data.type === "resize" && typeof data.height === "number" && isFinite(data.height)) {
+                if (event.source === frame.contentWindow) {
+                    // Keep a fixed, usable height on phones; grow on larger screens.
+                    if (window.innerWidth >= 600) {
+                        var h = Math.max(420, Math.min(1600, Math.ceil(data.height)));
+                        frame.style.height = h + "px";
+                    }
+                }
+            }
+            if (data.type === "quick-exit") {
+                window.location.replace("https://www.google.com/");
+            }
+        });
+    })();
+    </script>
+</body>
+</html>
