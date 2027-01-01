@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Jacob’s Bookmarks &amp; Notes – Jacob Seeks Truth</title>
+  <meta name="theme-color" content="#EAB308" id="themeColorMeta">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-tab="bookmarks">
+  <header class="hero">
+    <div class="hero-top">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">&#10022;</span>
+        <span>Jacob Seeks Truth <span class="dot">&middot;</span> <span id="brandSection">Bookmarks</span></span>
+      </div>
+      <div class="menu-wrap">
+        <button id="menuBtn" class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menuPanel">
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="menuPanel" class="menu-panel" aria-label="Site menu" hidden>
+          <div class="menu-head">
+            <span class="menu-title">Menu</span>
+            <button id="menuCloseBtn" class="menu-close" type="button" aria-label="Close menu">&times;</button>
+          </div>
+          <div class="menu-theme-row">
+            <span class="menu-theme-label">Light / Night Mode</span>
+            <button id="themeToggleBtn" class="theme-toggle" type="button" aria-label="Switch between light and night mode">
+              <span class="tt-icon" aria-hidden="true">&#9790;</span>
+              <span class="tt-label">Night</span>
+            </button>
+          </div>
+          <button id="lockMenuBtn" class="menu-item menu-danger" type="button" hidden>
+            <span class="mi-icon" aria-hidden="true">&#128274;</span> Lock Now
+          </button>
+          <div class="menu-sep"></div>
+          <div class="menu-label">Jacob’s Apps</div>
+          <a href="../hub/" class="menu-item"><span class="mi-icon" aria-hidden="true">&#10022;</span> Jacob’s Hub</a>
+          <a href="../" class="menu-item"><span class="mi-icon" aria-hidden="true">&#128214;</span> Bible Study Guide</a>
+          <a href="../book-finder/" class="menu-item"><span class="mi-icon" aria-hidden="true">&#128269;</span> 10-Second Book Finder</a>
+          <a href="https://jacobseekstruth.github.io/jacobs-checklist/" class="menu-item" target="_blank" rel="noopener noreferrer"><span class="mi-icon" aria-hidden="true">&#9745;</span> Jacob’s Checklist</a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="hero-body">
+      <h1 id="heroTitle" class="hero-title">Jacob’s Bookmarks</h1>
+      <p id="heroSub" class="hero-sub">Save pages, highlights, and search findings from any computer for quick reference later.</p>
+    </div>
+
+    <div class="tab-bar" role="tablist" aria-label="Sections">
+      <button id="tabBookmarksBtn" class="tab-btn active" type="button" role="tab" aria-selected="true" data-target="bookmarks">
+        &#128278; Jacob’s Bookmarks
+      </button>
+      <button id="tabNotesBtn" class="tab-btn" type="button" role="tab" aria-selected="false" data-target="notes">
+        &#128221; Jacob’s Notes
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Backend offline / not deployed notice -->
+    <section id="offlineBanner" class="card offline-card" hidden>
+      <div class="offline-icon" aria-hidden="true">&#9729;</div>
+      <h2 class="card-title">Private Storage Not Connected Yet</h2>
+      <p class="muted-copy">
+        Your bookmarks and notes page is ready, and it will connect once your Cloudflare Worker backend is deployed.
+        Nothing is stored publicly on GitHub.
+      </p>
+      <div class="btn-row">
+        <button id="retryConnBtn" class="btn btn-primary" type="button">Retry Connection</button>
+      </div>
+    </section>
+
+    <!-- Unlock Gate -->
+    <section id="lockGate" class="card lock-card" hidden>
+      <div class="lock-icon" aria-hidden="true">&#128274;</div>
+      <h2 class="card-title">Private Access</h2>
+      <p class="muted-copy">Enter your passcode to view Jacob’s Bookmarks and Jacob’s Notes.</p>
+      <form id="unlockForm" class="unlock-form" autocomplete="off">
+        <label class="sr-only" for="unlockCodeInput">Passcode</label>
+        <input id="unlockCodeInput" class="input code-input" type="password" inputmode="numeric" maxlength="16" placeholder="Enter passcode" autocomplete="off" required>
+        <button id="unlockSubmitBtn" class="btn btn-primary" type="submit">Unlock</button>
+      </form>
+      <p id="unlockMsg" class="form-msg" role="alert" aria-live="polite"></p>
+    </section>
+
+    <!-- Unlocked Workspace -->
+    <div id="appShell" hidden>
+      <!-- BOOKMARKS PANEL -->
+      <section id="bookmarksPanel" aria-label="Jacob’s Bookmarks">
+        <div class="action-bar">
+          <button id="toggleQuickSaveBtn" class="btn btn-primary" type="button">+ Quick Save</button>
+          <button id="toggleBookmarkletBtn" class="btn btn-secondary" type="button">&#128279; Bookmarklet</button>
+        </div>
+
+        <!-- Phone-friendly Paste-a-link / Paste-text Drawer -->
+        <section id="quickSaveCard" class="card drawer-card" hidden>
+          <div class="drawer-head">
+            <h2 class="card-title">Quick Save (Phone &amp; Desktop)</h2>
+            <button id="closeQuickSaveBtn" class="icon-close" type="button" aria-label="Close Quick Save">&times;</button>
+          </div>
+          <form id="quickSaveForm" class="stack-form">
+            <div class="field">
+              <label for="qsTitle">Title</label>
+              <input id="qsTitle" class="input" type="text" maxlength="300" placeholder="Give this save a clear title" required>
+            </div>
+            <div class="field">
+              <label for="qsUrl">Link (optional)</label>
+              <input id="qsUrl" class="input" type="url" maxlength="2048" placeholder="https://...">
+            </div>
+            <div class="field">
+              <label for="qsContent">Saved Text</label>
+              <textarea id="qsContent" class="input textarea" rows="5" placeholder="Paste the text or quote you want to keep..."></textarea>
+            </div>
+            <div class="field">
+              <label for="qsLabels">Labels (comma-separated)</label>
+              <input id="qsLabels" class="input" type="text" placeholder="e.g. Research, Bible, History">
+              <div id="qsLabelSuggestions" class="chip-suggest"></div>
+            </div>
+            <div class="field">
+              <label for="qsNote">Personal Note (optional)</label>
+              <textarea id="qsNote" class="input textarea" rows="2" placeholder="Why you saved this..."></textarea>
+            </div>
+            <div class="btn-row">
+              <button id="qsSubmitBtn" class="btn btn-primary" type="submit">Save Bookmark</button>
+              <button id="qsCancelBtn" class="btn btn-ghost" type="button">Cancel</button>
+            </div>
+            <p id="qsMsg" class="form-msg" role="alert"></p>
+          </form>
+        </section>
+
+        <!-- Bookmarklet Copy & Instructions Card -->
+        <section id="bookmarkletCard" class="card drawer-card" hidden>
+          <div class="drawer-head">
+            <h2 class="card-title">Save From Any Computer</h2>
+            <button id="closeBookmarkletBtn" class="icon-close" type="button" aria-label="Close Bookmarklet instructions">&times;</button>
+          </div>
+          <p class="muted-copy">
+            Highlight text on any page (or leave nothing highlighted to grab the main page text), then click your bookmark.
+            It opens a yellow save box where you type your save code. Your code is never stored inside the bookmark.
+          </p>
+          <div class="btn-row">
+            <button id="copyBookmarkletBtn" class="btn btn-primary" type="button">&#128203; Copy Bookmarklet Code</button>
+            <a id="dragBookmarkletLink" class="btn btn-secondary" href="#" title="Drag this button to your bookmarks bar">Drag to Bookmarks Bar: Save to Jacob’s</a>
+          </div>
+          <p id="copyBookmarkletMsg" class="form-msg ok" aria-live="polite"></p>
+          <ol class="steps-list">
+            <li>Tap <strong>Copy Bookmarklet Code</strong> above.</li>
+            <li>In Chrome, Edge, Firefox, or Safari, create a new bookmark (or right-click your Bookmarks Bar &rarr; <strong>Add Page</strong>).</li>
+            <li>Name it <strong>Save to Jacob’s</strong>.</li>
+            <li>In the <strong>URL / Address</strong> box, paste the copied code and save.</li>
+            <li>Whenever you find something useful on Google or any website, highlight what you want and click <strong>Save to Jacob’s</strong>.</li>
+          </ol>
+        </section>
+
+        <!-- Controls: Search, Sort, Filters -->
+        <div class="controls-bar">
+          <input id="bmSearchInput" class="input search-input" type="search" placeholder="Search bookmarks, text, labels..." aria-label="Search bookmarks">
+          <select id="bmSortSelect" class="input sort-select" aria-label="Sort bookmarks">
+            <option value="order">Sort: My order</option>
+            <option value="newest">Sort: Newest</option>
+            <option value="oldest">Sort: Oldest</option>
+            <option value="az">Sort: A–Z</option>
+          </select>
+        </div>
+
+        <div id="bmFilterRow" class="filter-row" aria-label="Filter bookmarks"></div>
+
+        <div class="list-meta">
+          <span id="bmCountLabel">0 bookmarks</span>
+          <span id="bmDragHint" class="drag-hint">Drag &#8942;&#8942; to reorder</span>
+        </div>
+
+        <ul id="bmList" class="item-list" aria-label="Saved bookmarks"></ul>
+        <div id="bmEmpty" class="empty-state" hidden>No bookmarks match right now. Tap <strong>+ Quick Save</strong> or use your bookmarklet to add one.</div>
+      </section>
+
+      <!-- NOTES PANEL -->
+      <section id="notesPanel" aria-label="Jacob’s Notes" hidden>
+        <div class="action-bar">
+          <button id="newNoteBtn" class="btn btn-primary" type="button">+ New Note</button>
+        </div>
+
+        <section id="noteFormCard" class="card drawer-card" hidden>
+          <div class="drawer-head">
+            <h2 id="noteFormTitle" class="card-title">New Study Note</h2>
+            <button id="closeNoteFormBtn" class="icon-close" type="button" aria-label="Close Note Form">&times;</button>
+          </div>
+          <form id="noteForm" class="stack-form">
+            <input id="noteEditId" type="hidden">
+            <div class="field">
+              <label for="noteTitleInput">Title</label>
+              <input id="noteTitleInput" class="input" type="text" maxlength="300" placeholder="Study topic or title" required>
+            </div>
+            <div class="field">
+              <label for="noteCategoriesInput">Categories (comma-separated)</label>
+              <input id="noteCategoriesInput" class="input" type="text" placeholder="e.g. Gospel of John, Prayer, Prophecy">
+              <div id="noteCategorySuggestions" class="chip-suggest"></div>
+            </div>
+            <div class="field">
+              <label for="noteBodyInput">Note</label>
+              <textarea id="noteBodyInput" class="input textarea" rows="7" placeholder="Write your study notes here..." required></textarea>
+            </div>
+            <div class="btn-row">
+              <button id="noteSubmitBtn" class="btn btn-primary" type="submit">Save Note</button>
+              <button id="noteCancelBtn" class="btn btn-ghost" type="button">Cancel</button>
+            </div>
+            <p id="noteFormMsg" class="form-msg" role="alert"></p>
+          </form>
+        </section>
+
+        <div class="controls-bar">
+          <input id="noteSearchInput" class="input search-input" type="search" placeholder="Search notes &amp; categories..." aria-label="Search notes">
+          <select id="noteSortSelect" class="input sort-select" aria-label="Sort notes">
+            <option value="order">Sort: My order</option>
+            <option value="newest">Sort: Newest</option>
+            <option value="oldest">Sort: Oldest</option>
+            <option value="az">Sort: A–Z</option>
+          </select>
+        </div>
+
+        <div id="noteFilterRow" class="filter-row" aria-label="Filter notes"></div>
+
+        <div class="list-meta">
+          <span id="noteCountLabel">0 notes</span>
+          <span id="noteDragHint" class="drag-hint">Drag &#8942;&#8942; to reorder</span>
+        </div>
+
+        <ul id="noteList" class="item-list" aria-label="Study notes"></ul>
+        <div id="noteEmpty" class="empty-state" hidden>No notes yet. Tap <strong>+ New Note</strong> to start one.</div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Reference View (acts like an item's own clean index.html page) -->
+  <div id="readerOverlay" class="modal-overlay reader-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+    <div class="reader-sheet">
+      <div class="reader-topbar">
+        <button id="readerBackBtn" class="btn btn-ghost btn-sm" type="button">&larr; Back</button>
+        <div class="reader-actions">
+          <button id="readerStarBtn" class="btn btn-ghost btn-sm" type="button" aria-label="Toggle star">&#9734;</button>
+          <button id="readerEditBtn" class="btn btn-ghost btn-sm" type="button">Edit</button>
+          <button id="readerDeleteBtn" class="btn btn-danger-ghost btn-sm" type="button">Delete</button>
+        </div>
+      </div>
+      <article class="reader-article">
+        <h2 id="readerTitle" class="reader-title"></h2>
+        <div id="readerMeta" class="reader-meta"></div>
+        <div id="readerTags" class="tag-list"></div>
+        <div id="readerLinkWrap" class="reader-link-wrap" hidden>
+          <a id="readerLinkBtn" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">Link &#8599;</a>
+          <span id="readerUrlHint" class="reader-url-hint"></span>
+        </div>
+        <div id="readerNoteBox" class="reader-note-box" hidden>
+          <div class="reader-note-label">Personal Note</div>
+          <div id="readerNoteText" class="reader-note-text"></div>
+        </div>
+        <div id="readerBody" class="reader-body"></div>
+      </article>
+    </div>
+  </div>
+
+  <!-- Edit Bookmark Modal -->
+  <div id="editBmOverlay" class="modal-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="editBmHeading">
+    <div class="modal-box">
+      <div class="drawer-head">
+        <h2 id="editBmHeading" class="card-title">Edit Bookmark</h2>
+        <button id="closeEditBmBtn" class="icon-close" type="button" aria-label="Close">&times;</button>
+      </div>
+      <form id="editBmForm" class="stack-form">
+        <input id="editBmId" type="hidden">
+        <div class="field">
+          <label for="editBmTitle">Title</label>
+          <input id="editBmTitle" class="input" type="text" maxlength="300" required>
+        </div>
+        <div class="field">
+          <label for="editBmUrl">Link</label>
+          <input id="editBmUrl" class="input" type="url" maxlength="2048" placeholder="https://...">
+        </div>
+        <div class="field">
+          <label for="editBmLabels">Labels (comma-separated)</label>
+          <input id="editBmLabels" class="input" type="text">
+        </div>
+        <div class="field">
+          <label for="editBmNote">Personal Note</label>
+          <textarea id="editBmNote" class="input textarea" rows="2"></textarea>
+        </div>
+        <div class="field">
+          <label for="editBmContent">Saved Text</label>
+          <textarea id="editBmContent" class="input textarea" rows="6"></textarea>
+        </div>
+        <div class="btn-row">
+          <button id="editBmSubmitBtn" class="btn btn-primary" type="submit">Save Changes</button>
+          <button id="editBmCancelBtn" class="btn btn-ghost" type="button">Cancel</button>
+        </div>
+        <p id="editBmMsg" class="form-msg" role="alert"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Delete Confirmation Modal -->
+  <div id="confirmOverlay" class="modal-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+    <div class="modal-box confirm-box">
+      <h2 id="confirmTitle" class="card-title">Delete Item?</h2>
+      <p id="confirmText" class="muted-copy"></p>
+      <div class="btn-row">
+        <button id="confirmDeleteBtn" class="btn btn-danger" type="button">Delete</button>
+        <button id="confirmCancelBtn" class="btn btn-ghost" type="button">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
