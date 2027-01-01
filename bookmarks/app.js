@@ -3,7 +3,7 @@
    Passcodes are NEVER stored here; they are verified by the Worker.
    ===================================================================== */
 
-const API_BASE = "https://jacobs-bookmarks.artapps.workers.dev";
+const API_BASE = "https://jacobs-bookmarks.jacobseekstruth.workers.dev";
 const SESSION_KEY = "jacobsBookmarksSession";
 const DARK_MODE_KEY = "mainMenuDarkMode";
 
